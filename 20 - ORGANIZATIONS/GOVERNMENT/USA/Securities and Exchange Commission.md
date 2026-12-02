@@ -18,7 +18,7 @@ tags:
 summary: "The Securities and Exchange Commission (SEC) is a U.S. government agency responsible for regulating the securities markets and protecting investors."
 start: 1934
 location: "Washington, D.C."
-updated: 2026-10-12
+updated: 2026-12-01
 relations:
   - type: head_of
     with: "[[William J. Casey]]"
@@ -171,6 +171,12 @@ relations:
     role: "EDGAR system contract awarded January 3, 1989, estimated cost $52 million over eight years"
     start: 1989-01-03
     fn: 18
+  - type: head_of
+    with: "[[Paul Atkins]]"
+    reverse: true
+    role: "34th Chairman"
+    start: 2025-04-21
+    fn: 48
 ---
 
 The Securities and Exchange Commission (SEC) is a U.S. government agency responsible for regulating the securities markets and protecting investors. It was founded in 1934 under the Securities Exchange Act of 1934.[^1] It brings civil actions in federal court and administrative proceedings, receives registration statements and periodic reports from public companies through the EDGAR system, and receives exempt-offering notices from private issuers.
@@ -285,6 +291,18 @@ On December 13, 2022 the commission charged [[Samuel Bankman-Fried]] with orches
 
 Private issuers also file Form D notices of exempt offerings. Minerva Project, Inc. filed one on April 6, 2012 that listed [[Ben Nelson]] as an executive officer and director.[^47]
 
+### Chairmanship of Paul Atkins, 2025 to 2026
+
+[[Paul Atkins]] was sworn in as the 34th chairman of the commission on April 21, 2025, after the Senate confirmed him 52 to 44 on April 9, 2025.[^48] He had served as a commissioner from 2002 to 2008.[^48] His nomination, received January 20, 2025 as PN12-18, was for "the remainder of the term expiring June 5, 2026, vice Gary Gensler, resigned."[^49]
+
+On February 27, 2025, before his swearing-in, the commission filed a joint stipulation with [[Coinbase]] Inc. and Coinbase Global Inc. to dismiss its civil enforcement action against them.[^50] On May 29, 2025 the commission filed a joint stipulation to dismiss with prejudice its civil action against [[Binance]] Holdings Limited, BAM Trading Services Inc., BAM Management US Holdings Inc. and [[Changpeng Zhao]], case number 1:23-cv-01599 (D.D.C.), filed June 5, 2023.[^51] The release states that "the Commission's decision to seek dismissal of this Litigation does not necessarily reflect the Commission's position on any other litigation or proceeding."[^51]
+
+On June 4, 2025 the commission declared effective the registration statement of [[Circle Internet Group]], and a Rule 424B4 prospectus followed on June 5, 2025.[^52] On July 30, 2025 the Division of Corporation Finance asked Twenty One Capital, Inc. why [[Tether]] is not an affiliate in connection with its Form S-4.[^53] On July 31, 2025 Atkins and Commissioner [[Hester Peirce]] announced "Project Crypto," which Atkins described as "a Commission-wide initiative to modernize the securities rules and regulations to enable America's financial markets to move on-chain."[^54]
+
+On August 7, 2025 the commission filed a joint stipulation dismissing its appeal and the cross-appeal in the Second Circuit in the case against [[Ripple Labs]], [[Bradley Garlinghouse]] and [[Christian A. Larsen]]. The release states that the final judgment, including the $125,035,150 civil penalty and the injunction, remains in effect.[^55] On August 8, 2025 the Form S-3 of [[ALT5 Sigma]] became effective, after a letter of August 6 stating that the Division of Corporation Finance would not review it.[^56] On August 12, 2025 the commission declared effective the Form F-1 of [[Bullish (company)]], a crypto exchange whose 2021 business combination with [[Far Peak Acquisition Corporation]] terminated effective December 31, 2022; a Rule 424B4 prospectus followed on August 13, 2025.[^57]
+
+On September 18, 2025 the commission dismissed its civil action against [[Devon Archer]].[^58] [[Public Citizen]], citing The New York Times of September 24, 2025, reports that Archer's attorneys hired Atkins as an expert witness in 2018 and that Atkins recused himself from the decision.[^59]
+
 ### Footnotes
 
 [^1]: U.S. Securities and Exchange Commission, "What We Do," https://www.sec.gov/about/what-we-do (founding in 1934 and mission statement).
@@ -334,3 +352,15 @@ Private issuers also file Form D notices of exempt offerings. Minerva Project, I
 [^45]: To The Stars Academy of Arts & Science Inc., EDGAR, CIK 1710274: Form 1-A filed August 15, 2017 (qualified September 29, 2017); Form 1-SA filed September 18, 2026. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1710274&type=1-A ; https://data.sec.gov/submissions/CIK0001710274.json
 [^46]: To The Stars Academy of Arts & Science Inc., Form 253G2 (offering circular), filed September 29, 2017, accession 0001144204-17-050693, sections "Directors, Executive Officers and Significant Employees" and "Interest of Management and Others in Certain Transactions." https://www.sec.gov/Archives/edgar/data/1710274/000114420417050693/v476177_253g2.htm
 [^47]: Form D, Minerva Project, Inc., filed April 6, 2012, accession 0001546672-12-000001, U.S. Securities and Exchange Commission, EDGAR. https://www.sec.gov/Archives/edgar/data/1546672/000154667212000001/primary_doc.xml
+[^48]: U.S. Securities and Exchange Commission, "Paul S. Atkins Sworn In as SEC Chairman," Press Release 2025-68, April 21, 2025 (confirmed April 9, 2025; commissioner 2002 to 2008). https://www.sec.gov/newsroom/press-releases/2025-68
+[^49]: U.S. Senate, Congress.gov, "PN12-18, Paul Atkins, Securities and Exchange Commission," 119th Congress, received January 20, 2025. https://www.congress.gov/nomination/119th-congress/12/18
+[^50]: U.S. Securities and Exchange Commission, "SEC Announces Dismissal of Civil Enforcement Action Against Coinbase," Press Release 2025-47, February 27, 2025. https://www.sec.gov/newsroom/press-releases/2025-47
+[^51]: U.S. Securities and Exchange Commission, "SEC Announces Dismissal of Civil Enforcement Action Against Binance Entities and Founder Changpeng Zhao," Litigation Release No. 26316, May 29, 2025, case number 1:23-cv-01599 (D.D.C. filed June 5, 2023). https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26316
+[^52]: U.S. Securities and Exchange Commission, EDGAR submissions for Circle Internet Group, Inc. (CIK 1876042): EFFECT notice filed June 4, 2025 (accession 9999999995-25-001830); Rule 424B4 filed June 5, 2025. https://data.sec.gov/submissions/CIK0001876042.json
+[^53]: U.S. Securities and Exchange Commission, Division of Corporation Finance, letter to Jack Mallers (Twenty One Capital, Inc.) and Steven Meehan (Twenty One Assets, LLC), "Draft Registration Statement on Form S-4, Submitted July 3, 2025," July 30, 2025, comments 1, 13 and 15. https://www.sec.gov/Archives/edgar/data/2070457/000000000025008030/filename1.pdf
+[^54]: Paul S. Atkins, remarks announcing "Project Crypto," July 31, 2025. https://www.sec.gov/newsroom/speeches-statements/atkins-digital-finance-revolution-073125 ; "The SEC Launches 'Project Crypto,'" August 5, 2025. https://www.sec.gov/about/sec-launches-project-crypto
+[^55]: U.S. Securities and Exchange Commission, "SEC Announces Joint Stipulation to Dismiss Appeals, Resolving Civil Enforcement Action Against Ripple and Two of Its Executives," Litigation Release No. 26369, August 7, 2025. https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26369
+[^56]: U.S. Securities and Exchange Commission, Division of Corporation Finance, letter to ALT5 Sigma Corporation, "Registration Statement on Form S-3, Filed August 1, 2025, File No. 333-289176," August 6, 2025; ALT5 Sigma Corporation, request for acceleration of effectiveness, August 7, 2025. https://www.sec.gov/Archives/edgar/data/862861/000000000025008280/filename1.pdf ; https://www.sec.gov/Archives/edgar/data/862861/000164117225022622/filename1.htm
+[^57]: U.S. Securities and Exchange Commission, EDGAR submissions for Bullish (CIK 1872195): Form F-1 filed July 18, 2025 (accession 0001104659-25-069070); EFFECT notice filed August 12, 2025; Rule 424B4 filed August 13, 2025. https://data.sec.gov/submissions/CIK0001872195.json ; Form RW filed September 29, 2023 (accession 0001193125-23-246585) for the terminated Far Peak business combination. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001872195
+[^58]: U.S. Securities and Exchange Commission, "SEC Announces Dismissal of Civil Enforcement Action Against Devon D. Archer," Litigation Release No. 26404, September 18, 2025, SEC v. Archer et al., No. 1:16-cv-03505 (S.D.N.Y. filed May 11, 2016). https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26404
+[^59]: Douglas S. Pasternak and Jon Golinger, "Sketchy Ethical Conflicts: Paul Atkins' SEC is riddled with corporate insiders and apparent conflicts of interest," Public Citizen, November 18, 2026, sections on John M. Fife and Chicago Venture Partners, Devon Archer, Virtu Americas LLC, Cliffwater and Cascade co-investment orders, and "Atkins' Crypto Conflicts"; the report cites the nominee report through ProPublica and The New York Times (Kenneth P. Vogel, September 24, 2025). https://www.citizen.org/wp-content/uploads/SEC-Sketchy-Conflicts-Report-Public-Citizen-FINAL.pdf

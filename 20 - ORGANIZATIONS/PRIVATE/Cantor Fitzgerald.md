@@ -92,6 +92,11 @@ relations:
     start: 2025-08-13
     role: "one of the underwriters of the August 2025 initial public offering"
     fn: 45
+  - type: funded
+    with: "[[Fellowship PAC]]"
+    role: "10,000,000 dollar contribution"
+    start: 2026-01-23
+    fn: 51
 created: 2026-10-04
 updated: 2026-12-01
 ---
@@ -180,6 +185,10 @@ The SEC announced on April 6, 2020 that Cantor Fitzgerald & Co. had agreed to pa
 
 An invitation sent on November 3, 2015 from the account "Lutnick, Howard" and forwarded to Epstein by his assistant [[Lesley Groff]] announced an event with [[Hillary Clinton]] at the Cantor Fitzgerald offices on November 11 from 5:30 to 6:30 p.m., described as "a very intimate fundraising event," with a [[Hillary for America]] contribution form attached (EFTA02671545). At his May 6, 2026 House Oversight interview Lutnick said that emails addressed to "Howard Lutnick" or "Lutnick, Howard" "went to [[Matthew Gilbert]]. They did not go to me," and that "You would know if they went to me if they are listed as 'HWL.'"[^16][^49] Lutnick was confirmed as Secretary of Commerce on February 18, 2025, and stepped down that day as chairman and chief executive of BGC; Brandon Lutnick was appointed chief executive officer and chairman of Cantor and chief executive officer of CFGM, and [[Kyle Lutnick]] executive vice chairman of Cantor and president of CFGM.[^2][^3] On May 19, 2025 BGC announced it would repurchase 16,452,850 shares from Lutnick for $151,501,133 "in furtherance of Mr. Lutnick's U.S. government ethics agreement," and that Lutnick would transfer his ownership interest in Cantor to trusts for the benefit of Brandon, Kyle and his other adult children, with Brandon as controlling trustee. The divestiture of holdings in BGC, Cantor and CFGM was completed on October 6, 2025, including the sale of all voting shares of CFGM to trusts controlled by Brandon Lutnick, who beneficially owned 2.0 million BGC Class A and 109.4 million Class B shares, 75.2 percent of BGC's total voting power, as of the date of BGC's annual report for 2025.[^2][^3][^50] The 2012 and later documents on Lutnick's relationship with Epstein are at Howard Lutnick; the 2020 [[Federal Bureau of Investigation|FBI]] complaint concerning Lutnick, BGC and Cantor is at BGC Group.
 
+### Fellowship PAC
+
+Federal Election Commission receipts of Fellowship PAC, a super PAC registered August 7, 2025, list a 10,000,000 dollar contribution from Cantor Fitzgerald on January 23, 2026 and a 1,000,000 dollar contribution from "Anchor Labs Inc," a contributor with a New York, New York address, on January 12, 2026.[^51] Four days after the Cantor contribution, Tether announced the launch of USA₮ and named Cantor Fitzgerald as the designated reserve custodian and preferred primary dealer, with [[Anchorage Digital Bank]] as issuer.[^52]
+
 ### Footnotes
 
 [^1]: Pace, Eric. "B. Gerald Cantor, Philanthropist and Owner of Rodin Collection, Is Dead at 79." *The New York Times,* July 6, 1996. https://www.nytimes.com/1996/07/06/arts/b-gerald-cantor-philanthropist-and-owner-of-rodin-collection-isdead-at-79.html (archived at https://web.archive.org/web/1996/https://www.nytimes.com/1996/07/06/arts/b-gerald-cantor-philanthropist-and-owner-of-rodin-collection-isdead-at-79.html?pagewanted=all)
@@ -232,3 +241,5 @@ An invitation sent on November 3, 2015 from the account "Lutnick, Howard" and fo
 [^48]: U.S. Securities and Exchange Commission, "Cantor Fitzgerald Agrees to Pay $3.2 Million to Settle Charges for Providing Deficient Blue Sheet Data," press release 2020-81, April 6, 2020. https://www.sec.gov/news/press-release/2020-81
 [^49]: U.S. Department of Justice, Epstein Library, EFTA02671545, DataSet 11, email forwarded by Lesley Groff, "November 11th - Hillary Clinton Event at Cantor Fitzgerald." https://www.justice.gov/epstein/files/DataSet%2011/EFTA02671545.pdf
 [^50]: BGC Group, Inc., Form 8-K, exhibit 99.1, press release of May 19, 2025. https://www.sec.gov/Archives/edgar/data/1094831/000121390025045119/ea024268501ex99-1_bgc.htm
+[^51]: Federal Election Commission, Schedule A receipts of Fellowship PAC (C00915181), contributor "Anchor Labs Inc," 1,000,000 dollars, January 12, 2026, contributor address New York, NY, filing image 202604159857299555; same committee, Cantor Fitzgerald, 10,000,000 dollars, January 23, 2026. https://api.open.fec.gov/v1/schedules/schedule_a/?committee_id=C00915181
+[^52]: Tether, "Tether Announces the Launch of USA₮, the Federally Regulated, Dollar-Backed Stablecoin, Made in America," press release, January 27, 2026. https://tether.io/news/tether-announces-the-launch-of-usat-the-federally-regulated-dollar-backed-stablecoin-made-in-america/
