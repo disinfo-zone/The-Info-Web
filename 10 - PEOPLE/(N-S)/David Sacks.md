@@ -14,7 +14,13 @@ summary: "David Sacks is a South African-born entrepreneur who was chief operati
 born: 1972-05-25
 location: "Cape Town, South Africa (born)"
 created: 2026-06-18
-updated: 2026-10-15
+updated: 2026-12-01
+relations:
+  - type: head_of
+    with: "[[President's Working Group on Digital Asset Markets]]"
+    start: 2025-01-23
+    role: "chair as Special Advisor for AI and Crypto"
+    fn: 6
 ---
 
 [[David Sacks|David Sacks]] (born May 25, 1972, in [[Cape Town|Cape Town]], [[South Africa|South Africa]]) is a [[PayPal Mafia|PayPal Mafia]] principal who served as chief operating officer of [[PayPal]], founded [[Yammer|Yammer]] (the enterprise social network, acquired by [[Microsoft|Microsoft]] in 2012 for 1.1 billion dollars in cash)[^1], produced the film *[[Thank You for Smoking|Thank You for Smoking]]* (2005), and was appointed Special Advisor on Artificial Intelligence and Cryptocurrency (the "AI and crypto czar") under the second [[Donald Trump|Trump]] administration. Sacks cohosted the [[All-In Podcast|All-In Podcast]], which became a media channel for the PayPal Mafia cohort's political positions during the 2022-2025 period.[^2][^3]
@@ -31,6 +37,10 @@ The All-In Podcast, cohosted by Sacks with [[Chamath Palihapitiya|Chamath Paliha
 
 In the second Trump administration, Sacks received the Special Advisor on Artificial Intelligence and Cryptocurrency appointment. The role covers federal AI policy, cryptocurrency regulation, and the broader technology-policy agenda. Sacks's appointment placed a PayPal Mafia principal in the executive branch with authority over the technology sectors that the Thiel-network commercial infrastructure operates in.[^3]
 
+
+
+Executive Order 14178 of January 23, 2025 established the President's Working Group on Digital Asset Markets within the [[National Economic Council]], "chaired by the Special Advisor for AI and Crypto," with the Treasury Secretary and the Attorney General among its members.[^6] A White House memorandum of March 5, 2025 granted Sacks an ethics waiver. Senator [[Elizabeth Warren]]'s May 5, 2025 letter to the [[Office of Government Ethics]] states that Sacks and Craft Ventures "divested over $200 million in crypto assets, at least $85 million of which Mr. Sacks personally owned" and that through Craft Ventures he "continues to own" illiquid crypto investments.[^7]
+
 ### Footnotes
 
 [^1]: Microsoft Corporation, Form 10-K for the fiscal year ended June 30, 2013, Item 1 (acquisition of Yammer, Inc. "for $1.1 billion in cash"). https://www.sec.gov/Archives/edgar/data/789019/000119312513310206/d527745d10k.htm
@@ -38,3 +48,5 @@ In the second Trump administration, Sacks received the Special Advisor on Artifi
 [^3]: For the All-In Podcast and the Trump AI/crypto czar role, see the contemporaneous press coverage of the second Trump administration appointments.
 [^4]: PayPal, Inc. Form S-1 registration statement, filed September 28, 2001, "Management," biography of David O. Sacks. https://www.sec.gov/Archives/edgar/data/1103415/000091205701533855/a2059025zs-1.htm
 [^5]: PayPal, Inc. Form 10-K405 for fiscal 2001, filed March 13, 2002, "Management": "David O. Sacks has served as our Chief Operating Officer since February 2002." https://www.sec.gov/Archives/edgar/data/1103415/000091205702009834/a2073071z10-k405.htm
+[^6]: Executive Order 14178, Federal Register, January 31, 2025, document 2025-02123, section 4. https://www.federalregister.gov/documents/2025/01/31/2025-02123/strengthening-american-leadership-in-digital-financial-technology
+[^7]: Letter from Senator Elizabeth Warren to Acting Director Jamieson Greer, U.S. Office of Government Ethics, May 5, 2025. https://www.banking.senate.gov/imo/media/doc/oge_sacks_letter.pdf

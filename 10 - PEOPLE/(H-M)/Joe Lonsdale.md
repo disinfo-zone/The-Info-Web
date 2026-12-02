@@ -11,11 +11,22 @@ tags:
   - Anduril
   - PayPalMafia
   - DefenseContractor
-summary: "Joe Lonsdale is an American technology entrepreneur and investor who cofounded Palantir Technologies as a founding engineer in 2003, founded the venture capital firm 8VC, and has been a central figure in the Thiel-aligned defense-technology investment cluster backing Anduril Industries."
+summary: "Joe Lonsdale is an American technology investor who cofounded Palantir Technologies in 2003, founded the venture capital firm 8VC, and is a central figure in the Thiel-aligned defense-technology investment cluster around Anduril Industries."
 born: 1984-09-12
 location: "United States"
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-12-01
+relations:
+  - type: funded
+    with: "[[Arkham Intelligence]]"
+    start: 2023-07
+    role: "listed as \"Palantir co-founder Joe Lonsdale (8VC)\" among Arkham's backers on its homepage and LinkedIn page; amount, date and round undisclosed"
+    fn: 3
+  - type: director_of
+    with: "[[Erebor Bank]]"
+    start: 2026-06
+    role: "listed as Director in the Form D signed June 11, 2026"
+    fn: 7
 ---
 
 Joe Lonsdale is an American technology entrepreneur and investor who cofounded [[Palantir Technologies]] as a founding engineer in 2003 and went on to found the venture capital firm [[8VC]]. He is a central figure in the Thiel-aligned defense-technology investment cluster that backs [[Anduril Industries]] and a constellation of adjacent firms, and his career is the second-generation instantiation of the [[Peter Thiel]] commercial model: a Palantir alumnus who applies the data-and-defense thesis across a portfolio of his own companies. Lonsdale is a member of the broader [[PayPal Mafia]] orbit by association with Thiel rather than by PayPal employment.[^1][^2]
@@ -34,11 +45,21 @@ After Palantir, Lonsdale founded [[Addepar]], a wealth-management data platform 
 
 Lonsdale founded the venture capital firm 8VC (originally Formation 8) to institutionalize the investment thesis across the cluster. The 8VC portfolio is concentrated in defense technology, health technology, and enterprise data infrastructure, and the firm is a recurring co-investor with [[Founders Fund]] in the Thiel-aligned deals. The defense-tech concentration, in particular, places 8VC as the venture arm of the Anduril Industries-led effort to rebuild Pentagon procurement around commercial software and hardware vendors rather than the traditional prime contractors.[^1]
 
+### Arkham Intelligence
+
+[[Arkham Intelligence]]'s homepage lists "Palantir co-founder Joe Lonsdale (8VC)" among its backers, alongside an undisclosed OpenAI co-founder, [[Tim Draper]], [[Wintermute]], GSR and [[Geoff Lewis]] of Bedrock; the strip first appears in the homepage capture of July 11, 2023, is absent from the capture of June 28, 2023, and remains on the info.arkm.com site through its capture of October 31, 2026.[^3] The company's LinkedIn page, marked verified on August 22, 2025, states that Arkham is "backed by Tim Draper, Palantir co-founder Joe Lonsdale, Bedrock Capital and an OpenAI co-founder, among others."[^4] Arkham's job postings from September 28, 2022 describe its investors as "the founders of Palantir and OpenAI, and VCs including Geoff Lewis at Bedrock and Tim Draper" without names.[^5]
+
 ### Anduril and the Defense-Tech Cluster
 
 8VC and Lonsdale are early and continuing backers of Anduril Industries, the defense contractor founded by [[Palmer Luckey]] with Founders Fund backing, which builds autonomous systems, surveillance platforms, and battlefield software for the Department of Defense and allied militaries. Anduril's rapid scaling during the second [[Donald Trump|Trump]] administration was the visible success case for the Thiel-network argument that the Pentagon should procure from [[Silicon Valley]]-style software firms rather than from the traditional defense primes ([[Lockheed Martin]], [[Raytheon]], [[Northrop Grumman]]).[^1]
 
-Through Anduril, Lonsdale, Thiel, and Luckey sit across the commercial firms (Anduril, Palantir, 8VC portfolio companies), the off-the-record convening (Dialog), and the government clients (the Pentagon and intelligence-agency principals who attend Dialog). The 2026 Dialog roster's inclusion of sitting military command and congressional oversight figures is where the defense-tech cluster's access to its government client base is mediated.[^3]
+Through Anduril, Lonsdale, Thiel, and Luckey sit across the commercial firms (Anduril, Palantir, 8VC portfolio companies), the off-the-record convening (Dialog), and the government clients (the Pentagon and intelligence-agency principals who attend Dialog). The 2026 Dialog roster's inclusion of sitting military command and congressional oversight figures is where the defense-tech cluster's access to its government client base is mediated.[^6]
+
+### Erebor Bank
+
+Lonsdale is listed as a director of [[Erebor Bank]], a national bank headquartered in [[Columbus, Ohio]]. The bank's Form D, signed June 11, 2026, lists him with the relationship "Director" alongside Palmer Luckey and [[Owen Rapaport]].[^7] The [[Office of the Comptroller of the Currency]]'s October 15, 2025 conditional approval letter names the independent directors as [[Diogo Monica]] and [[Michael Mosier]].[^8]
+
+[[Business Insider]] reported in July 2025: "It has backing from Peter Thiel's Founders Fund and Joe Lonsdale's 8VC."[^9] Senator [[Elizabeth Warren]]'s February 25, 2026 letter to the Comptroller states that "The bank's investors include Palmer Luckey, Joe Lonsdale, and Peter Thiel," which is the senator's statement and is not confirmed by a filing.[^10]
 
 ### Political Activity
 
@@ -52,4 +73,11 @@ Lonsdale has also been involved in the institutional-placement dimension of the 
 
 [^1]: 8VC, "Our Team: Joe Lonsdale," documenting the founding of 8VC (from Formation 8), Addepar, and OpenGov, and the firm's defense and enterprise-data portfolio. https://8vc.com/team/joe-lonsdale
 [^2]: "Joe Lonsdale: From Palantir to Billionaire Investor?" *CEO Today,* August 2025, on Lonsdale co-founding Palantir Technologies with Thiel in 2004 and his role before departing in 2009. https://www.ceotodaymagazine.com/2025/08/how-joe-lonsdale-built-a-billion-dollar-tech-empire/
-[^3]: Cameron, Dell, and Yulia Almazova. "Leak Exposes Members of Peter Thiel's Secretive 'Dialog' Society." *WIRED,* June 16, 2026. https://www.wired.com/story/leak-exposes-members-of-peter-thiels-secretive-dialog-society/
+[^3]: Arkham, homepage, archived June 28, 2023 and July 11, 2023; info.arkm.com archived October 31, 2026. https://web.archive.org/web/20230711012158id_/https://www.arkhamintelligence.com/ and https://web.archive.org/web/20261031080600id_/https://info.arkm.com/
+[^4]: Arkham, LinkedIn company page, "About," read December 1, 2026. https://www.linkedin.com/company/arkhamintelligence/about/
+[^5]: Arkham, "Data Engineer" job posting, archived September 28, 2022. https://web.archive.org/web/20220928170353id_/https://www.arkhamintelligence.com/careers-details/data-engineer
+[^6]: Cameron, Dell, and Yulia Almazova. "Leak Exposes Members of Peter Thiel's Secretive 'Dialog' Society." *WIRED,* June 16, 2026. https://www.wired.com/story/leak-exposes-members-of-peter-thiels-secretive-dialog-society/
+[^7]: U.S. Securities and Exchange Commission, Form D, Erebor Bank, National Association, CIK 0002134781, signed June 11, 2026, filed June 12, 2026. https://www.sec.gov/Archives/edgar/data/2134781/000213478126000001/primary_doc.xml
+[^8]: Office of the Comptroller of the Currency, conditional approval letter, October 15, 2025, Erebor Bank, National Association, OCC Control No. 2025-Charter-342076. https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-101a.pdf
+[^9]: Julia Hornstein and Jack Newsham, "The executives behind Palmer Luckey's new digital banking startup Erebor include banking, Big Law, and tech vets," Business Insider, July 11, 2025. https://www.aol.com/executives-behind-palmer-luckeys-digital-215925218.html
+[^10]: Senator Elizabeth Warren, letter to Comptroller Jonathan Gould, February 25, 2026. https://www.banking.senate.gov/imo/media/doc/2026.02.25%20Letter%20to%20OCC%20re%20Erebor%20Approval.pdf

@@ -1,17 +1,259 @@
 ---
-tags: ["Organization", "Government", "USA", "Financial Regulation"]
+tags:
+  - Organization
+  - Government
+  - USA
+  - FinancialRegulation
+  - BCCI
+  - CryptoRegulation
+  - Stablecoins
+  - NationalTrustBanks
+  - Debanking
+  - RevolvingDoor
 category: "U.S. Government"
-summary: "The Office of the Comptroller of the Currency (OCC) is a U.S. government agency responsible for regulating and supervising all national banks and federal savings associations.[^1]"
+summary: "The Office of the Comptroller of the Currency is the federal agency that charters, regulates and supervises national banks and federal savings associations."
+aliases:
+  - OCC
+  - Comptroller of the Currency
+  - Office of the Comptroller
+  - Office of the Comptroller of the Currency (OCC)
 start: 1863
 location: "Washington, D.C."
+updated: 2026-12-01
+relations:
+  - type: head_of
+    with: "[[John Heimann]]"
+    reverse: true
+    start: 1977-07-21
+    end: 1981-05-15
+    role: "24th Comptroller of the Currency"
+    fn: 2
+  - type: head_of
+    with: "[[John C. Dugan]]"
+    reverse: true
+    start: 2005-08-04
+    end: 2010-08-14
+    role: "29th Comptroller of the Currency"
+    fn: 1
+  - type: head_of
+    with: "[[Joseph M. Otting]]"
+    reverse: true
+    start: 2017-11-27
+    end: 2020-05-29
+    role: "31st Comptroller of the Currency"
+    fn: 5
+  - type: head_of
+    with: "[[Brian P. Brooks]]"
+    reverse: true
+    start: 2020-05-29
+    end: 2021-01-14
+    role: "Acting Comptroller of the Currency"
+    fn: 8
+  - type: head_of
+    with: "[[Rodney E. Hood]]"
+    reverse: true
+    end: 2025-07-15
+    role: "Acting Comptroller of the Currency"
+    fn: 11
+  - type: head_of
+    with: "[[Jonathan Gould]]"
+    reverse: true
+    start: 2025-07-15
+    role: "32nd Comptroller of the Currency"
+    fn: 11
+  - type: employed_by
+    with: "[[Jonathan Gould]]"
+    reverse: true
+    start: 2018
+    end: 2021
+    role: "Senior Deputy Comptroller and Chief Counsel"
+    fn: 11
+  - type: employed_by
+    with: "[[Adam J. Cohen]]"
+    reverse: true
+    start: 2025-08-11
+    role: "Senior Deputy Comptroller and Chief Counsel"
+    fn: 13
+  - type: employed_by
+    with: "[[Joseph E. Vaez]]"
+    reverse: true
+    start: 1978-02
+    role: "National Bank Examiner, London"
+    fn: 30
 ---
-The Office of the Comptroller of the Currency (OCC) is a U.S. government agency responsible for regulating and supervising all national banks and federal savings associations.[^1]
+The Office of the Comptroller of the Currency (OCC) administers the national banking system. Its chief officer, the Comptroller of the Currency, supervises national banks and federal savings associations[^1]
 
-### Involvement in BCCI Scandal
+### Comptrollers
 
-In February 1978, an OCC officer, [[Joseph E. Vaez]], submitted a report on the [[Bank of Credit and Commerce International|BCCI]] that characterized it as a bank dangerously out of control.[^1] The OCC claimed to have "lost" this memo, and only released it after a congressional subpoena.[^2]
+[[John Heimann]], an investment banker and former New York state supervisor of banking and commissioner of housing and community development, was appointed Comptroller by [[Jimmy Carter]] and served from July 21, 1977 to May 15, 1981. He returned to investment banking in 1981.[^2] The [[Kerry Committee]] report, written by Senators [[John Kerry]] and [[Hank Brown]] in 1992, states that Heimann had stopped a [[Bank of Credit and Commerce International]] (BCCI) backed application to take over a New York bank, and then found that BCCI had no central regulator, divided its operations between two auditors and published no consolidated financial report.[^3]
+
+[[John C. Dugan]] was sworn in as the 29th Comptroller in August 2005 and left office on August 14, 2010. Before his appointment he had been a partner at [[Covington & Burling]], where he chaired the firm's Financial Institutions Group.[^1] A [[Citigroup]] release of November 5, 2018 stated that he had joined the Citigroup board in October 2017 and that the board had selected him to succeed Michael O'Neill as chairman on January 1, 2019.[^4]
+
+[[Joseph M. Otting]] was sworn in as the 31st Comptroller on November 27, 2017 and left office on May 29, 2020. Before the OCC he had been president, chief executive officer and a board member of [[OneWest Bank]], N.A., president of [[CIT Bank]] and co-president of [[CIT Group]] (August to December 2015), and vice chairman of [[U.S. Bancorp]].[^5] The OneWest Bank Group had been founded by [[Steven Mnuchin]], who served as its chairman and chief executive officer until its sale to CIT Group.[^6] Otting became an employee of [[Flagstar Bank]], N.A. on March 6, 2024, president and chief executive officer effective April 1, 2024, and executive chairman on June 5, 2024.[^7]
+
+[[Brian P. Brooks]] joined the OCC in April 2020 and served as First Deputy and Chief Operating Officer until Otting's departure. Under 12 U.S.C. 4, as designated by Mnuchin, he became Acting Comptroller on May 29, 2020.[^8] He was Acting Comptroller until January 14, 2021, when [[Blake Paulson]] succeeded him as acting head.[^9] Before the OCC he had been chief legal officer of [[Coinbase]] from September 2018, executive vice president, general counsel and corporate secretary of [[Fannie Mae]] from 2014 to 2018, and vice chairman of OneWest Bank, N.A. from 2011 to 2014.[^10] The OCC's release on his departure described his acting tenure as including the elimination of "regulatory uncertainty regarding valid-when-made and true-lender rules" and the clarification of "bank and thrift authorities regarding certain activities related to crypto assets."[^9]
+
+[[Jonathan Gould]] was nominated by President Trump on February 11, 2025, confirmed by the Senate on July 10, 2025, and sworn in on July 15, 2025 as the 32nd Comptroller by Deputy Treasury Secretary [[Michael Faulkender]]. His statement on taking office says he had served at the OCC as Senior Deputy Comptroller and Chief Counsel from 2018 to 2021.[^11] Acting Comptroller [[Rodney E. Hood]] had led the agency for the preceding five months.[^12]
+
+On July 30, 2025 the OCC announced that [[Adam J. Cohen]] had been named Senior Deputy Comptroller and Chief Counsel, to assume the role on August 11, 2025. The release describes his most recent post as Co-Head of the Financial Institutions Regulatory Group at "a major international law firm," where he advised on "banking charters, stablecoin and digital asset issues," and states that he had also held posts at the Federal Reserve Board and the Commodity Futures Trading Commission.[^13] A charter application for [[Erebor Bank]], N.A. dated June 11, 2025 bears a cover letter signed by Adam J. Cohen, Partner, [[Skadden, Arps, Slate, Meagher & Flom]] LLP, and names him as the applicant's contact person.[^14]
+
+### Officers who moved between the OCC and its regulated industry
+
+Dugan left the OCC on August 14, 2010. He joined the Citigroup board in October 2017, and was chairman from January 1, 2019.[^1][^4] [[Citibank]] is one of the nine national banks named in the OCC's 2025 and 2026 debanking reviews, and Citigroup is one of the clients that paid Gould above $5,000 for legal services through [[Jones Day]].[^15][^16]
+
+Mnuchin founded OneWest Bank Group and chaired it. Otting was its president and chief executive officer, and Brooks was its vice chairman from 2011 to 2014.[^5][^6][^10] Mnuchin as Treasury Secretary designated Brooks as Acting Comptroller on May 21, 2020, under the OCC's announcement of Otting's departure.[^8] In March 2024 investors led by Mnuchin's [[Liberty Strategic Capital]] put an aggregate of about $1.05 billion into the parent of Flagstar Bank under Investment Agreements that gave the Liberty Investors the right to nominate two directors, and the same month Otting became its chief executive officer.[^7][^17] The 2026 proxy statement lists Mnuchin as a Flagstar director since 2024, and lists Liberty-related holders with 74,999,994 shares, 17.99 percent.[^6][^18] Flagstar Financial is also one of the clients Gould reported as a Jones Day client.[^16]
+
+Brooks left the OCC on January 14, 2021. On April 20, 2021 [[Binance.US]] announced that he would join as chief executive officer effective May 1, 2021. The release quotes [[Changpeng Zhao]], "Founder and CEO of Binance," as saying that Brooks was "an esteemed leader with an unparalleled blend of experience across traditional financial services, government, and the digital assets industry," and its biography credits Brooks with having "granted the first federal bank charter to a cryptocurrency company."[^19] On November 4, 2021 [[Bitfury]] announced that Brooks had joined it as chief executive officer effective October 29, 2021, and that he had "most recently" served as chief executive officer of Binance.US.[^20]
+
+On February 10, 2022 Bitfury announced that Gould had been appointed Chief Legal Officer, reporting to Brooks, and that in the role he "engages with policymakers and regulators globally on behalf of Bitfury and its portfolio companies." The release states that Gould "authored the OCC's pathbreaking guidance on stablecoins, crypto custody activities, and blockchain validator node functions," and describes Bitfury's Crystal Blockchain platform as one that "helps law enforcement and private sector clients make crypto assets safer and more compliant."[^21] Banking Dive reported that Gould held the Bitfury post from February 2022 until September 2022 and has been a Jones Day partner in Washington since September 2022.[^22]
+
+Gould's nominee financial disclosure of February 21, 2025 lists Jones Day partner, September 2022 to present, and names among the clients that paid more than $5,000 for legal services through the firm the [[American Bankers Association]], [[Circle]] Internet Financial, Citigroup, [[JPMorgan Chase]], Flagstar Financial, [[Goldman Sachs]], [[Wells Fargo]], [[Capital One]], PNC, the [[Bank Policy Institute]] and the [[U.S. Chamber of Commerce]], and two confidential clients.[^16] The same report lists a managed account holding [[Palantir Technologies]], Coinbase and [[BlackRock]] shares in the $1,001 to $15,000 range.[^23] He was sworn in as Comptroller on July 15, 2025.[^11]
+
+Cohen's application cover letter for Erebor is dated June 11, 2025, the OCC's application record shows the application received on June 12, 2025, the OCC announced his appointment on July 30, 2025, and he assumed the post on August 11, 2025.[^13][^14][^24] The OCC's preliminary conditional approval of Erebor followed on October 15, 2025, in a letter to Wendy M. Goldberg of Skadden signed by Stephen A. Lybarger.[^25][^26] The December 12, 2025 OCC decision on the Paxos conversion is addressed to Mark Chorazak of Skadden.[^27] The same Cohen signed Interpretive Letter 1186 on November 18, 2025 and Bulletin 2026-50 on October 21, 2026.[^28][^29]
+
+### BCCI and the Bank of America examination
+
+Kerry and Brown state that by the fall of 1977 questions from an auditor of the OCC in London, responsible for reviewing [[Bank of America]]'s overseas holdings, had intensified the bank's concerns about BCCI, and that by February 1978 the OCC auditor had concluded that Bank of America was substantially at risk from BCCI. Their note for that finding cites the report of [[Joseph E. Vaez]], National Bank Examiner, London, dated February 15, 1978, in a memorandum to [[Robert R. Bench]].[^30] They also state that an OCC auditor based in London, Joseph Vaez, had determined that BCCI, still partly owned by Bank of America, had been making use of nominees in purchases of other banks, and that this information was developed by the OCC's foreign examination division and did not apparently reach the OCC examiners dealing with the National Bank of Georgia.[^31]
+
+In February 1978 Vaez submitted a report on BCCI that, in the account of [[Jonathan Beaty]] and [[S. C. Gwynne]] in *The Outlaw Bank*, characterized it as a bank dangerously out of control.[^32] Beaty and Gwynne wrote that the OCC claimed to have "lost" the memorandum and released it only after a congressional subpoena.[^33]
+
+The OCC's dealings with BCCI in the United States also ran through the [[National Bank of Georgia]] and [[Financial General Bankshares]]. In early 1978 [[Bert Lance]] sold his shares in the National Bank of Georgia to [[Ghaith R. Pharaon]]. Kerry and Brown state that within two weeks of the sale the OCC learned Lance was receiving "a tremendous salary," an airplane, office space and secretarial assistance from BCCI, and that the bank's president told the OCC that BCCI intended to invest in the United States with Lance as its business agent. They state that the OCC was filing suit against Lance, and that Heimann faced a choice between blocking a sale that could leave the bank with Lance and allowing a sale whose buyer might be a BCCI nominee. The OCC gave Pharaon permission to proceed, and his tender offer for 60 percent of the bank concluded on May 30, 1978. The report calls this the OCC taking "the conservative approach" of accepting Pharaon's account and permitting him to rescue the bank.[^3]
+
+The report states that the OCC "ultimately decided in both cases to accept assurances that its fears were unjustified," meaning the National Bank of Georgia purchase and the Financial General Bankshares application. On March 12, 1981 the OCC signed off on the Clifford and Altman takeover of Financial General Bankshares, on the understanding that BCCI would have no involvement with the bank's management, holding companies or financing.[^34] The report names [[Clark Clifford]] and [[Robert Altman]] as the Financial General Bankshares shareholders and states that their April 23, 1981 hearing statements created what it calls "loop-holes" regarding BCCI's future involvement. It also states that the [[Federal Reserve Board]] was the primary decision maker on that application, and that the Federal Reserve never placed the National Bank of Georgia sale beside it because the Georgia sale was regulated by the OCC.[^34]
+
+### The 1985 CIA report and the OCC
+
+Kerry and Brown state that the [[Central Intelligence Agency]] told the Treasury and the OCC in early 1985 that BCCI had secretly gained control of [[First American Bank]] (formerly Financial General Bankshares), a bank that neither agency regulated. The CIA's records show that the report was commissioned by Robert Bench, then head of the OCC's International Division, who has denied under oath having sought the information. The same records show [[Douglas Mulholland]], the Treasury's intelligence chief, as also having solicited it, and Mulholland also denies any recollection of having done so. The original 1985 report is missing and has not been located by the CIA, which reconstructed its contents at the Subcommittee's request. The report states that the testimony of Bench and Mulholland raises questions about their candor.[^35]
+
+### Crypto custody and stablecoin letters, 2020 to 2021
+
+On July 22, 2020, while Brooks was acting head, the OCC issued Interpretive Letter 1170, concluding that a national bank may provide cryptocurrency custody services on behalf of customers, including by holding the unique cryptographic keys associated with cryptocurrency.[^36] On September 21, 2020 the OCC Chief Counsel issued Interpretive Letter 1172, concluding that a national bank may hold deposits serving as reserves for certain stablecoins as a service to bank customers.[^37] On January 4, 2021 Interpretive Letter 1174 concluded that banks may act as nodes on an independent node verification network to verify customer payments, and may engage in certain stablecoin activities to facilitate payment transactions on a distributed ledger.[^38]
+
+### Anchorage Digital
+
+On January 13, 2021, the day Brooks announced he would leave office, the OCC announced conditional approval of the conversion of [[Anchorage Trust Company]], a South Dakota trust company, into [[Anchorage Digital Bank]], National Association. The release describes a national trust bank charter granted subject to an operating agreement setting capital, liquidity and risk management terms.[^39] The consent order of April 21, 2022 recites that the bank entered the Operating Agreement with the OCC on or about January 22, 2021, eight days after Brooks left office.[^40]
+
+The OCC issued a consent order against Anchorage Digital Bank on April 21, 2022 under Acting Comptroller Michael J. Hsu. The order, signed for the OCC by Assistant Deputy Comptroller Aaron Liechenstein and by six directors of the bank including Nathan McCauley, states that "as of 2021" the bank "failed to adopt and implement a compliance program that adequately covers the required BSA/AML program elements," including internal controls for customer due diligence, procedures for monitoring suspicious activity, BSA officer and staff, and training. The Comptroller's findings, which the bank neither admitted nor denied, cite 12 C.F.R. 21.21, 31 C.F.R. 1020.210(a)(2)(v) and the due diligence rules for correspondent accounts for foreign financial institutions, and state that the bank had violated the Operating Agreement.[^40][^41]
+
+On August 18, 2025, five weeks after Gould took office, the OCC terminated the consent order, signed by Liechenstein as Assistant Deputy Comptroller for Novel Bank Supervision, stating that "the safety and soundness of the Bank and its compliance with laws and regulations does not require the continued existence of the Order."[^42] On February 9, 2026 Supervisory Condition Letter 2026-01, signed by Liechenstein, informed the board that the OCC had authorized termination of the January 22, 2021 Operating Agreement because the bank "has achieved compliance with each of the Operating Agreement's ten actionable articles."[^43]
+
+### Interpretive Letter 1179 and the non-objection requests
+
+On November 18, 2021 the OCC Chief Counsel, Benjamin W. McDonough, issued Interpretive Letter 1179. It states that a bank engaging in the activities addressed in the three earlier letters should notify its supervisory office in writing and "should not engage in the activities until it receives written notification of the supervisory office's non-objection."[^44]
+
+The OCC's summary of requests made under that letter lists twenty-one formal supervisory non-objection requests, received between January 2022 and September 2024. Eight were withdrawn, among them three requests to hold deposits serving as reserves backing a stablecoin (initial requests of January 6, January 20 and December 30, 2022, withdrawn in 2023) and requests for crypto custody services (March 30, 2022, withdrawn March 27, 2023; June 16, 2022, withdrawn June 8, 2023). Nine received a supervisory non-objection, including internal-blockchain payment systems (July 7, 2022, non-objection May 5, 2023; February 2023 requests, non-objections in September and October 2023; a request of September 5, 2024, non-objection November 21, 2024). In four the OCC communicated that Interpretive Letter 1179 was not applicable.[^45]
+
+The Republican staff of the House Financial Services Committee wrote in a December 2025 report that the letter required each supervised institution to receive a non-objection before engaging in digital asset activities, called it "a sudden policy reversal," and stated that several digital asset firms whose conditional approvals to establish a national trust bank "languished without a final determination from the OCC."[^46] The same report attributes the "pause" letters to the FDIC. On February 5, 2025 the FDIC released 175 documents related to its supervision of banks engaged in or seeking crypto-related activities, after earlier releasing 25 pause letters sent to 24 institutions.[^47] The House report counts at least 30 digital asset entities or individuals that lost access to financial services.[^46]
+
+### Rescissions and later letters, 2025
+
+On March 7, 2025 Acting Comptroller Hood signed Interpretive Letter 1183, which states that the OCC "has determined that Interpretive Letter 1179 is no longer necessary" and rescinds it. The letter reaffirms that the custody, distributed ledger and stablecoin activities in Letters 1170, 1172 and 1174 are permissible, and says the rescission is "intended to reduce burden, encourage responsible innovation, and enhance transparency."[^48] The House staff report adds that the OCC withdrew two 2023 interagency statements on crypto-asset risks and liquidity risks, and on March 20, 2025 announced that it would no longer examine for reputation risk.[^46] On May 7, 2025 Interpretive Letter 1184 responded to a request to confirm that banks may buy and sell custodied crypto-assets at the customer's direction and may use sub-custodians subject to third-party risk management, and it concluded that a bank acting as a fiduciary must comply with 12 C.F.R. part 9 or part 150.[^49] On November 18, 2025 Interpretive Letter 1186, signed by Cohen, confirmed that a national bank may pay blockchain network fees and hold crypto-assets as principal in amounts it reasonably anticipates needing for those fees, as an activity incidental to banking.[^28]
+
+### National trust bank charters
+
+On December 12, 2025 the OCC announced conditional approval of five national trust bank charter applications, and Gould said that new entrants "are good for consumers, the banking industry and the economy." Two were de novo charters, for First National Digital Currency Bank (Circle) and [[Ripple National Trust Bank]]. Three were conversions of state trust companies into national trust banks: [[BitGo Bank & Trust]], [[Fidelity Digital Assets]] and [[Paxos Trust Company]]. The OCC said the five would join approximately 60 other national trust banks it supervises.[^50]
+
+The approval letters are addressed to counsel or company legal staff. Circle's went to Circle Internet Financial, LLC, for First National Digital Currency Bank, National Association (control number 2025-Charter-342299), and recites that Circle Group planned to move USDC issuance to a New York limited purpose trust company, with the bank managing the USDC reserve on a directed basis and acting as collateral trustee. The OCC received seven comment letters on it and imposed a minimum of $6.05 million in tier 1 capital.[^51] Ripple's went to Ripple Labs Inc. (control number 2025-Charter-342347), recites that [[Ripple]]'s RLUSD is issued by Standard Custody & Trust Company, LLC under a New York limited purpose trust charter, received nine comment letters, and set a minimum of $11.7 million in tier 1 capital.[^52] BitGo's went to Gibson, Dunn & Crutcher LLP, for conversion of BitGo Trust Company, Inc., of Sioux Falls, South Dakota (control number 2025-Conversion-342474; application filed July 14, 2025), and set a minimum of $8.7 million in tier 1 capital.[^53] Fidelity's went to Sidley Austin LLP, for conversion of Fidelity Digital Asset Services, LLC, wholly owned by FMR LLC, and states that the resulting bank "intends to issue its own stablecoin"; it set a minimum of $25 million in tier 1 capital.[^54] Paxos's went to Skadden, Arps, Slate, Meagher & Flom LLP, recites that Paxos Trust Company, LLC is owned through Paxos Holdings, LLC by Kabompo Holdings, Ltd., a Cayman Islands company that would be the bank's ultimate parent, states that the OCC considered a New York Department of Financial Services consent order against the company and imposed conditions on its compliance program, conditions the bank's offering of Global Dollar (USDG) on a written determination of no objection, and set a minimum of $15 million in tier 1 capital.[^27]
+
+The OCC's application records give the filing and decision dates. Fidelity's conversion application was received on June 11, 2025, Circle's charter application on June 30, 2025, Ripple's on July 2, 2025, BitGo's on July 14, 2025 and Paxos's on August 12, 2025. All five were approved on December 12, 2025. Paxos's application, prepared through Skadden, was received the day after Cohen assumed the Chief Counsel post on August 11, 2025. The BitGo, Fidelity and Paxos conversions are recorded as consummated that day.[^55][^56][^57][^58][^59] Circle's charter is recorded as consummated on July 24, 2026, and Ripple's on October 26, 2026.[^56][^57] The Block reported Circle's announcement of final approval on July 10, 2026, with USDC issuance to remain outside the bank, and Ripple's announcement of final approval on October 26, 2026.[^60][^61]
+
+### Erebor and the Warren correspondence
+
+On October 15, 2025 the OCC granted Erebor Bank, N.A. a preliminary conditional approval. Gould's release states: "Erebor is the first de novo bank to receive a preliminary conditional approval since I arrived at the OCC."[^25] The approval letter, signed by Stephen A. Lybarger, Senior Deputy Comptroller, states that "the OCC has granted preliminary conditional approval only," and, in addressing the merger of Erebor Group, Inc. into the bank, that after the merger "The Bank will not have a holding company."[^62] The OCC's application record shows the application received on June 12, 2025 and the charter consummated on February 6, 2026.[^24]
+
+On February 25, 2026 Senator [[Elizabeth Warren]] wrote to Gould asking whether the OCC's process for the charter "was contaminated by backroom political manipulation," and requested documents on the agency's meetings with Erebor and on Cohen's recusal.[^63] Warren's letter names [[Palmer Luckey]], [[Joe Lonsdale]] and [[Peter Thiel]] as Erebor investors. Gould's reply, dated March 12, 2026 and posted by the Senate Banking Committee, states that "the OCC will disregard all politicized efforts by Congress 'to directly subvert the regulatory process,'" that "[t]o the extent that I have relationships with individuals with business before the OCC, I comply with applicable ethics laws and regulations," and that "I will not comment on media allegations about Erebor's fundraising memo."[^64] On April 22, 2026 Warren wrote again, attaching an Erebor "Banking Memo" whose timeline entry reads "Co-Founder's unique connectivity to banking regulators (especially Jonathan Gould, next Comptroller) + Palmer's political network will get this done." Her letter asks whether Gould had a prior relationship with Erebor co-founder [[Jacob Hirshman]], "a former executive at Circle Financial, one of your former clients," whether he had a prior relationship with Peter Thiel, and whether Cohen had recused himself or received an ethics waiver.[^65]
+
+### World Liberty Trust Company
+
+On August 14, 2026 the OCC granted preliminary conditional approval in Corporate Decision No. 1385 to World Liberty Trust Company, National Association, of Bay Harbor Islands, Florida (control number 2026-Charter-344521), addressed to SC Financial Technologies, LLC and signed by Stephen A. Lybarger. The decision describes the bank as a wholly owned subsidiary of WLTC Holdings LLC that plans to issue USD1, "assuming this role from BitGo Bank & Trust, National Association (BitGo), the current exclusive issuer and custodian for USD1." Commenters raised conflicts of interest involving President Trump and his family, Alexander and Zachary Witkoff, and United Arab Emirati investors in [[World Liberty Financial]]. The OCC's reply states that "Approvals of applications such as this are made under authority delegated by the Comptroller to career staff," and that it received passivity commitments from certain U.S. and non-U.S. investors in World Liberty Financial. The decision sets a minimum of $20 million in tier 1 capital.[^66]
+
+The application for the bank was filed January 5, 2026, and the decision carries Proposed Charter No. 25407.[^66][^67] The decision records seven comments from four commenters, imposes seven conditions, and attaches passivity commitments from three investors, DT Marks SC LLC, StringZ Holding RSC (DE) LLC and AMGUS, LLC. Condition 2 requires the bank to conform, cease or divest its proposed stablecoin issuance and redemption activities to comply with the GENIUS Act, to be determined in the OCC's sole discretion. The decision states that comments on purchases of the WLFI token and on the Emoluments Clause, and on review by the Committee on Foreign Investment in the United States, are outside the scope of the OCC's review.[^66]
+
+### The GENIUS Act rule
+
+The OCC issued Bulletin 2026-50 on October 21, 2026, announcing a final rule implementing the [[GENIUS Act]] for payment stablecoin issuers under its jurisdiction, signed by Cohen as Senior Deputy Comptroller and Chief Counsel. The bulletin states that the rule applies to national banks and their subsidiaries, federal savings associations, federal branches, foreign payment stablecoin issuers and certain nonbank applicants, and takes effect January 18, 2027. It adds that the OCC published its proposed rule on February 25, 2026 and that the proposal appeared in the Federal Register on March 2, 2026.[^29] The final rule was published in the Federal Register on October 23, 2026 at 91 Fed. Reg. 67000 to 67194 as document 2026-21706 (Docket ID OCC-2025-0372), signed by Gould.[^68]
+
+The docket carries the OCC's summaries of meetings held between April 27 and June 24, 2026 with Stripe (April 27), the American Bankers Association (April 29), Accenture, Agora and a party listed as "the Mona Armande" (April 30), Metrika (May 1), Paradigm Tempo (May 14), Fidelity Digital Assets, Fidelity Investments and Gray Company (May 19), Circle (May 22) and Coinbase (June 24).[^69]
+
+### Debanking reviews
+
+On December 10, 2025 the OCC released preliminary findings from its supervisory review of debanking at the nine largest national banks it supervises: [[JPMorgan Chase]] Bank, Bank of America, Citibank, Wells Fargo Bank, U.S. Bank, Capital One, PNC Bank, TD Bank and BMO Bank. The review was conducted under the President's executive order "Guaranteeing Fair Banking for All Americans." The release states that between 2020 and 2023 the nine banks had maintained policies restricting access by sector, among them oil and gas exploration, coal mining, firearms, private prisons, tobacco, adult entertainment and digital assets.[^15] On October 14, 2026 the OCC released its report, stating that between 2020 and September 2025 all nine banks had policies or practices that may have required, encouraged or otherwise influenced the denial or limitation of services on the basis of political or religious beliefs or lawful business activities. Gould said the report "provides irrefutable evidence" that the largest banks had denied, debanked and discriminated against customers and lawful businesses. The OCC reviewed nearly 100,000 complaints and approximately 50,000 documents of about 420,000 pages from the banks.[^70]
+
+### The March 2023 bank failures
+
+In his statement of March 28, 2023 FDIC Chairman [[Martin Gruenberg]] told the Senate Banking Committee that Silicon Valley Bank was closed by the California Department of Financial Protection and Innovation on March 10, 2023, that the Federal Reserve was its "primary federal regulator," and that Signature Bank was closed by the New York State Department of Financial Services on March 12. He stated that the FDIC Board voted unanimously on March 12 to recommend a systemic risk determination, and that the Federal Reserve Board made a similar recommendation the same day.[^71] On May 18, 2023 Acting Comptroller Michael Hsu told the same committee: "None of the four large banks that failed were regulated by the OCC."[^72]
 
 ### Footnotes
 
-[^1]: Beaty, Jonathan and Gwynne, S. C. *The Outlaw Bank: A Wild Ride into the Secret Heart of BCCI*. New York: Random House, 1993, p. 12.
-[^2]: Beaty, Jonathan and Gwynne, S. C. *The Outlaw Bank: A Wild Ride into the Secret Heart of BCCI*. New York: Random House, 1993, p. 382.
+[^1]: Office of the Comptroller of the Currency, "John C. Dugan, 29th Comptroller of the Currency," https://www.occ.gov/about/who-we-are/history/previous-comptrollers/bio-29-john-dugan.html.
+[^2]: Office of the Comptroller of the Currency, "John G. Heimann, 24th Comptroller of the Currency," https://www.occ.gov/about/who-we-are/history/previous-comptrollers/bio-24-john-heimann.html.
+[^3]: John Kerry and Hank Brown, *The BCCI Affair*, report to the Senate Committee on Foreign Relations, S. Prt. 102-140 (December 1992), chapter 12, "The Regulators," section "The OCC and John Heimann," https://irp.fas.org/congress/1992_rpt/bcci/12reg.htm (Committee softcopy as posted by the Federation of American Scientists).
+[^4]: Citigroup Inc., "Michael O'Neill to Retire as Chairman of Citi's Board of Directors; Director John C. Dugan Selected as Next Chairman," press release, November 5, 2018, https://citigroup.com/global/news/press-release/2018/michael-o-neill-to-retire-as-chairman-of-citi-s-board-of-directors-director-john-c-dugan-selected-as-next-chairman.
+[^5]: Office of the Comptroller of the Currency, "Joseph M. Otting, 31st Comptroller of the Currency," https://occ.gov/about/who-we-are/history/previous-comptrollers/bio-comptroller-joseph-otting.html.
+[^6]: Flagstar Financial, Inc. (formerly New York Community Bancorp, Inc.), definitive proxy statement (DEF 14A) for the June 9, 2026 annual meeting, director biography of Steven T. Mnuchin ("He founded OneWest Bank Group LLC and served as its Chairman and Chief Executive Officer until its sale to CIT Group Inc."), https://www.sec.gov/Archives/edgar/data/0000910073/000091007326000039/fbc-20260430.htm.
+[^7]: Flagstar Financial, Inc., DEF 14A (2026), director biography of Joseph M. Otting (appointed President and Chief Executive Officer of the Bank effective April 1, 2024; employee March 6, 2024; Board member March 11, 2024; Executive Chairman June 5, 2024), https://www.sec.gov/Archives/edgar/data/0000910073/000091007326000039/fbc-20260430.htm.
+[^8]: Office of the Comptroller of the Currency, news release NR 2020-66, "Comptroller of the Currency Joseph Otting to Step Down, Brian P. Brooks to Become Acting Comptroller of the Currency on May 29, 2020," May 21, 2020, https://www.occ.gov/news-issuances/news-releases/2020/nr-occ-2020-66.html.
+[^9]: Office of the Comptroller of the Currency, news release NR 2021-7, "Brian P. Brooks to Step Down, Blake Paulson to Become Acting Comptroller of the Currency on January 14, 2021," January 13, 2021, https://occ.gov/news-issuances/news-releases/2021/nr-occ-2021-7.html.
+[^10]: Office of the Comptroller of the Currency, "Brian P. Brooks," Acting Comptroller biography, https://www.occ.gov/about/who-we-are/history/previous-comptrollers/previous-acting-comptrollers/bio-brian-brooks.html.
+[^11]: Office of the Comptroller of the Currency, news release NR 2025-70, "Jonathan V. Gould Takes Office as the 32nd Comptroller of the Currency," July 15, 2025, https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-70.html.
+[^12]: Office of the Comptroller of the Currency, news release NR 2025-67, Acting Comptroller Rodney E. Hood statement on the confirmation of Jonathan Gould, July 11, 2025, https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-67.html.
+[^13]: Office of the Comptroller of the Currency, news release NR 2025-76, "Adam Cohen Named OCC Chief Counsel," July 30, 2025, https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-76.html.
+[^14]: Erebor Bank, N.A., charter application as posted by the Office of the Comptroller of the Currency, cover letter of Adam J. Cohen, Skadden, Arps, Slate, Meagher & Flom LLP, Washington, D.C., dated June 11, 2025 (Public Volume, pages 4 and 6, listing Cohen as Partner and contact person), https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/erebor-bank.pdf.
+[^15]: Office of the Comptroller of the Currency, news release NR 2025-123, "OCC Releases Preliminary Findings from Its Review of Large Banks' Debanking Activities," December 10, 2025, https://occ.gov/news-issuances/news-releases/2025/nr-occ-2025-123.html.
+[^16]: Jonathan V. Gould, OGE Form 278e, Nominee Report, February 21, 2025, Parts 1 and 4 (Jones Day partner, September 2022 to present; sources of compensation above $5,000 as a client of Jones Day), copy at https://www.documentcloud.org/documents/25971850-gould-jonathan-final278/ and tabulated at https://projects.propublica.org/trump-team-financial-disclosures/appointees/gould-jonathan/.
+[^17]: Flagstar Financial, Inc., DEF 14A (2026), "Certain Relationships and Related Transactions" (Investment Agreements of March 2024 with the Liberty Investors, the Hudson Bay Investors and the Reverence Investors, aggregate investment of approximately $1.05 billion; Liberty Investors' right to nominate two directors; Steven T. Mnuchin as Founder and Managing Director of Liberty Strategic Capital), https://www.sec.gov/Archives/edgar/data/0000910073/000091007326000039/fbc-20260430.htm.
+[^18]: Flagstar Financial, Inc., DEF 14A (2026), "Security Ownership of Certain Beneficial Owners" (Liberty 77 Capital L.P., Liberty Strategic Capital (CEN) Holdings, LLC and Steven T. Mnuchin, 74,999,994 shares, 17.99 percent), https://www.sec.gov/Archives/edgar/data/0000910073/000091007326000039/fbc-20260430.htm.
+[^19]: Binance.US, "Former Acting Comptroller of the Currency Brian P. Brooks to Join Binance.US as Chief Executive Officer," Business Wire, April 20, 2021, https://www.businesswire.com/news/home/20210420005620/en/Former-Acting-Comptroller-of-the-Currency-Brian-P.-Brooks-to-Join-Binance.US-as-Chief-Executive-Officer.
+[^20]: Bitfury Group, "Bitfury Appoints Former United States Acting Comptroller of the Currency Brian P. Brooks Chief Executive Officer," Business Wire, November 4, 2021, https://www.businesswire.com/news/home/20211104005386/en/Bitfury-Appoints-Former-United-States-Acting-Comptroller-of-the-Currency-Brian-P.-Brooks-Chief-Executive-Officer.
+[^21]: Bitfury Group, "Bitfury Group Appoints Former OCC Senior Deputy Comptroller and Chief Counsel Jonathan Gould Chief Legal Officer," Business Wire, February 10, 2022, https://www.businesswire.com/news/home/20220209006230/en/Bitfury-Group-Appoints-Former-OCC-Senior-Deputy-Comptroller-and-Chief-Counsel-Jonathan-Gould-Chief-Legal-Officer.
+[^22]: Banking Dive, "OCC vet tapped to lead agency: Jonathan Gould," https://www.bankingdive.com/news/occ-vet-tapped-lead-agency-jonathan-gould/739898/ (Bitfury chief legal officer from February 2022 until September 2022; Jones Day partner from September 2022).
+[^23]: Gould, OGE Form 278e, Nominee Report, February 21, 2025, Part 6 and Part 7 (managed account holdings including Palantir Technologies Inc., Coinbase Global Inc. and BlackRock Inc. at $1,001 to $15,000 each), https://projects.propublica.org/trump-team-financial-disclosures/appointees/gould-jonathan/.
+[^24]: OCC Corporate Applications Search, record for OCC Control No. 2025-Charter-342076 (Erebor Bank, NA, Columbus, Ohio): Receipt 06/12/2025; Approved 10/15/2025; Consummated/Effective 02/06/2026, https://apps.occ.gov/CAS/home/list?fromDte=2025-01-01&toDte=2026-12-01&ctrlNumber=2025-Charter-342076.
+[^25]: Office of the Comptroller of the Currency, news release NR 2025-101, "OCC Announces Conditional Approval for Chartering Erebor Bank," October 15, 2025, https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-101.html.
+[^26]: Office of the Comptroller of the Currency, conditional approval letter to Wendy M. Goldberg, Skadden, Arps, Slate, Meagher & Flom LLP, signed by Stephen A. Lybarger, October 15, 2025, re Erebor Bank, National Association, OCC Control No. 2025-Charter-342076, Proposed Charter No. 25357. https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-101a.pdf
+[^27]: OCC conditional approval letter to counsel, Skadden, Arps, Slate, Meagher & Flom LLP, Paxos Trust Company, LLC conversion, OCC Control No. 2025-Conversion-342828, December 12, 2025, https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125e.pdf.
+[^28]: Office of the Comptroller of the Currency, Interpretive Letter 1186, "Authority of National Banks to Hold Crypto-Assets as Principal and Pay Crypto-Asset Network Fees as Incidental to a Permissible Banking Activity," November 18, 2025, signed by Adam J. Cohen, Senior Deputy Comptroller and Chief Counsel, https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2025/int1186.pdf.
+[^29]: Office of the Comptroller of the Currency, Bulletin 2026-50, "GENIUS Act Regulations: Final Rule," October 21, 2026, signed by Adam J. Cohen, Senior Deputy Comptroller and Chief Counsel, https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html.
+[^30]: Kerry and Brown, *The BCCI Affair*, chapter 3, "The Origin and Early Years of BCCI," and note 75: "Office of Comptroller of the Currency Report of Joseph Vaez, February 15, 1978, memo to Robert R. Bench from J.E. Vaez, National Bank Examiner London regarding BCCI Holdings (Luxembourg)." https://irp.fas.org/congress/1992_rpt/bcci/03hist.htm.
+[^31]: Kerry and Brown, *The BCCI Affair*, chapter 12, "The Regulators," section on the National Bank of Georgia, and note 9, https://irp.fas.org/congress/1992_rpt/bcci/12reg.htm.
+[^32]: Jonathan Beaty and S. C. Gwynne, *The Outlaw Bank: A Wild Ride into the Secret Heart of BCCI* (New York: Random House, 1993), p. 12.
+[^33]: Beaty and Gwynne, *The Outlaw Bank* (New York: Random House, 1993), p. 382.
+[^34]: Kerry and Brown, *The BCCI Affair*, chapter 12, "The Regulators," sections on Financial General Bankshares and "The Federal Reserve," https://irp.fas.org/congress/1992_rpt/bcci/12reg.htm.
+[^35]: Kerry and Brown, *The BCCI Affair*, chapter 11, "The CIA, BCCI and Foreign Intelligence," sections on the 1985 report (notes 21 and 22), https://irp.fas.org/congress/1992_rpt/bcci/11intel.htm.
+[^36]: Office of the Comptroller of the Currency, Interpretive Letter 1170, "Authority of a National Bank to Provide Cryptocurrency Custody Services for Customers," July 22, 2020, https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2020/int1170.pdf.
+[^37]: Office of the Comptroller of the Currency, Interpretive Letter 1172, "OCC Chief Counsel's Interpretation on National Bank and Federal Savings Association Authority to Hold Stablecoin Reserves," September 21, 2020, https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2020/int1172.pdf.
+[^38]: Office of the Comptroller of the Currency, Interpretive Letter 1174, "OCC Chief Counsel's Interpretation on National Bank and Federal Savings Association Authority to Use Independent Node Verification Networks and Stablecoins for Payment Activities," January 4, 2021, https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2021/int1174.pdf.
+[^39]: Office of the Comptroller of the Currency, news release NR 2021-6, "OCC Conditionally Approves Conversion of Anchorage Digital Bank," January 13, 2021, https://www.occ.gov/news-issuances/news-releases/2021/nr-occ-2021-6.html.
+[^40]: Office of the Comptroller of the Currency, Consent Order, In the Matter of Anchorage Digital Bank, National Association, Sioux Falls, South Dakota, AA-ENF-2022-7 (enforcement action 2022-010), April 21, 2022, signed by Aaron Liechenstein, Assistant Deputy Comptroller, Other Specialty Supervision, and by six directors including Nathan McCauley, https://www.occ.gov/static/enforcement-actions/ea2022-010.pdf.
+[^41]: Office of the Comptroller of the Currency, news release NR 2022-41, "OCC Issues Consent Order Against Anchorage Digital Bank," April 21, 2022, https://www.occ.gov/news-issuances/news-releases/2022/nr-occ-2022-41.html.
+[^42]: Office of the Comptroller of the Currency, Order Terminating the Consent Order, In the Matter of Anchorage Digital Bank, National Association, AA-ENF-2025-44, signed August 18, 2025 by Aaron Liechenstein, Assistant Deputy Comptroller for Novel Bank Supervision, https://www.occ.gov/static/enforcement-actions/eaAA-ENF-2025-44.pdf.
+[^43]: Office of the Comptroller of the Currency, Supervisory Condition Letter 2026-01, "Termination of Operating Agreement," February 9, 2026, to the Board of Directors of Anchorage Digital Bank National Association, signed by Aaron Liechenstein, Assistant Deputy Comptroller, Novel Bank Supervision, https://www.occ.treas.gov/topics/charters-and-licensing/interpretations-and-actions/2026/scl2026-01.pdf.
+[^44]: Office of the Comptroller of the Currency, Interpretive Letter 1179, "Chief Counsel's Interpretation Clarifying: (1) Authority of a Bank to Engage in Certain Cryptocurrency Activities; and (2) Authority of the OCC to Charter a National Trust Bank," November 18, 2021, signed by Benjamin W. McDonough, Senior Deputy Comptroller and Chief Counsel, https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2021/int1179.pdf.
+[^45]: Office of the Comptroller of the Currency, "Summary of Interpretive Letter 1179 Requests" (twenty-one formal supervisory non-objection requests, January 2022 to September 2024), https://occ.gov/topics/laws-and-regulations/interpretations-and-precedents/summary-of-interpretive-letter-1179-requests.html.
+[^46]: House Committee on Financial Services, Republican staff, "Operation Choke Point 2.0: Biden's Debanking of Digital Assets," final staff report, released December 1, 2025, pp. 2, 14-15, 34, 41 (sections "III. The OCC" and "IV. The OCC"), https://financialservices.house.gov/UploadedFiles/2025-11-30_--_FSC_Debanking_Report_FINAL_1.pdf; committee release at https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=410927.
+[^47]: Federal Deposit Insurance Corporation, "FDIC Releases Documents Related to Supervision of Crypto-Related Activities," press release, February 5, 2025, https://www.fdic.gov/news/press-releases/2025/fdic-releases-documents-related-supervision-crypto-related-activities.
+[^48]: Office of the Comptroller of the Currency, Interpretive Letter 1183, "OCC Letter Addressing Certain Crypto-Asset Activities," March 7, 2025, signed by Rodney E. Hood, Acting Comptroller, https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2025/int1183.pdf.
+[^49]: Office of the Comptroller of the Currency, Interpretive Letter 1184, "Clarification of Bank Authority Regarding Crypto-Asset Custody Services," May 7, 2025, signed by Rodney E. Hood, Acting Comptroller, https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2025/int1184.pdf.
+[^50]: Office of the Comptroller of the Currency, news release NR 2025-125, "OCC Announces Conditional Approvals for Five National Trust Bank Charter Applications," December 12, 2025, https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125.html.
+[^51]: OCC conditional approval letter to counsel, Assistant General Counsel, Circle Internet Financial, LLC, First National Digital Currency Bank, National Association (proposed), OCC Control No. 2025-Charter-342299, December 12, 2025, https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125a.pdf.
+[^52]: OCC conditional approval letter to counsel, Ripple Labs Inc., Ripple National Trust Bank (proposed), OCC Control No. 2025-Charter-342347, December 12, 2025, https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125b.pdf.
+[^53]: OCC conditional approval letter to counsel, Gibson, Dunn & Crutcher LLP, BitGo Trust Company, Inc. conversion, OCC Control No. 2025-Conversion-342474, December 12, 2025, https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125c.pdf.
+[^54]: OCC conditional approval letter to counsel, Sidley Austin LLP, Fidelity Digital Asset Services, LLC conversion, OCC Control Nos. 2025-Conversion-342359 and 2025-Charter-343796, December 12, 2025, https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125d.pdf.
+[^55]: OCC Corporate Applications Search, record for OCC Control No. 2025-Conversion-342359 (Fidelity Digital Assets): Receipt 06/11/2025; Approved 12/12/2025; Consummated/Effective 12/12/2025, https://apps.occ.gov/CAS/home/list?fromDte=2025-01-01&toDte=2026-12-01&ctrlNumber=2025-Conversion-342359.
+[^56]: OCC Corporate Applications Search, record for OCC Control No. 2025-Charter-342299 (First National Digital Currency Bank, N.A.): Receipt 06/30/2025; Approved 12/12/2025; Consummated/Effective 07/24/2026, https://apps.occ.gov/CAS/home/list?fromDte=2025-01-01&toDte=2026-12-01&ctrlNumber=2025-Charter-342299.
+[^57]: OCC Corporate Applications Search, record for OCC Control No. 2025-Charter-342347 (Ripple National TR Bank): Receipt 07/02/2025; Approved 12/12/2025; Consummated/Effective 10/26/2026, https://apps.occ.gov/CAS/home/list?fromDte=2025-01-01&toDte=2026-12-01&ctrlNumber=2025-Charter-342347.
+[^58]: OCC Corporate Applications Search, record for OCC Control No. 2025-Conversion-342474 (BitGo): Receipt 07/14/2025; Approved 12/12/2025; Consummated/Effective 12/12/2025, https://apps.occ.gov/CAS/home/list?fromDte=2025-01-01&toDte=2026-12-01&ctrlNumber=2025-Conversion-342474.
+[^59]: OCC Corporate Applications Search, record for OCC Control No. 2025-Conversion-342828 (Paxos): Receipt 08/12/2025; Approved 12/12/2025; Consummated/Effective 12/12/2025, https://apps.occ.gov/CAS/home/list?fromDte=2025-01-01&toDte=2026-12-01&ctrlNumber=2025-Conversion-342828.
+[^60]: The Block, "Stablecoin firm Circle wins final OCC approval to open national trust bank," July 10, 2026, reporting Circle's announcement, https://www.theblock.co/news/regulation/2026-07-10-stablecoin-firm-circle-wins-final-occ-approval-to-open-national-trust-bank-407876.
+[^61]: The Block, "Ripple gains final OCC approval to launch national trust bank and bring RLUSD under federal oversight," October 26, 2026, reporting Ripple's announcement, https://theblock.co/news/regulation/2026-10-26-ripple-gains-final-occ-approval-rlusd-431810.
+[^62]: OCC preliminary conditional approval letter to Erebor Group, Inc., Control No. 2025-Charter-342076, October 15, 2025, signed by Stephen A. Lybarger, Senior Deputy Comptroller, https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-101a.pdf.
+[^63]: Letter from Senator Elizabeth Warren to Comptroller Jonathan Gould, February 25, 2026, as posted by the Senate Banking Committee, https://www.banking.senate.gov/imo/media/doc/20260225_warren_to_occ_erebor.pdf (copy in erebor
+[^64]: Letter from Comptroller Jonathan Gould to Senator Elizabeth Warren, March 12, 2026, https://www.banking.senate.gov/imo/media/doc/20260316_response_to_20260225lettertooccreereborapproval.pdf.
+[^65]: Letter from Senator Elizabeth Warren to Comptroller Jonathan Gould, April 22, 2026, with Attachment A (Erebor Bank National Association, "Banking Memo"), https://www.banking.senate.gov/imo/media/doc/attachment_a.pdf. The memo is attributed to Erebor by Warren.
+[^66]: Office of the Comptroller of the Currency, Corporate Decision No. 1385, preliminary conditional approval of World Liberty Trust Company, National Association, Bay Harbor Islands, Florida, OCC Control No. 2026-Charter-344521, August 14, 2026, signed by Stephen A. Lybarger, Senior Deputy Comptroller, https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf.
+[^67]: World Liberty Trust Company, National Association, application to organize filed January 5, 2026, public volume, including the public notice of the application, https://www.occ.gov/topics/charters-and-licensing/public-comment/world-liberty-trust-company-n-a.pdf.
+[^68]: Office of the Comptroller of the Currency, "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the Currency," final rule, 91 Fed. Reg. 67000-67194 (October 23, 2026), document number 2026-21706, RIN 1557-AF41, Docket ID OCC-2025-0372, signed by Jonathan V. Gould, https://www.federalregister.gov/documents/2026/10/23/2026-21706.
+[^69]: Regulations.gov, Docket OCC-2025-0372, supporting documents OCC-2025-0372-0332 through -0357 (summaries of meetings of April 27 to June 24, 2026), as listed in the Federal Register record for document 2026-21706.
+[^70]: Office of the Comptroller of the Currency, news release NR 2026-90, "OCC Releases Report on Large Banks' Debanking Activities," October 14, 2026, https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-90.html.
+[^71]: Martin J. Gruenberg, Chairman, FDIC, testimony before the Senate Committee on Banking, Housing, and Urban Affairs, "Recent Bank Failures and the Federal Regulatory Response," March 28, 2023, https://www.banking.senate.gov/imo/media/doc/Gruenberg%20Testimony%203-28-23.pdf.
+[^72]: Michael J. Hsu, Acting Comptroller of the Currency, oral statement before the Senate Committee on Banking, Housing, and Urban Affairs, May 18, 2023, https://occ.treas.gov/news-issuances/congressional-testimony/2023/ct-occ-2023-45-oral.pdf.
