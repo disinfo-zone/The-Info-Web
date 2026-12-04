@@ -29,7 +29,7 @@ relations:
     start: 2018-08
     fn: 2
 created: 2026-10-02
-updated: 2026-10-02
+updated: 2026-12-04
 ---
 
 EarthTech International, Inc. (ETI) is a research company in [[Austin, Texas]] whose president and chief executive officer is [[Hal Puthoff]]. Puthoff is also the director of the [[Institute for Advanced Studies at Austin]] (IASA), and the filings of [[To The Stars Academy of Arts & Science]] with the [[Securities and Exchange Commission]] state that he has held both positions since 1985.[^1]
@@ -56,6 +56,8 @@ The two statements of work are described in the filing as related-party transact
 
 EarthTech appears as a cited source in the Defense Intelligence Agency's FY2009 "Acquisition Threat Support" series of Advanced Aerospace Weapon System Applications (AAWSA) reference documents, released under PURSUE in 2026. "High-Frequency Gravitational Wave Communications" (DOW-UAP-D140, April 6, 2010) cites the earthtech.org/hfgw2/ conference series as the venue where high-frequency gravitational-wave papers were presented.[^6] "Concepts for Extracting Energy From the Quantum Vacuum" (DOW-UAP-D142, April 6, 2010) acknowledges EarthTech staff S. Little and M. Little for technical contributions alongside [[Hal Puthoff]].[^7] "The Role of Superconductors in Gravity Research" (DOW-UAP-D131, March 23, 2010) cites the earthtech.org Hathaway Nightmare List as a reference.[^6]
 
+EarthTech is also the author affiliation on at least one DIRD outright. The unredacted title page of "Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering" (DOW-UAP-D132, DIA-08-1003-015, March 29, 2010) credits "[[Hal Puthoff|H.E. Puthoff]], Ph.D., EarthTech International, Inc., 11855 Research Blvd., Austin, Texas 78759," masked in the PURSUE release as "AAP Person 57."[^8] The DIA's own FY2009 review of AAWSAP contract deliverables maps the corresponding deliverable "Space-Time Modifications for Spaceflight Applications" to that pseudonym at EarthTech, while the antigravity, wormholes, and vacuum-energy deliverables map to a second EarthTech pseudonym, "MP Person 58," resolved to [[Eric Davis]].[^9] The same title was published by Puthoff in the Journal of the British Interplanetary Society 63 (3), 82-89 (2010).[^10]
+
 ### Footnotes
 
 [^1]: To The Stars Academy of Arts and Science Inc., Form 1-K for fiscal 2017, filed April 30, 2018, Item 3 biographies. https://www.sec.gov/Archives/edgar/data/1710274/000114420418023727/0001144204-18-023727.txt
@@ -65,3 +67,6 @@ EarthTech appears as a cited source in the Defense Intelligence Agency's FY2009 
 [^5]: Google Patents, records for US5845220A, US10361792B2 and US11777198B1, retrieved October 2, 2026. https://patents.google.com/patent/US5845220A/en , https://patents.google.com/patent/US10361792B2/en and https://patents.google.com/patent/US11777198B1/en
 [^6]: Defense Intelligence Agency, Defense Warning Office, "High-Frequency Gravitational Wave Communications," DOW-UAP-D140, April 6, 2010; "The Role of Superconductors in Gravity Research," DOW-UAP-D131, March 23, 2010, Acquisition Threat Support, PURSUE Release 06. https://www.war.gov/UFO/
 [^7]: Defense Intelligence Agency, Defense Warning Office, "Concepts for Extracting Energy From the Quantum Vacuum," DOW-UAP-D142, April 6, 2010, Acquisition Threat Support, PURSUE Release 06 (acknowledgments). https://www.war.gov/UFO/
+[^8]: Defense Intelligence Agency, Defense Warning Office, "Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering," Acquisition Threat Support, DIA-08-1003-015, March 29, 2010; unredacted title page. https://www.war.gov/UFO/
+[^9]: Defense Intelligence Agency, Defense Warning Office, "Review of AAWSAP Contract Deliverables," DOW-UAP-D188, October 2009, FY2009 Technical Reports table. https://www.war.gov/UFO/
+[^10]: H. E. Puthoff, "Advanced space propulsion based on vacuum (spacetime metric) engineering," Journal of the British Interplanetary Society 63 (3), 82-89 (2010), arXiv:1204.2184; earthtech.org/pubs/puthoff/.

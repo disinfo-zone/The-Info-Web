@@ -1,0 +1,146 @@
+---
+category: "Private Organization"
+tags:
+  - Organization
+  - UAP
+  - UFO
+  - CivilianResearch
+  - Investigation
+  - MemberOrganization
+  - AAWSAP
+  - BAASS
+aliases:
+  - Mutual UFO Network
+  - Mutual UFO Network Inc.
+  - Midwest UFO Network
+  - MUFON International
+summary: "Fort Collins-based civilian UFO research organization founded in 1969 as the Midwest UFO Network, whose volunteer network was contracted to BAASS in February 2009."
+location: "Fort Collins, Colorado"
+relations:
+  - type: head_of
+    with: "[[Walter H. Andrus]]"
+    reverse: true
+    role: "director, 1970 to July 16, 2000"
+    start: 1970
+    end: 2000-07-16
+    fn: 1
+  - type: head_of
+    with: "[[John F. Schuessler]]"
+    reverse: true
+    role: "International Director, 2000 to November 2006; administered the MUFON Medical Committee from 1991"
+    start: 2000
+    end: 2006-11
+    fn: 2
+  - type: head_of
+    with: "[[Allen R. Utke]]"
+    reverse: true
+    role: "first director, May 1969 to June 1970"
+    start: 1969-05-31
+    end: 1970-06-13
+    fn: 3
+  - type: head_of
+    with: "[[David MacDonald]]"
+    reverse: true
+    role: "Executive Director, from July 2020"
+    start: 2020-07
+    fn: 4
+  - type: founded
+    with: "[[Walter H. Andrus]]"
+    reverse: true
+    role: "convened the founding meeting at his Motorola plant in Quincy, Illinois, May 31, 1969"
+    start: 1969-05-31
+    fn: 3
+  - type: founded
+    with: "[[John F. Schuessler]]"
+    reverse: true
+    role: "APRO investigator and consultant recruited by Andrus; co-founder of the organization"
+    start: 1969
+    fn: 2
+  - type: contractor_to
+    with: "[[Bigelow Aerospace Advanced Space Studies]]"
+    role: "purchase agreement finalized February 20, 2009 for immediate reporting of significant UAP cases, investigator reports, and physical evidence; funded the Star Impact Project"
+    start: 2009-02-20
+    fn: 16
+  - type: funded
+    with: "[[Bigelow Aerospace Advanced Space Studies]]"
+    reverse: true
+    role: "monthly allocations from $74,666.67 (February-March 2009) reduced to $25,500 per month for July-October 2009; further $10,000-per-month reduction announced November 2009"
+    start: 2009-02
+    end: 2009-11
+    fn: 5
+  - type: partner_of
+    with: "[[Aerial Phenomena Research Organization]]"
+    role: "affiliated with but not controlled by APRO; grew out of the APRO Midwest investigator network"
+    start: 1969
+    fn: 3
+created: 2026-12-04
+updated: 2026-12-04
+---
+
+The Mutual UFO Network (MUFON) is a civilian membership organization for the investigation of unidentified flying objects and related anomalous phenomena, headquartered in [[Fort Collins]], [[Colorado]]. It was founded on May 31, 1969, in Quincy, Illinois, as the Midwest UFO Network, and adopted its current name in 1973 as membership expanded beyond the Midwest while keeping the MUFON acronym.[^6][^2]
+
+### Founding and Early History
+
+MUFON grew out of the Aerial Phenomena Research Organization (APRO) investigator network in the American Midwest. During the 1960s, [[Walter H. Andrus]] worked within APRO to build a cadre of qualified investigators in the states surrounding his home state of Illinois, organizing the Tri-State UFO Study Group in 1967 across Missouri, Iowa, and Illinois and recruiting aerospace engineer [[John F. Schuessler]] as an investigator and APRO consultant. When APRO management moved to centralize control of field investigations in Tucson, Arizona, Andrus concluded that a grassroots structure was needed to respond quickly to local sightings.[^6][^3]
+
+On May 31, 1969, Andrus convened a meeting of active UFO investigators from Wisconsin, Illinois, Missouri, and Kansas at his Motorola plant in Quincy, Illinois. Dr. Allen R. Utke, an associate professor of chemistry at Wisconsin State University in Oshkosh and consultant to APRO, proposed the Midwest UFO Network covering Wisconsin, Michigan, Minnesota, Illinois, Iowa, and Missouri. Dr. Utke was selected as the first MUFON director, with an observer network reporting through state section directors to state directors and then to the network director. MUFON affiliated with APRO but was not controlled by it.[^2]
+
+The Missouri-based SKYLOOK newsletter, edited and published by Norma Short, quickly became MUFON's official organ; it was eventually renamed the MUFON UFO Journal and continues as a monthly publication. The first day-long MUFON conference was held in Peoria, Illinois, on June 13, 1970, with presentations by Utke, Ted Phillips, Schuessler, photographer Robert Smulling, APRO secretary Coral Lorenzen, and an evening talk by [[J. Allen Hynek]]; the second conference in St. Louis in 1971 established the practice of publishing conference proceedings. By June 1974 MUFON had state section representatives in 38 of the 50 states, and in 1973 the name was changed to the Mutual UFO Network while retaining the MUFON acronym.[^2]
+
+Dr. Utke resigned after the 1970 Peoria conference, and the board unanimously selected Andrus as his successor. Andrus, an assistant plant manager at Motorola in Quincy, directed the organization until retiring on July 16, 2000. Schuessler, a co-founder, served as International Director from 2000 to November 2006, after which MUFON styled him International Director Emeritus; James Carrion succeeded him and resigned at the end of 2009, Clifford Clift took over and resigned in January 2012, and David MacDonald became director, with leadership changing again at the 2013 MUFON Symposium in [[Las Vegas]] and MacDonald chosen once more as Executive Director in July 2020.[^6][^4]
+
+MUFON holds annual symposiums that rotate among U.S. cities; recent editions have been held in Cincinnati (2023) and Dallas (2024). Its current leadership includes Executive Director David MacDonald and a board drawn from longtime members, with officers named in the organization's journal and symposium listings including Richard Beckwith, Jessica Tocco, Barbra Sobhani, Teri Lynge-Kehl, Rob Swiatek, Saundra Kleven, and Debbie Ziegelmeyer.[^7]
+
+### Corporate and Tax Status
+
+MUFON is a 501(c)(3) nonprofit under EIN 37-0990161, tax-exempt since November 1982. [[ProPublica]] Nonprofit Explorer records its fiscal 2025 figures at revenue of $529,278, expenses of $583,742, and net assets of $90,813; the IRS address of record lists Cincinnati, Ohio, while the organization states its headquarters at Fort Collins, Colorado.[^8] Texas Secretary of State records show MUFON incorporated in Texas on April 9, 1976 under charter number 379001, and the organization also maintains a foreign-corporation registration in Colorado; an IRS mailing address in Greeley, Colorado appears on filings.[^9]
+
+### Reporting Systems and Membership Data
+
+MUFON operated a web-based Case Management System (CMS) initiated in mid-2003, which held 15,381 reports as of February 23, 2009, in addition to roughly 13,000 reports received between 1969 and mid-2003 that were not yet in the CMS.[^10] A 1996 catalog by Schuessler, "UFO-Related Human Physiological Effects," summarized 356 selected cases of reported physiological effects during close encounters from 1873 to 1994 and drew on MUFON files; the catalog's frequency distribution was reproduced as Appendix A of the [[Defense Intelligence Agency]]'s "Anomalous Acute and Subacute Field Effects on Human Biological Tissues" (DOW-UAP-D128), which describes it as compiled by "MUFON's past Director, John F. Schuessler."[^11][^12] The same DIRD cites Schuessler's "Cash-Landrum Radiation Case" article in MUFON UFO Journal No. 165 (November 1981) as a reference.[^13]
+
+Schuessler also administered the MUFON Medical Committee, formed in 1991 and composed of consultants with medical degrees, and served on the Science Advisory Board of the [[National Institute for Discovery Science]].[^14]
+
+### Advanced Technology Establishment Reports
+
+Before the February 2009 purchase agreement, MUFON had already produced a set of five technical reports under its "Advanced Technology Establishment" banner, dated November 2008 and prepared for BAASS, released in PURSUE as DOW-UAP-D166. The reports and their lead offices were: Lift ([[Newport Beach, California]], examining magnetic-field and superconductor lift concepts); Power Generation (Newport Beach, California, proposing purchase of a cold-fusion research facility for low-temperature nuclear power); Control (Fort Collins, Colorado, on phase-shift, pulse-width, and frequency modulation of superconductor lift/propulsion fields); Human Interface (Delafield, Wisconsin, on mental control, implants, and [[Telepathy]] research); and Propulsion (Austin, Texas, surveying interstellar propulsion including Project Daedalus, NASA's Breakthrough Propulsion Physics Project 1996-2002, and the NASA Institute for Advanced Concepts 1998-2007).[^15]
+
+### BAASS Purchase Agreement and Star Impact Project
+
+On February 20, 2009, [[Bigelow Aerospace Advanced Space Studies|BAASS]] finalized a purchase agreement with MUFON under which MUFON would (a) notify BAASS of significant UAP reports nationwide within hours, (b) provide timely reports from its investigators, and (c) supply physical evidence including photographs, recordings, and soil, insect, plant, and animal samples for laboratory analysis. The agreement funded MUFON's Star Impact Project (SIP), a dedicated rapid-response investigative capability.[^16][^17]
+
+MUFON stood up the project between February and April 2009: it announced SIP to all state and assistant state directors on February 24, opened recruitment to the investigative network on March 2, hired a SIP Project Coordination Manager effective March 9, ran hiring teleconferences March 11-14 at MUFON headquarters in Fort Collins, and began MUFON Dispatch operations on April 1, 2009, covering 16 hours per day, seven days a week (6 AM to 10 PM Pacific). The project created paid positions for Dispatch Operators, State Coordinators, and Field Investigators under confidentiality agreements, scheduled through Shiftboard.com, with Skype-based phone routing, category-ranked case triage, reloadable Visa cards for per diem, centrally booked travel, and Field Investigator manual version 5.0 equipment kits.[^17][^18]
+
+Monthly allocations began at $74,666.67 for February-March 2009, were set at $56,000 for April and $51,000 for May, and were reduced to $25,500 per month for July through October after BAASS found that MUFON had spent only $11,014.37 of the February-March allocation, $23,803.95 of April's, and $23,812.00 of May's, leaving an estimated $120,000 unspent. In the November 2009 report BAASS announced a further $10,000-per-month reduction for the remainder of the contract.[^5][^19]
+
+Deployment volume was modest: in April 2009 MUFON Dispatch vetted 319 U.S. CMS cases, of which nine were category-two and six were judged deployable; investigators deployed on four (three in April, one in May), and there were no category-three cases. The ten-month report states that on average only about twelve incoming cases per month were deemed of sufficient interest for SIP deployment.[^18][^20] BAASS received "BAASS only" access to MUFON's CMS, including witness contact details for witnesses who agreed.[^20]
+
+A MUFON-affiliated contact in [[Brazil]], identified in BAASS documents only as a pseudonymous person who was president of the Central Brasileiro de Pesquisas de Discos Voadores (CBPDV) and the Brazilian Committee of UFO Researchers (CBU) and head of MUFON for Brazil, provided BAASS with over 1,000 pages of Brazilian military UFO documents, including Operation Plate investigation files, in 2008-2009.[^20]
+
+### Schuessler and the AAWSAP Record
+
+John F. Schuessler (1933-2026) was a McDonnell Aircraft and Boeing aerospace engineer who worked on the Mercury, Gemini, Skylab, Apollo-Soyuz, Space Shuttle, and International Space Station programs and managed the [[NASA]] Neutral Buoyancy Laboratory project, receiving the NASA Public Service Medal in 1997. He co-founded MUFON in 1969, served as International Director from 2000 to 2006, administered the Medical Committee, and authored more than 100 technical papers and book chapters for MUFON publications. His self-published "The Cash-Landrum UFO Incident" (1998) documented the December 29, 1980 Texas encounter he investigated. He died at his home in Denver on July 11, 2026, aged 93; his obituary states that after retiring from Boeing he became MUFON's International Director and later served as a contractor for Bigelow Aerospace.[^14][^21]
+
+### Footnotes
+
+[^1]: MUFON, "MUFON Through the Ages" (officially began May 31, 1969 as Midwest UFO Network; Utke first director; Andrus successor; director succession through Carrion, Clift, MacDonald). https://mufon.com/history/
+[^2]: Schuessler, John F., "A Brief History of Mufon," MUFON, 2000-2006 (May 31, 1969 founding meeting at Andrus's Motorola plant in Quincy, Illinois; Utke's proposal covering six states; observer network structure; APRO affiliation without control; SKYLOOK as official organ; first conference Peoria June 13, 1970 with Hynek evening talk; St. Louis 1971 proceedings policy; 38 states by June 1974; 1973 rename to Mutual UFO Network). https://mufon.com/history-2/
+[^3]: MUFON, "MUFON Through the Ages" (Andrus's APRO work, Tri-State UFO Study Group 1967, recruitment of Schuessler, APRO centralization dispute). https://mufon.com/history/
+[^4]: MUFON, "MUFON Co-Founder John Schuessler Has Passed!" July 12, 2026, and "MUFON Founder and Legend John Schuessler Retires!" November 24, 2022 (director succession through Carrion, Clift, MacDonald; Schuessler retirement November 2022). https://mufon.com/2026/07/12/mufon-co-founder-john-schuessler-has-passed/ ; https://mufon.com/2022/11/24/mufon-founder-and-legend-john-schuessler-retires/
+[^5]: BAASS monthly report, June 2009 (DOW-UAP-D171) (spend-down figures; ~$120,000 unspent; Phase II proposal $25,500/month July-October 2009). https://www.war.gov/UFO/
+[^6]: NICAP bio of Walter H. Andrus, Jr. (director since 1970 succeeding Utke; Motorola career; retired July 16, 2000; succeeded by Schuessler of Littleton, Colorado). https://nicap.org/bios/WHO-IS/andrus.htm
+[^7]: MUFON symposium announcements and UFO Journal masthead listings (annual symposium circuit; board members named in 2023-2024 issues). https://mufon.com/ [Names as listed in 2023-2024 MUFON publications; verify current roster on mufon.com.]
+[^8]: ProPublica Nonprofit Explorer, Mutual UFO Network, EIN 37-0990161 (501(c)(3); tax-exempt since November 1982; FY2025 revenue $529,278, expenses $583,742, net assets $90,813; IRS address of record Cincinnati, OH). https://projects.propublica.org/nonprofits/
+[^9]: Texas Secretary of State corporate records, Mutual UFO Network charter 379001, incorporated April 9, 1976; Colorado foreign-corporation registration; Greeley, Colorado mailing address on IRS filings. [As indexed by corporate-record aggregators; direct SOS verification pending.]
+[^10]: BAASS monthly report, March 2009 (DOW-UAP-D169), MUFON Case Management System Database Summary (15,381 reports as of February 23, 2009; CMS initiated mid-2003; excludes ~13,000 earlier reports). https://www.war.gov/UFO/
+[^11]: Schuessler, John F., "UFO-Related Human Physiological Effects," 1996 (356 cases, 1873-1994). https://rr0.org/time/1/9/9/6/Schuessler_PhysiologicalEffects/
+[^12]: "Anomalous Acute and Subacute Field Effects on Human Biological Tissues," DIRD, March 11, 2010, PURSUE release DOW-UAP-D128 (Appendix A: Schuessler catalog frequency distribution; "compiled in 1996 by MUFON's past Director, John F. Schuessler"). https://www.war.gov/UFO/
+[^13]: "Anomalous Acute and Subacute Field Effects on Human Biological Tissues," DOW-UAP-D128, references [2] and [4] (Schuessler 1996 catalog; "Cash-Landrum Radiation Case," MUFON UFO Journal 165, November 1981). https://www.war.gov/UFO/
+[^14]: John F. Schuessler person research notes and obituary (Medical Committee formed 1991; NIDS Science Advisory Board; Boeing career; death July 11, 2026). https://www.horancares.com/obituaries/john-schuessler
+[^15]: "MUFON Reports Prepared for BAASS," November 2008, PURSUE release DOW-UAP-D166 (five MUFON Advanced Technology Establishment reports: Lift and Power Generation, Newport Beach CA; Control, Fort Collins CO; Human Interface, Delafield WI; Propulsion, Austin TX). https://www.war.gov/UFO/
+[^16]: BAASS monthly report, March 2009 (DOW-UAP-D169), "BAASS has Contracted to Purchase Information on UAPs from MUFON" (purchase order February 2009; ~1,000 volunteers in all 50 states; ~13,000 pre-2003 reports). https://www.war.gov/UFO/
+[^17]: BAASS monthly report, April 2009 (DOW-UAP-D170), MUFON SIP Report for February-March 2009 (contract finalized February 20, 2009; February 24 announcement to state directors; March 2 recruitment; March 9 coordination manager hire; March 11-14 Fort Collins HQ training; Dispatch from April 1; Shiftboard, Skype, MUFONCMS.COM, Visa cards, Field Investigator manual 5.0). https://www.war.gov/UFO/
+[^18]: BAASS monthly report, April 2009 (DOW-UAP-D170), MUFON SIP Report for April 2009 (319 U.S. CMS cases; nine category-two; six deployable; four deployments; no category-three; 310 category-one). https://www.war.gov/UFO/
+[^19]: BAASS monthly report, November 2009 (DOW-UAP-D173) (October 2009 appraisal; $10,000-per-month stipend reduction for remainder of contract). https://www.war.gov/UFO/
+[^20]: BAASS Ten Month Report, July 2009 (DOW-UAP-D172) ("BAASS only" CMS access incl. witness contact details; ~12 deployable cases per month average; two contracts awarded to MUFON incl. February 20, 2009 purchase agreement; Brazil contact providing >1,000 pages of military documents). https://www.war.gov/UFO/
+[^21]: MUFON, "MUFON Co-Founder John Schuessler Has Passed!" July 12, 2026 (age 93, Denver, 53 years of service, November 2022 retirement). https://mufon.com/2026/07/12/mufon-co-founder-john-schuessler-has-passed/
