@@ -35,7 +35,7 @@ Leonhardt was born October 9, 1965, in Schlema, in former [[East Germany]].[^1] 
 
 He spent 1998 to 2000 as a Goran Gustafsson Fellow at the Royal Institute of Technology in Stockholm, then held the chair of theoretical physics at the University of St Andrews from April 2000 to 2012, with visiting professorships at the National University of [[Singapore]] in 2008, the University of Vienna in 2011, and South China Normal University in 2012-2013, before joining the Weizmann Institute in November 2012.[^1][^4]
 
-His honors include the Wolfson Research Merit Award from the Royal Society, the Otto Hahn Award of the Max Planck Society, which he received as the first person from former East Germany to win it, and the Royal Society's Theo Murphy Blue Skies Award; he is a fellow of the Institute of Physics and of the Royal Society of Edinburgh.[^1][^4]
+His honors include the Wolfson Research Merit Award from the Royal Society, the Otto Hahn Award of the Max Planck Society, which he received as the first person from former East [[Germany]] to win it, and the Royal Society's Theo Murphy Blue Skies Award; he is a fellow of the Institute of Physics and of the Royal Society of Edinburgh.[^1][^4]
 
 ### Cloaking Research
 
