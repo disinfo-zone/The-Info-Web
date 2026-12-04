@@ -67,6 +67,10 @@ A DoD FOIA release finalized September 14, 2026 (case 26-F-1773, request by John
 
 In May 2026 [[ELDAEON]], a private company that sells UAP detection hardware, published an article on the first batch of UAP files that describes its DIONYSUS sensor platform as "Modeled on the architecture used by AARO's Gremlin program," and as "built on the same multimodal fusion principles as AARO's Gremlin sensor suite."[^12]
 
+### Released Witness Debrief
+
+The Department of War's [[Presidential Unsealing and Reporting System for UAP Encounters|PURSUE]] Release 07 (October 23, 2026) includes an AARO memorandum for record documenting a witness debrief of a UAP observation (DOW-UAP-D176). The debrief describes federal law enforcement agents at an observation post who in 2026 tracked a matte black triangular craft of thirteen-to-fifteen-foot wingspan and roughly one-to-two-foot thickness through a ten-second vertical ascent, a twenty-second hover, and a two-to-three-second terrain-hugging departure, with no acoustic signature and a spatially uniform infrared signature; location, date, unit and participant identities are redacted under (b)(2) and (b)(3).[^14]
+
 ### Footnotes
 
 [^1]: Elizondo, Luis. *Imminent*. William Morrow, 2024.
@@ -82,3 +86,4 @@ In May 2026 [[ELDAEON]], a private company that sells UAP detection hardware, pu
 [^11]: "Making Sense of the Unknown," Beyond the Breakthrough (Associated Universities, Inc. podcast), April 29, 2026, https://beyondthebreakthrough.podbean.com/e/uap-data/.
 [^12]: ELDAEON INC., "The U.S. Just Opened the Files on UAP. We Built the Sensors to Detect Them.," May 8, 2026. The first quoted sentence appears in the article's product list and the second in its section on the architecture. https://eldaeon.com/articles/disclosure/
 [^13]: Department of Defense, final FOIA response, case 26-F-1773, September 14, 2026 (89 responsive pages; AARO component of the Office of the Under Secretary of War for Intelligence and Security; signed Douglas McComb, Acting Chief of FOIA, OSW/JS; action officer Daniel Mullin). https://documents3.theblackvault.com/documents/osd/26-F-1773.pdf
+[^14]: All-domain Anomaly Resolution Office, "Witness Debrief: Unidentified Anomalous Phenomena (UAP) Observation," memorandum for record, 2026, released by the Department of War PURSUE program, Release 07, October 23, 2026 (DOW-UAP-D176). https://www.war.gov/UFO/search/dird/

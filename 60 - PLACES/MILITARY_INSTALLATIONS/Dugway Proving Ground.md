@@ -83,6 +83,8 @@ A December 2004 Deseret News report documented a rumor that secret activities at
 
 On December 2, 2026, [[Jake Barber]], Senior Advisor on UAP to Representative [[Eric Burlison]], posted a video listing recipients of congressional records preservation requests that included Dugway Proving Ground.[^25] Barber described Material-1 samples as having reportedly been supplied to BSL-4 laboratories and some military test ranges in the form of white spherical or egg-shaped objects or cryopreserved tissue homogenates, and described the effort's objective as establishing where the materials were stored, who studied them, and what was learned about their composition and properties.[^26]
 
+Dugway's U.S. Army Test and Evaluation Command is also named in the [[Bigelow Aerospace Advanced Space Studies|BAASS]] medical-samples passage that appears in two [[Presidential Unsealing and Reporting System for UAP Encounters|PURSUE]]-released documents: the December 2008 Project Management Plan (DOW-UAP-D168) and the July 30, 2009 Ten Month Report (DOW-UAP-D172), in which a contractor writes that BAASS or the DIA will seek "access to medical samples for evaluation" at AFIP, the Fort Detrick commands, and "Dugway Proving Ground's U.S. Army Test and Evaluation Command (ATEC)" under the premise that "biological material of potentially non-human origin has been recovered."[^27]
+
 ### Footnotes
 
 [^1]: U.S. Army, "My Dugway Proving Ground," home.army.mil. https://home.army.mil/dugway/my-dugway-proving-ground
@@ -111,3 +113,4 @@ On December 2, 2026, [[Jake Barber]], Senior Advisor on UAP to Representative [[
 [^24]: All-domain Anomaly Resolution Office, "Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena (UAP), Volume I," March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-2024-0263-AARO-HISTORICAL-RECORD-REPORT-VOLUME-1-2024.PDF
 [^25]: Jake Barber, video address for Representative Eric Burlison, December 2, 2026 (X status 2128263101544038483, 12:45). https://x.com/RepEricBurlison/status/2128263101544038483
 [^26]: Jake Barber, video address for Representative Eric Burlison, December 2, 2026 (same source as footnote 25).
+[^27]: Bigelow Aerospace Advanced Space Studies, "Project Management Plan," December 2008 (DOW-UAP-D168), and "BAASS Ten Month Report," July 30, 2009, released by the Department of War PURSUE program, Release 08, November 20, 2026 (DOW-UAP-D172), report pp. 490-491. https://www.war.gov/UFO/search/dird/
