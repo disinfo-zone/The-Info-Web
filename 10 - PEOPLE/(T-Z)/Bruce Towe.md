@@ -46,7 +46,7 @@ relations:
     role: "chief technical officer, neurostimulation startup"
     fn: 2
   - type: participant_in
-    with: "[[Advanced Aerospace Weapon System Applications|AAWSAP]]"
+    with: "[[Advanced Aerospace Threat Identification Program|AAWSAP]]"
     start: 2009
     end: 2010
     role: "author of 'Biomaterials' and 'Biosensors and BioMEMS' under the AAP Person 65 tag"
@@ -69,7 +69,7 @@ Randall-May is a biologist with a B.A. from Arizona State University and M.S. an
 
 ### AAWSAP DIRDs: "Biomaterials" and "Biosensors and BioMEMS"
 
-Towe authored two [[Defense Intelligence Agency]] "Acquisition Threat Support" volumes under the [[Advanced Aerospace Weapon System Applications|AAWSAP]] program, both released publicly under [[Presidential Unsealing and Reporting System for UAP Encounters|PURSUE]] and carrying the released author tag "AAP Person 65." The first, "Biomaterials" (DIA-08-0912-006, dated 7 January 2010, coded 1 December 2009), surveys materials used in medical devices and biological environments: PDMS silicones, Teflon and other fluoropolymers, biodegradable polymers such as PLA, PLGA and PEG, hydrogels, titanium osseointegration following [[Per-Ingvar Branemark]]'s 1952 rabbit experiments, bioceramics including hydroxyapatite and alumina, dental ceramics and zirconia, tissue-engineering scaffolds, drug-delivery systems, and hemodialysis membranes including the Cuprophane cellulose acetate membrane.[^10]
+Towe authored two [[Defense Intelligence Agency]] "Acquisition Threat Support" volumes under the [[Advanced Aerospace Threat Identification Program|AAWSAP]] program, both released publicly under [[Presidential Unsealing and Reporting System for UAP Encounters|PURSUE]] and carrying the released author tag "AAP Person 65." The first, "Biomaterials" (DIA-08-0912-006, dated 7 January 2010, coded 1 December 2009), surveys materials used in medical devices and biological environments: PDMS silicones, Teflon and other fluoropolymers, biodegradable polymers such as PLA, PLGA and PEG, hydrogels, titanium osseointegration following [[Per-Ingvar Branemark]]'s 1952 rabbit experiments, bioceramics including hydroxyapatite and alumina, dental ceramics and zirconia, tissue-engineering scaffolds, drug-delivery systems, and hemodialysis membranes including the Cuprophane cellulose acetate membrane.[^10]
 
 The second, "Biosensors and BioMEMS: A Survey of the Present Field" (DIA-08-1003-020, dated 31 March 2010, coded 1 December 2009), is a survey of biosensor and bioMEMS technology that is written in the first-person plural throughout and repeatedly draws on Towe's own ASU laboratory. It describes an ASU thermopile glucose sensor in which an enzyme gel produces a temperature change near 10 mK read out through the Seebeck effect on a mylar substrate, tested in animals; an ASU ultrasound-powered implantable neurostimulator measuring 0.9 by 1.2 millimeters with a PVDF piezoelectric receiver driven by approximately 1 MHz transcutaneous ultrasound through a Schottky diode, small enough to pass through a syringe needle; a NASA-funded automated microfluidic cell-culture system at ASU that monitors GFP and RFP fluorescence in E. coli engineered by ASU microbiologist [[Valerie Stout]]; and a MEMS electrode positioning device fabricated with [[Sandia National Laboratories]] through ASU bioengineer [[Jit Muthuswamy]] using Sandia's five-layer polysilicon SUMMiTV process.[^11]
 

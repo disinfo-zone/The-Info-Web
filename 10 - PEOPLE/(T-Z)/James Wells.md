@@ -39,7 +39,7 @@ relations:
     role: "lead design engineer, Division 2635 (pulsed power); high-voltage insulation and encapsulation research"
     fn: 15
   - type: participant_in
-    with: "[[Advanced Aerospace Weapon System Applications|AAWSAP]]"
+    with: "[[Advanced Aerospace Threat Identification Program|AAWSAP]]"
     start: 2009
     end: 2010
     role: "author of 'Pulsed High-Power Microwave Source Technology' under the AAP Person 64 tag"
@@ -48,7 +48,7 @@ relations:
 
 ### The DIRD: "Pulsed High-Power Microwave Source Technology" (DOW-UAP-D121)
 
-James Wells authored this report dated 28 January 2010 (code of 1 December 2009, document number DIA-08-0912-005), credited in the released author field as "AAP Person 64."[^4] The [[Defense Intelligence Agency|DIA]]'s January 9, 2018 letter to congressional committees listing [[Advanced Aerospace Weapon System Applications|AAWSAP]] product authors gives "Dr James Wells, J W Enterprises," while a [[KLAS-TV]] author list published in July 2018 attributes the same report to "Dr James Wells" of [[Northrop Grumman]].[^1][^2] The released document runs 37 pages and was released officially to The Black Vault under FOIA case 00159-2018 and publicly under [[Presidential Unsealing and Reporting System for UAP Encounters|PURSUE]].[^3]
+James Wells authored this report dated 28 January 2010 (code of 1 December 2009, document number DIA-08-0912-005), credited in the released author field as "AAP Person 64."[^4] The [[Defense Intelligence Agency|DIA]]'s January 9, 2018 letter to congressional committees listing [[Advanced Aerospace Threat Identification Program|AAWSAP]] product authors gives "Dr James Wells, J W Enterprises," while a [[KLAS-TV]] author list published in July 2018 attributes the same report to "Dr James Wells" of [[Northrop Grumman]].[^1][^2] The released document runs 37 pages and was released officially to The Black Vault under FOIA case 00159-2018 and publicly under [[Presidential Unsealing and Reporting System for UAP Encounters|PURSUE]].[^3]
 
 The report opens by tracing military interest in pulsed high-power microwaves to the [[High-altitude electromagnetic pulse|high-altitude electromagnetic pulse]] (HEMP) problem. It recounts the 1962 "[[Starfish Prime]]" high-altitude nuclear test over the Pacific, which disrupted radio stations and electronic equipment 800 miles away in Hawaii, and describes HEMP fields on the order of several hundred kilovolts per meter with nanosecond rise times and roughly microsecond durations, with effects spanning thousands of miles across the power grid, automobiles, communications equipment, and aircraft.[^5] The report argues that HPM radiation, composed of shorter wavelengths at higher frequencies than HEMP, is more effective against electronic equipment and harder to harden against, while being smaller in scale, lower in technology, and within the capability of almost any state, unlike nuclear HEMP weapons that require a nuclear device and high-altitude delivery.[^6]
 
@@ -68,7 +68,7 @@ The two official attributions are now reconciled as a career timeline rather tha
 
 ### Attribution
 
-The [[Defense Intelligence Agency|DIA]]'s January 9, 2018 letter to congressional committees listing [[Advanced Aerospace Weapon System Applications|AAWSAP]] product authors gives "Dr James Wells, J W Enterprises," and a [[KLAS-TV]] author list published in July 2018 attributes the same report to "Dr James Wells" of [[Northrop Grumman]].[^1][^2] The dual attribution matches his documented career: Northrop Grumman senior engineer through February 2006 and J.W. Enterprises principal from 2006 onward.[^15] The "Dr" title in the DIA letter is loose usage; no doctorate appears in his public record, which lists an M.S. from the University of New Mexico.[^15]
+The [[Defense Intelligence Agency|DIA]]'s January 9, 2018 letter to congressional committees listing [[Advanced Aerospace Threat Identification Program|AAWSAP]] product authors gives "Dr James Wells, J W Enterprises," and a [[KLAS-TV]] author list published in July 2018 attributes the same report to "Dr James Wells" of [[Northrop Grumman]].[^1][^2] The dual attribution matches his documented career: Northrop Grumman senior engineer through February 2006 and J.W. Enterprises principal from 2006 onward.[^15] The "Dr" title in the DIA letter is loose usage; no doctorate appears in his public record, which lists an M.S. from the University of New Mexico.[^15]
 
 ### What the Report Argues
 

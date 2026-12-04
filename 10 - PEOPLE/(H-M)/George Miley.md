@@ -42,7 +42,7 @@ relations:
     role: "Fellow; past chairperson of the Isotopes and Radiation Division and of the Aerospace Nuclear Science and Technology Group"
     fn: 4
   - type: participant_in
-    with: "[[Advanced Aerospace Weapon System Applications|AAWSAP]]"
+    with: "[[Advanced Aerospace Threat Identification Program|AAWSAP]]"
     start: 2009
     end: 2010
     role: "author of 'Inertial Electrostatic Confinement Fusion' under 'AAP Person 70'"

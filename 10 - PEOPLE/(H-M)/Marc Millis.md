@@ -43,7 +43,7 @@ relations:
     role: "co-editor of 'Frontiers of Propulsion Science' (AIAA, 2009)"
     fn: 4
   - type: participant_in
-    with: "[[Advanced Aerospace Weapon System Applications|AAWSAP]]"
+    with: "[[Advanced Aerospace Threat Identification Program|AAWSAP]]"
     start: 2010
     role: "author of 'Cockpits in the Era of Breakthrough Flight' under 'AAP Person 82'"
     fn: 5

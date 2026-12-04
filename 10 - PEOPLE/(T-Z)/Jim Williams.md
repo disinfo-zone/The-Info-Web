@@ -81,7 +81,7 @@ relations:
     role: "member"
     fn: 3
   - type: participant_in
-    with: "[[Advanced Aerospace Weapon System Applications|AAWSAP]]"
+    with: "[[Advanced Aerospace Threat Identification Program|AAWSAP]]"
     start: 2009
     end: 2010
     role: "author of 'Materials for Advanced Aerospace Platforms' under the AAP Person 66 tag"
@@ -98,7 +98,7 @@ From 1999 to 2010 Williams held the Honda Chair professorship in the Department 
 
 ### The DIRD: "Materials for Advanced Aerospace Platforms" (DOW-UAP-D120)
 
-Williams authored this report dated 12 January 2010 (code of 1 December 2009, document number DIA-08-0912-008) under the [[Advanced Aerospace Weapon System Applications|AAWSAP]] program, released publicly under [[Presidential Unsealing and Reporting System for UAP Encounters|PURSUE]], credited in the released author field as "AAP Person 66" and attributed by the [[Defense Intelligence Agency|DIA]]'s January 2018 product list to "Dr J Williams, Ohio State Univ." The DIA's internal FY2009 deliverables review maps the AAP Person 66 tag to Ohio State University.[^7][^8]
+Williams authored this report dated 12 January 2010 (code of 1 December 2009, document number DIA-08-0912-008) under the [[Advanced Aerospace Threat Identification Program|AAWSAP]] program, released publicly under [[Presidential Unsealing and Reporting System for UAP Encounters|PURSUE]], credited in the released author field as "AAP Person 66" and attributed by the [[Defense Intelligence Agency|DIA]]'s January 2018 product list to "Dr J Williams, Ohio State Univ." The DIA's internal FY2009 deliverables review maps the AAP Person 66 tag to Ohio State University.[^7][^8]
 
 The report surveys materials for launch vehicles, reusable crew modules, reusable single-stage-to-orbit vehicles, and space propulsion systems, organized by material class: aluminum alloys, polymer matrix composites, aluminum and titanium matrix composites, titanium alloys, nickel-base superalloys, refractory metal alloys, ceramic matrix composites, carbon-carbon composites, and titanium aluminides. It uses the space shuttle as the benchmark for structural efficiency and cites the [[National Aerospace Plane]], the Mach 12 reusable strike vehicle canceled in 1993 after roughly 750 million dollars in federal R&D, as the extreme case of a program that became materials-limited. Its recurring arguments are that design synthesis must treat form, fit and function, manufacturing capability, and materials capability as equal constraints; that the shuttle could plausibly be designed more efficiently today; that improved durability and lower operating cost are available through materials advances; and that the binding constraint is the maturation time required before new materials can be used without unacceptable failure risk, a gap the report says computational materials engineering has not yet closed. Its six-item bibliography includes the Lütjering and Williams "Titanium" monograph and standard composites and superalloy references.[^9][^12]
 

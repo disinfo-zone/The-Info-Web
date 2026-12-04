@@ -57,7 +57,7 @@ relations:
     role: "Fellow; AIAA Plasmadynamics and Lasers Award 2022"
     fn: 5
   - type: participant_in
-    with: "[[Advanced Aerospace Weapon System Applications|AAWSAP]]"
+    with: "[[Advanced Aerospace Threat Identification Program|AAWSAP]]"
     start: 2010
     role: "lead author attributed for 'MHD Air Breathing Propulsion and Power for Aerospace Applications' under 'AAP Person 86'"
     fn: 6

@@ -30,7 +30,7 @@ relations:
     role: "associate director, Materials Science in Extreme Environments University Research Alliance (MSEE URA); Research Area 1 lead"
     fn: 2
   - type: participant_in
-    with: "[[Advanced Aerospace Weapon System Applications|AAWSAP]]"
+    with: "[[Advanced Aerospace Threat Identification Program|AAWSAP]]"
     start: 2009
     role: "author of 'Metallic Glasses: Status and Prospects for Aerospace Applications' under 'AAP Person 63'"
     fn: 3

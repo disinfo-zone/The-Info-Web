@@ -43,7 +43,7 @@ relations:
     role: "member; also member of the Center for Complex Quantum Systems and the Center for Nano and Molecular Science and Technology"
     fn: 2
   - type: participant_in
-    with: "[[Advanced Aerospace Weapon System Applications|AAWSAP]]"
+    with: "[[Advanced Aerospace Threat Identification Program|AAWSAP]]"
     start: 2009
     end: 2010
     role: "author of 'Metallic Spintronics' under the AAP Person 71 tag"
@@ -60,7 +60,7 @@ His research specialty is experimental [[Spintronics|spintronics]]: the detectio
 
 ### The DIRD: "Metallic Spintronics" (DOW-UAP-D129)
 
-Tsoi authored this report dated 23 March 2010 (code of 1 December 2009, document number DIA-08-1003-011) under the [[Advanced Aerospace Weapon System Applications|AAWSAP]] program, released publicly under [[Presidential Unsealing and Reporting System for UAP Encounters|PURSUE]], credited in the released author field as "AAP Person 71" and attributed by the [[Defense Intelligence Agency|DIA]]'s January 2018 product list to "Dr M Tsoi, Univ of Texas-Austin."[^4][^5] The DIA's internal FY2009 deliverables review maps the AAP Person 71 tag to the University of Texas at Austin and records that the author "has at least a dozen publications in the field of study in top-tier journals, and has won NSF grants to pursue the topic," concluding that "one must regard him as an expert in the subject and take his opinions seriously," and praises the report for covering the entire field rather than supplying an incremental addition.[^6]
+Tsoi authored this report dated 23 March 2010 (code of 1 December 2009, document number DIA-08-1003-011) under the [[Advanced Aerospace Threat Identification Program|AAWSAP]] program, released publicly under [[Presidential Unsealing and Reporting System for UAP Encounters|PURSUE]], credited in the released author field as "AAP Person 71" and attributed by the [[Defense Intelligence Agency|DIA]]'s January 2018 product list to "Dr M Tsoi, Univ of Texas-Austin."[^4][^5] The DIA's internal FY2009 deliverables review maps the AAP Person 71 tag to the University of Texas at Austin and records that the author "has at least a dozen publications in the field of study in top-tier journals, and has won NSF grants to pursue the topic," concluding that "one must regard him as an expert in the subject and take his opinions seriously," and praises the report for covering the entire field rather than supplying an incremental addition.[^6]
 
 The report surveys metallic spintronics in five sections. Section 2 covers [[Giant magnetoresistance|giant magnetoresistance]] (GMR), for which the 2007 Nobel Prize in Physics was awarded, from multilayer basics through applications including magnetic read heads.[^7] Section 3 covers [[Spin-transfer torque|spin-transfer torque]] (STT), predicted in 1996, including mechanical and lithographic point-contact experiments at current densities above 10^12 A/m^2, nanopillar and tunnel-junction devices, gigahertz to >100 GHz current-controlled oscillators, and STT-driven magnetic domain wall motion relevant to [[Racetrack memory|racetrack memory]].[^8] Section 4 surveys antiferromagnetic metal spintronics, beginning with A. H. MacDonald's predictions of antiferromagnetic GMR (AGMR) and antiferromagnetic STT, then covering the theoretical work of Xu, Gomonay and Loktev and the experimental searches by Wei et al. and three other groups using exchange-biased spin valves, which found no AGMR in sputtered films but reported current-driven effects in exchange-biased structures.[^9][^10]
 

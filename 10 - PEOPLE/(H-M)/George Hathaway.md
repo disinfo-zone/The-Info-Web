@@ -32,7 +32,7 @@ relations:
     role: "founder and president; successor to Hathaway Consulting Services"
     fn: 1
   - type: participant_in
-    with: "[[Advanced Aerospace Weapon System Applications|AAWSAP]]"
+    with: "[[Advanced Aerospace Threat Identification Program|AAWSAP]]"
     start: 2009
     end: 2010
     role: "author of two Acquisition Threat Support volumes under 'AAP Person 75'"
