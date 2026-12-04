@@ -7,7 +7,7 @@ aliases:
   - Christopher Canfield Green
   - Richard Kennett
 created: 2026-05-17
-updated: 2026-10-15
+updated: 2026-12-04
 category: "Intelligence & Government"
 tags:
   - Person
@@ -132,6 +132,12 @@ Vallee wrote in May 1986 that he intended to present "strong comments about the 
 
 An April 15, 1993 transcript of a call between [[Ronald Pandolfi]] and [[C. B. Scott Jones]] has Pandolfi say, of the briefing prepared for [[Laurance Rockefeller]]'s visit to the [[White House]] science adviser [[John Gibbons|John H. Gibbons]], "Kit was supposed to meet with Jack yesterday and supposed to give us some guidance today if there is any additional follow-up or what his reactions were." The person who supplied the transcript to the White House called it "purported."[^14] In a letter of March 29, 1997 [[Richard Farley|C. Richard Farley Jr.]] wrote to Gibbons that Green "terms 'myth-making'" the efforts of "cultists and culture-change agents employed in ongoing efforts by Laurance Rockefeller, with his attorney [[Henry L. Diamond|Henry Diamond]] and former Pell aide (and intelligence 'rogue') C.R. 'Scott' Jones."[^15] [[Richard J. Boylan]] listed Green as Blue Jay in a roster of the [[The Aviary|Aviary]].[^16]
 
+### AAWSAP DIRD Authorship
+
+The Defense Intelligence Agency's "Acquisition Threat Support" volume "Anomalous Acute and Subacute Field Effects on Human Biological Tissues" (DOW-UAP-D128, coded December 1, 2009, released March 11, 2010 under PURSUE Release 06) names its author only as "AAP Person 81," but a footnote in the document identifies him directly: "This author once ran the INSCOM effort from which this FOIA'd document [5] derived, as the Assistant National Intelligence Officer for Science and Technology, and has recently chaired a DIA-sponsored 18-month Update Study at the National Academy of Sciences' NRC, (including classified research) published as 'The military application of neuroscience research.'"[^17] The role fingerprint matches Green on every point: his CIA service included the post of assistant national intelligence officer for science and technology,[^11] and he chaired the National Research Council committee whose 2008 report "Emerging Cognitive Neuroscience and Related Technologies" was produced under a Defense Intelligence Agency tasking to identify neuroscience advances with military and intelligence applications.[^18][^19] The INSCOM document the DIRD analyzes is the 1998 "Addendum to Nonlethal Technologies - Worldwide" (NGIC-1147-101-98), "Bioeffects of Selected Nonlethal Weapons," which carried SECRET/NOFORN handling until its 2006 declassification and FOIA release.[^20]
+
+The DIRD's technical content pairs historical close-encounter injury reports with the known bioeffects of radiofrequency and microwave exposure, proposing to work backward from reported symptom patterns to estimate an unknown system's frequencies, power and field characteristics. Its appendix reproduces the "Schuessler Catalog of UFO-Related Human Physiological Effects" and cites unpublished "Green & Schuessler" findings that "mixed NIEMR" (non-ionizing electromagnetic radiation) causes microwave tissue heating and disruption of white-blood-cell cloning. A secondary account describes the volume as the only DIRD in the series to address UAP encounters directly and attributes to Green a parallel pro bono practice, begun around 2005, of forensic medical examination of personnel reporting injuries after anomalous encounters.[^21]
+
 ### Footnotes
 
 [^1]: Puthoff, Harold E. Letter to Christopher Green, CIA, June 27, 1972. CIA FOIA Reading Room, cia.gov/readingroom. CIA document CIA-RDP96-00791R000200030006-8 (released). Kripal, Jeffrey J. *Esalen: America and the Religion of No Religion*. University of Chicago Press, 2007, pp. 381-385.
@@ -150,3 +156,8 @@ An April 15, 1993 transcript of a call between [[Ronald Pandolfi]] and [[C. B. S
 [^14]: "Telecon: Ron Pandolphy and Scott Jones," April 15, 1993, enclosure to Farley's letter of April 29, 1995, Clinton Presidential Library, Office of Science and Technology Policy FOIA 01-22, item 46, https://avalonlibrary.net/Grant_Cameron/Clinton_Presidential_Library_collection/OSTP%20-%20FOIA%2001%2022/1995%2004%2029_C.%20Richard%20Farley,%20Jr.%20to%20John%20Gibbons%20-%20OSTP%20-%20FOIA%2001%2022%20-%20item%20no%2046.pdf.
 [^15]: Farley, C. Richard, Jr., letter to John H. Gibbons, March 29, 1997, OSTP FOIA 01-22, item 75, same collection.
 [^16]: Boylan, Richard J. "UFO/ET-Disclosure Policy Splits Covert Network," *Perceptions,* http://web.archive.org/web/20130831033026/http://www.think-aboutit.com/ufo/aviary.htm.
+[^17]: Defense Intelligence Agency, Defense Warning Office, "Anomalous Acute and Subacute Field Effects on Human Biological Tissues," Acquisition Threat Support, DOW-UAP-D128, March 11, 2010, PURSUE Release 06 (footnote 5 author note). https://www.war.gov/UFO/
+[^18]: National Research Council. *Emerging Cognitive Neuroscience and Related Technologies*. Washington: National Academies Press, 2008 (committee chair: Christopher C. Green; DIA tasking). https://nap.nationalacademies.org/
+[^19]: "From Bench to Bunker," *The Chronicle of Higher Education,* 2008 (identifies Christopher Green as chair of the NRC committee on military applications of neuroscience). https://www.chronicle.com/article/from-bench-to-bunker/
+[^20]: U.S. Army Intelligence and Security Command, "Addendum to Nonlethal Technologies - Worldwide" (NGIC-1147-101-98), "Bioeffects of Selected Nonlethal Weapons," 1998 (SECRET/NOFORN, declassified 2006; analyzed at DOW-UAP-D128 reference [5]).
+[^21]: "President Trump Told the Pentagon to Release UAP Files. Here's the Architecture Built to Stop Him," ASIRP Journal, February 23, 2026 (Green's AAWSAP authorship and post-2005 patient examinations); corroborated by the document's own author footnote at [^17].

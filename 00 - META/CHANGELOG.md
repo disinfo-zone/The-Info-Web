@@ -1,3 +1,4 @@
+- 2026-12-04T1337 · [[Kit Green]]
 - 2026-12-04T1321 · [[Presidential Unsealing and Reporting System for UAP Encounters]]
 - 2026-12-04T1321 · [[Sandia National Laboratories]]
 - 2026-12-04T1321 · [[MITRE Corporation]]
@@ -97,4 +98,3 @@
 - 2026-10-28T1915 · [[Chepita Blandon]]
 - 2026-10-28T1915 · [[Cecile Beernaert]]
 - 2026-10-28T1915 · [[Cari Tuna]]
-- 2026-10-28T1915 · [[Carlos Prats]]
