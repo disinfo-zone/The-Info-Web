@@ -1,6 +1,11 @@
 ---
+  - type: subject_of
+    with: "[[Jake Barber]]"
+    start: 2026-12-02
+    role: "named NASA as a congressional records preservation-request recipient in a December 2, 2026 video"
+    fn: 46
 created: 2026-05-15
-updated: 2026-10-09
+updated: 2026-12-04
 title: NASA
 aliases:
   - National Aeronautics and Space Administration
@@ -15,7 +20,7 @@ tags:
   - RemoteViewing
   - UAP
 category: "U.S. Government"
-summary: "NASA is the U.S. civilian space agency founded in 1958, which contracted for ESP teaching-machine research in the 1970s and in 2022 to 2023 commissioned an independent study of UAP."
+summary: "NASA is the U.S. civilian space agency founded in 1958, which commissioned an independent UAP study and joined the 2026 PURSUE release of UAP files."
 start: 1958-10-01
 location: "Washington, D.C. (HQ); Houston, Texas (Johnson Space Center); Cape Canaveral, Florida (Kennedy Space Center)"
 relations:
@@ -132,6 +137,19 @@ In July 1977, [[Frank Press]], the director of science and technology policy in 
 
 NASA's 1978 information sheet on unidentified flying objects states that "NASA is not engaged in a research program involving these phenomena, nor is any other government agency."[^39]
 
+### Presidential Unsealing and Reporting System for UAP Encounters, 2026
+
+On May 8, 2026, the [[Department of War]] announced the initial release of new, never-before-seen files on [[Unidentified Anomalous Phenomena|unidentified anomalous phenomena]] (UAP) under the Presidential Unsealing and Reporting System for UAP Encounters (PURSUE), an interagency effort including the [[White House]], the [[Director of National Intelligence|Office of the Director of National Intelligence]], the [[Department of Energy]], the All-domain Anomaly Resolution Office, NASA, the [[Federal Bureau of Investigation]] and additional intelligence components, with the collection housed at war.gov/UFO and further releases promised on a rolling basis.[^40] EarthSky counted 162 records in the first batch (120 PDF documents, 28 videos, 14 images), of which 12 came from NASA; Space.com counted 158 files and described 14 files related to NASA human spaceflight programs: two from [[Gemini 7]], one from [[Apollo 11]], six from [[Apollo 12]], four from [[Apollo 17]] and one from [[Skylab]].[^41][^42]
+
+The NASA files consist of crew debriefings, transcripts and photographs already public for decades. The Apollo 11 technical crew debriefing records [[Buzz Aldrin]]'s report of "little flashes inside the cabin" that he attributed to penetration or static electricity, and a bright light on the return trip tentatively assumed by the crew to be a laser. The Apollo 17 debriefing records [[Eugene Cernan]]'s report of a "flashing object" estimated at several miles distance, flashing in a rhythmic fashion, along with closer particles; the Skylab debriefing records crew observations of flashing lights outside the station; and the Gemini 7 audio records [[Frank Borman]]'s "bogey at 10 o'clock high" and "hundreds of little particles."[^41] The release also included Apollo 12 and Apollo 17 lunar-surface photographs with [[Pentagon]]-highlighted areas of interest: an Apollo 12 image with five labeled "Area 1" through "Area 5" regions above the horizon described as containing unidentified phenomena, and an Apollo 17 image containing "three 'dots' in a triangular formation in the lower right quadrant of the lunar sky."[^42] Apollo surface photography and film magazines returned through the postflight chain to the [[Apollo Lunar Receiving Lab|Lunar Receiving Laboratory]] at the [[Manned Spacecraft Center]], where technicians sterilized the film magazines before the images could be developed and released.[^43] Space.com noted that the Apollo imagery had been publicly available for decades and that analysts including [[Grant Tremblay]] and [[Jason Major]] attributed the marked features to film defects, scratches and scanning artifacts.[^42]
+
+### Administrator Statements on UAP, 2026
+
+NASA Administrator Jared Isaacman told NewsNation's "The Hill," broadcast September 25, 2026, that he wanted to stay "open-minded" about UAP and that NASA had had "a seat at the table" since President Trump called for releasing UFO and UAP files under PURSUE: "if it's aliens, I think NASA should have a seat at the table in this for sure." He compared the recent rise in reported sightings to the shock of the Soviet Union's 1957 [[Sputnik]] launch, said it was "certainly in the realm of the possible" that adversaries were testing next-generation technologies, and said he would "lean toward" natural phenomena as the more likely explanation for some reports.[^44][^45]
+
+### Congressional Records Preservation Request, December 2026
+
+In a 12:45 video posted December 2, 2026 to Representative [[Eric Burlison]]'s account, Burlison's Senior Advisor on UAP, Barber, named "NASA" among the recipients of congressional records preservation requests concerning UAP and alleged exotic materials, in a list that also included [[DARPA]], "JPEO," [[Walter Reed Army Institute of Research|Walter Reed]], the [[Jackson Laboratory]], [[USAMRIID]], [[Fort Detrick]], the Apollo Lunar Receiving Lab and other entities.[^46] NASA's documented UAP record consists of the 1970s contract research and space-target remote viewing described above, the 1977 White House correspondence, the 2022 to 2023 independent study and the 2026 PURSUE participation; no public record located ties the agency to holding anomalous-materials records.
 ### Footnotes
 
 [^1]: NASA, "NASA History" (nasa.gov/history/: "Since October 1, 1958, when NASA opened for business"; NASA "was built on the National Advisory Committee for Aeronautics (NACA)"); National Aeronautics and Space Act of 1958, signed by the President July 29, 1958, NASA History Office, history.nasa.gov/spaceact.html (National Archives Record Group 255).
@@ -173,3 +191,10 @@ NASA's 1978 information sheet on unidentified flying objects states that "NASA i
 [^37]: FBI, "John Whiteside Parsons," file 65-59589, Part 2, report on a December 29, 1950 letter from the Jet Propulsion Laboratory, California Institute of Technology, archive.org/details/JohnParsons.
 [^38]: Michael, Donald N., with Jack Baranson, Raymond A. Bauer, Richard L. Meier, Aaron B. Nadel, Herbert A. Shepard, Herbert E. Striner and Christopher Wright, *Proposed Studies on the Implications of Peaceful Space Activities for Human Affairs*, Brookings Institution, Washington, D.C., December 1960, NASA NTRS 19640053196, ntrs.nasa.gov/citations/19640053196 (PDF page 58 for the summary passage; PDF pages 242-243, printed pp. 182-183, for the section on the discovery of extraterrestrial life).
 [^39]: NASA Headquarters, Office of External Relations, Information Sheet 78-1, "Unidentified Flying Objects," 1978, quoting Frosch's letter of December 21, 1977 to Frank Press; copy from the Department of Defense reading room as archived by the Wayback Machine (snapshot 2022-11-13) of www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/nasa_u1.pdf.
+[^40]: "Department of War Releases Unidentified Anomalous Phenomena Files in Historic Transparency Effort," release, May 8, 2026, war.gov (Wayback Machine capture of November 20, 2026). https://web.archive.org/web/20261120142148/https://www.war.gov/News/Releases/Release/Article/4480582/department-of-war-releases-unidentified-anomalous-phenomena-files-in-historic-t/
+[^41]: Paul Scott Anderson, "Pentagon UFO files released: Views from the moon and more," EarthSky, May 10, 2026, earthsky.org/human-world/pentagon-ufo-files-uap-views-from-moon-nasa/ (162 records; 12 from NASA; Apollo 11 debriefing; Apollo 17 "flashing object"; Gemini 7 audio; Skylab debriefing).
+[^42]: Mike Wall, "These Apollo 'UFO' images have been public for decades. So why are people talking about them now?," Space.com, May 18, 2026, space.com/space-exploration/search-for-life/these-apollo-ufo-images-have-been-public-for-decades (158 files; 14 files related to NASA human spaceflight programs; Apollo 12 and Apollo 17 lunar-surface images; film-defect analysis).
+[^43]: John Uri, "Building on a Mission: The Lunar Receiving Laboratory," NASA History Office, October 13, 2021, nasa.gov/history/building-on-a-mission-the-lunar-receiving-laboratory/ (Apollo 11 film magazines arrived at the LRL July 25, 1969; technicians sterilized them before developing the images).
+[^44]: Leonard David, "NASA chief Jared Isaacman wants to stay 'open-minded' about UFOs: 'If it's aliens, I think NASA should have a seat at the table,'" Space.com, October 5, 2026 (Isaacman interview on NewsNation's "The Hill," broadcast September 25, 2026).
+[^45]: Eric Lagatta, "UFO reports are on the rise. NASA's chief hasn't ruled out aliens," USA Today, October 9, 2026, usatoday.com/story/news/nation/2026/10/09/ufo-reports-nasa-jared-isaacman-open-minded/92116111007/ (corroboration of the Isaacman remarks and NASA/Pentagon positions).
+[^46]: Jake Barber, video address for Representative Eric Burlison, December 2, 2026 (X status 2128263101544038483, 12:45). https://x.com/RepEricBurlison/status/2128263101544038483
