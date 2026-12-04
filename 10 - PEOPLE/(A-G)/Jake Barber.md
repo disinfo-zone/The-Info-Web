@@ -30,8 +30,12 @@ relations:
     role: "NewsNation reported on February 24, 2025 that the department confirmed it was investigating his claims"
     start: 2025-02-24
     fn: 3
+  - type: employed_by
+    with: "[[Eric Burlison]]"
+    role: "Senior Advisor on UAP to the U.S. Representative; announced the congressional records preservation initiative on December 2, 2026"
+    fn: 13
 created: 2026-10-03
-updated: 2026-10-03
+updated: 2026-12-04
 ---
 
 Jacob "Jake" Barber is a former [[United States Air Force]] airman who told [[NewsNation]] in January 2025 that he had spent about 30 years working "in both an official and unofficial capacity for the [[United States]] government and its partners in the intelligence community," that he had been contracted as a helicopter pilot on a team that retrieved crashed aircraft at "an undisclosed testing facility in the desert," and that some of what the team recovered was of non-human origin.[^1] He is the founder of [[Sky Watcher]].[^2]
@@ -54,6 +58,14 @@ NewsNation separately obtained and aired video it described as showing "a view f
 
 On January 24, 2025 Barber told Coulthart's "[[Reality Check (NewsNation)|Reality Check]]," as quoted by the writer Jimmy of [[UAP Files]], "I believe the US Government, in the next 12 months, will use me and my team as a peaceful non-judgmental path forward to disclosure."[^7] The Skywatcher team's August 2024 operation, as Barber described it to NewsNation, ended with a "psionic" saying "Get me out of here" and the overwatch, [[Fred Baker]], seeing "a classic lenticular-shape disk."[^1] Colavito's blog reported on January 19, 2025 that Greenstreet had reported that Barber "launched his own UFO organization, Skywatcher, in November."[^3] Skywatcher later released two videos and stopped posting in December 2025; Coulthart reported in 2026 that Skywatcher "appears" to have been dissolved and that its experts were working with the Defense Department at [[White Sands Missile Range]], on the basis of unnamed sources.[^8]
 
+### Congressional records preservation initiative, December 2026
+
+On December 1, 2026 Barber's principal, Representative [[Eric Burlison]] of Missouri, told [[Benny Johnson]] on The Benny Show that he had visited [[Naval Air Station Patuxent River]], [[Wright-Patterson Air Force Base]], [[Edwards Air Force Base]], Palmdale and White Sands Missile Range, that he went to "what I believe was the Hangar 18" and "saw the reverse engineering program," and, asked whether he had seen bodies or alien technology, answered "No."[^9]
+
+On December 2, 2026 Burlison posted that "Today, I issued 13 congressional records preservation requests concerning UAP, exotic materials, and associated scientific research," attaching a five-page "Congressional Records Preservation Initiative" letter to the American people.[^10] The letter defines "Material-1" as "a material reportedly studied at biological research laboratories and military testing facilities, both in the form of small spherical or egg-shaped objects and as preserved laboratory specimens," with "unusual biological and chemical characteristics that may be inconsistent with conventional biological structures," and "Material-2" as "an experimental compound reportedly studied in connection with Material-1, including through laboratory, animal, and human research." It cites "reports that the original scopes of certain federally funded biomedical and biological defense research programs may have been modified to accommodate research involving Materials I and 2," and asks only that records be preserved for authorized review, stating that "A lack of cooperation is not, in itself, evidence of wrongdoing."[^11]
+
+Barber posted a written "UAP & Exotic Materials - Congressional Investigative Strategy" the same afternoon, saying he had conducted "more than 20 hours of interviews with multiple highly accomplished scientists, whose names will not be made public," and that "dozens" more preservation requests would follow "over the next several weeks."[^12] A 12:45 video on Burlison's account described the two alleged materials in detail: Material-1 reportedly lacks DNA and RNA, shows a nucleic-acid-like polymer of five unknown building blocks, a chitin-rich shell, and more than 70 percent D-amino acids, and was supplied to BSL-4 laboratories and military test ranges as spheres, eggs or cryopreserved tissue homogenates; Material-2, a clear refrigerated liquid in R2 glass vials, reportedly produced non-local effects on Material-1 in cell culture, rodents and human subjects, with alleged levitation of Material-1 objects. The video named preservation-request recipients: "DARPA, JPEO, Walter Reed, UTMB's Galveston National Laboratory, CSIRO in Australia, BARDA, Battelle, MITRE, Raytheon, the Jackson Laboratory, NASA, USAMRIID, Fort Detrick, NBAAF, Apollo Lunar Receiving Lab, NBACC, Utah Test and Training Range, and Dugway Proving Ground." It also described seeking grant, RFP and broad-agency-announcement records awarded or initiated by DoD, JPEO and BARDA, including undisclosed contract amendments, and announced a scientific advisory group and a cooperation scoring system whose results would go first to the White House.[^13][^14]
+
 ### Footnotes
 
 [^1]: Ross Coulthart, "Whistleblower reveals UAP retrieval program; object caught on video" (full special article), NewsNation, updated January 27, 2025. https://www.newsnationnow.com/space/ufo/hfr-uap-recovery-video-egg-shaped-object-exclusive/ . The passages are Barber's own statements and NewsNation's account of its verification.
@@ -64,3 +76,9 @@ On January 24, 2025 Barber told Coulthart's "[[Reality Check (NewsNation)|Realit
 [^6]: "UAP whistleblower says UFO retrieval program exists: NewsNation exclusive," NewsNation, January 16, 2025. https://www.newsnationnow.com/space/ufo/uap-whistleblower-ufo-retrieval-program/
 [^7]: Jimmy, "Skywatcher: The Disclosure Team That Disappeared - I Tracked Their Helicopter," UAP Files, August 12, 2026. https://uapf.substack.com/p/skywatcher-the-disclosure-team-that .
 [^8]: Ross Coulthart, "Is the Trump administration running a covert UFO program?," NewsNation Reality Check, about August 2026. https://www.newsnationnow.com/podcasts-newsnation/reality-check/trump-administration-covert-ufo-program/amp/
+[^9]: "A Congressman Says He 'Saw the Reverse Engineering Program.' A Day Later He Sent 13 Letters About 'Material-1.' What Burlison Actually Claimed, Graded.," Redacted Weekly, December 3, 2026. https://redactedweekly.com/burlison-hangar-18-material-1-records-preservation-requests-claims-checked/
+[^10]: Eric Burlison, X post, December 2, 2026 (status 2128239051191017841), with five-page letter images. https://x.com/RepEricBurlison/status/2128239051191017841
+[^11]: Office of Representative Eric Burlison, "Congressional Records Preservation Initiative," December 2, 2026 (five-page letter attached to the X post above).
+[^12]: Jake Barber, "UAP & Exotic Materials - Congressional Investigative Strategy," X post, December 2, 2026 (status 2128249963713048582). https://x.com/jakebarber2025/status/2128249963713048582
+[^13]: Jake Barber, video address for Representative Eric Burlison, December 2, 2026 (X status 2128263101544038483, 12:45). https://x.com/RepEricBurlison/status/2128263101544038483
+[^14]: "Jake Barber and Rep. Eric Burlison Launch Congressional Records Push on Egg-Shaped UAP and Exotic Materials," UAPDrop, December 3, 2026 (timestamped secondary account of the video). https://www.uapdrop.com/l/view/irnRQ1-jskU.html

@@ -44,8 +44,12 @@ relations:
     start: 1925
     role: "institute created under the will of the Columbus industrialist Gordon Battelle"
     fn: 1
+  - type: contractor_to
+    with: "[[Joint Program Executive Office for Chemical, Biological, Radiological and Nuclear Defense]]"
+    role: "prime contractor, with Gilead Sciences, on the AV TX Filovirus program (Remdesivir/MARV) under JPM CBRN Medical; named among preservation-request recipients in Barber's December 2, 2026 address"
+    fn: 16
 created: 2026-10-03
-updated: 2026-10-15
+updated: 2026-12-04
 ---
 
 The Battelle Memorial Institute is a nonprofit contract research organization at 505 King Avenue, [[Columbus, Ohio]], next to [[Ohio State University]], created under the will of the Columbus steel heir [[Gordon Battelle]]. The will was drawn in 1920, Gordon Battelle died in 1923, and the institute was incorporated as a nonprofit in 1925; its first laboratory opened in October 1929 with a staff of about thirty and its first director was the metallurgist [[Horace W. Gillett]].[^1] [[Clyde E. Williams]] replaced Gillett in 1934 and resolved to make the institute's services more readily available to industry; in 1943 Battelle technologists began studying the fabrication of uranium for the [[Manhattan Project]].[^1] In the early 1950s the institute bought a large tract of land near Columbus and built the world's first privately owned nuclear research center, with a research reactor, a critical assembly facility and hot cells.[^1] The inventor [[Chester Carlson]] approached the institute in 1944, and through its subsidiary [[Battelle Development Corporation]] the institute agreed to help refine his dry copying process; a later relationship with the [[Haloid Company]] (afterward [[Xerox Corporation]]) ended in the early 1960s with an exchange of xerography patents for equity that by the early 1970s gave Battelle an investment portfolio valued above $225 million.[^1]
@@ -74,6 +78,16 @@ On January 4, 1965 the "key" to the [[Hanford Laboratories]], first called the P
 
 The institute worked on rocket and missile propulsion during the [[World War II|Second World War]] and on nuclear propulsion research that led to the submarine [[USS Nautilus]] in 1948.[^1] [[The New York Times]] reported on September 4, 2001 that the Central Intelligence Agency, in a program code-named [[Clear Vision]] that began in 1997, built and tested a model of a [[Soviet Union|Soviet]]-designed biological bomblet, that "the agency conducted two sets of tests at Battelle, the military contractor," and that the [[Defense Intelligence Agency]] had taken over a project to replicate a genetically altered anthrax strain, to be part of [[Project Jefferson]], for which the [[West Jefferson, Ohio]], laboratory of Battelle had been selected. A spokesman for the Defense Intelligence Agency, Lieutenant Commander [[James Brooks]], declined comment and, asked about the precautions at Battelle, said security was "entirely suitable for all work already conducted and planned for Project Jefferson."[^10]
 
+### JPEO-CBRND and JPEO-CBD contracting
+
+USAspending records show Battelle Memorial Institute as a named holder of the JE-RDAP multiple-award IDIQ (award W911QY-18-D-0025, awarded November 1, 2017, the joint enterprise vehicle for chemical, biological, radiological and nuclear defense research, development, acquisition and production).[^11] It won four W911QY-18-F task orders totaling $40,579,042.[^12]
+
+On the Air Force side, the institute prime-contracted FA807517F1416 for $61,484,806.90 (signed September 27, 2017), described as "CHEMICAL BIOLOGICAL RADIOLOGICAL NUCLEAR DEFENSE (CBRND) TESTING AND ANALYTICS" under the parent IDV FA807514D0003, and order 0002 under the same IDV for $55,063,037.15 (April 1, 2015), described as CBRND testing and analytics "FOR JPEO CBD ENTERPRISE FIELDING AND SURVEILLANCE (JEFS) DIRECTORATE."[^13] The Air Force awards route through the office coded FA8075 (774th Expeditionary Operations Group contracting activity at Wright-Patterson). The JPEO-CBRND FY2024 Capabilities Catalog separately names Battelle Memorial Institute as a program prime on an ACAT III line.[^14] The broader W911SR Army corpus shows eleven Battelle awards totaling $135,436,674.[^15]
+
+The [[Joint Program Executive Office for Chemical, Biological, Radiological and Nuclear Defense]] (JPEO-CBRND, renamed CPE CBRND in 2025) lists the institute as a prime contractor, alongside [[Gilead Sciences]], on its Antiviral Therapeutics (AV TX) Filovirus program, which evaluates a broad-spectrum antiviral against Marburg virus and other filoviruses and delivered non-clinical data to inform a Clinical Practice Guideline for Remdesivir as a treatment against MARV infections; the program reached Milestone B in FY2019.[^16] On December 2, 2026 Battelle was named among the preservation-request recipients in a video address by [[Jake Barber]], Senior Advisor on UAP to Representative [[Eric Burlison]], seeking records related to alleged exotic materials "Material-1" and "Material-2".[^17][^18]
+
+Separately, [[Bigelow Aerospace Advanced Space Studies]] conducted the Advanced Aerospace Weapon System Applications Program for the Defense Intelligence Agency in 2008 to 2012 (see [[Advanced Aerospace Threat Identification Program]]); Bigelow Aerospace is an unrelated company, and the JPEO-CBRND records above are separate contract vehicles unrelated to that program.
+
 ### Footnotes
 
 [^1]: "Battelle Memorial Institute, Inc.," International Directory of Company Histories, Gale (entry reprinted at Reference for Business), https://www.referenceforbusiness.com/history2/88/Battelle-Memorial-Institute-Inc.html (the entry gives 1920 for the will, 1923 for Gordon Battelle's death, 1925 for incorporation and October 1929 for the first laboratory; other histories give 1923 for the will and 1929 for the institute's beginning).
@@ -86,3 +100,11 @@ The institute worked on rocket and missile propulsion during the [[World War II|
 [^8]: William J. Nagle, Chairman, Foreign Area Research Coordination Group, Department of State, memorandum "Foreign Area Research Notes," 10 November 1964, CIA-RDP66B00403R000300360003-8, https://archive.org/details/cia-readingroom-document-cia-rdp66b00403r000300360003-8
 [^9]: Pacific Northwest National Laboratory, "Moments in Time," https://www.pnnl.gov/our-history/moments-in-time (transfer of the key on January 4, 1965; the 1995 renaming).
 [^10]: Judith Miller, Stephen Engelberg and William J. Broad, "U.S. Germ Warfare Research Pushes Treaty Limits," The New York Times, September 4, 2001, https://www.nytimes.com/2001/09/04/world/us-germ-warfare-research-pushes-treaty-limits.html (read from the Wayback Machine copy).
+[^11]: JPEO-CBRND, "JE-RDAP IDIQ Holders," PDF on jpeocbrnd.osd.mil, Wayback Machine capture of February 10, 2025; award W911QY-18-D-0025.
+[^12]: USAspending.gov API v2 spending_by_award results, recipient "BATTELLE MEMORIAL INSTITUTE," PIID prefix W911QY-18-F, queried December 3, 2026.
+[^13]: USAspending.gov award records FA807517F1416 ($61,484,806.90) and order 0002 under FA807514D0003 ($55,063,037.15), Department of the Air Force, queried December 3, 2026.
+[^14]: JPEO-CBRND, "JPEO-CBRND Capabilities Catalog FY2024," program pages naming Battelle Memorial Institute (Prime).
+[^15]: USAspending.gov API v2 spending_by_award results, recipient "BATTELLE MEMORIAL INSTITUTE," PIID prefix W911SR, queried December 3, 2026.
+[^16]: Joint Program Executive Office for Chemical, Biological, Radiological and Nuclear Defense, "JPEO-CBRND Capabilities Catalog," October 2024 (Wayback capture November 27, 2024), JPM CBRN Medical, Antiviral Therapeutics (AV TX) Filovirus. https://web.archive.org/web/20241127215000/https://www.jpeocbrnd.osd.mil/Portals/90/Documents/JPEO-CBRND_Capabilities%20Catalog_Oct2024.pdf
+[^17]: Jake Barber, video address for Representative Eric Burlison, December 2, 2026 (X status 2128263101544038483, 12:45). https://x.com/RepEricBurlison/status/2128263101544038483
+[^18]: Eric Burlison, X post, December 2, 2026 (status 2128239051191017841), "Congressional Records Preservation Initiative." https://x.com/RepEricBurlison/status/2128239051191017841
