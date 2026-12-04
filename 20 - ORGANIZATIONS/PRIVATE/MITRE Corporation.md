@@ -99,6 +99,10 @@ MITRE told DefenseScoop on May 27, 2026 that insiders were reviewing its archive
 
 Mark Peters, Ph.D., became MITRE's tenth president and chief executive officer on September 3, 2024, succeeding Jason Providakes, who retired after thirty-seven years at the company and seven as president and CEO. Peters came from [[Battelle Memorial Institute]], where he was executive vice president for laboratory management and operations; before that he was director of the [[Idaho National Laboratory]] and president of [[Battelle Energy Alliance]], and earlier an associate laboratory director for Energy and Global Security at [[Argonne National Laboratory]]. He is a member of the [[National Academy of Engineering]], president of the [[American Nuclear Society]], and a recipient of the 2023 Henry DeWolf Smyth Nuclear Statesman Award.[^34][^35] Rodney E. Slater, a former United States secretary of transportation, is chairman of the board of trustees.[^34]
 
+### AAWSAP-era citations
+
+MITRE appears in the Defense Intelligence Agency's FY2009 "Acquisition Threat Support" series of Advanced Aerospace Weapon System Applications (AAWSA) reference documents, released under PURSUE in 2026. "High-Frequency Gravitational Wave Communications" (DOW-UAP-D140, April 6, 2010) documents that MITRE hosted the Gravitational Wave Conference series (May 6-9) at which the high-frequency gravitational-wave papers underlying the study were presented, including work by Grishchuk and by Gary Stephenson.[^36] MITRE is also cited in the DIRDs "Positron Aerospace Propulsion" (DOW-UAP-D123) and "The Role of Superconductors in Gravity Research" (DOW-UAP-D131).[^37]
+
 ### Footnotes
 
 [^1]: The MITRE Corporation, consolidated financial statements for the years ended December 31, 2024 and 2023, with report of independent auditors (filed with the New Mexico Attorney General charities division). https://secure.nmdoj.gov/coros/Documents/04-2239742/IndependentAuditorsReport2024-FYE20241231.pdf
@@ -136,3 +140,5 @@ Mark Peters, Ph.D., became MITRE's tenth president and chief executive officer o
 [^33]: Jake Barber, video address for Representative Eric Burlison, December 2, 2026 (X status 2128263101544038483, 12:45). https://x.com/RepEricBurlison/status/2128263101544038483
 [^34]: MITRE, "Mark Peters Named New MITRE President and CEO," June 27, 2024 (peters's prior roles and Rodney E. Slater's chairmanship). https://www.mitre.org/news-insights/news-release/mark-peters-named-new-mitre-president-and-ceo
 [^35]: MITRE, "Mark Peters, Ph.D." biography. https://www.mitre.org/who-we-are/our-people/mark-peters
+[^36]: Defense Intelligence Agency, Defense Warning Office, "High-Frequency Gravitational Wave Communications," DOW-UAP-D140, April 6, 2010, Acquisition Threat Support, PURSUE Release 06 (conference citations). https://www.war.gov/UFO/
+[^37]: Defense Intelligence Agency, Defense Warning Office, "Positron Aerospace Propulsion," DOW-UAP-D123, March 2, 2010; "The Role of Superconductors in Gravity Research," DOW-UAP-D131, March 23, 2010, Acquisition Threat Support, PURSUE Release 06. https://www.war.gov/UFO/

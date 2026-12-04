@@ -52,6 +52,10 @@ The two statements of work are described in the filing as related-party transact
 
 [[Google Patents]] lists two [[United States]] patents with Harold E. Puthoff as inventor and Earthtech International, Inc. as original assignee: US 5,845,220, a communication method and apparatus using signals comprising scalar and vector potentials without electromagnetic fields (filed August 23, 1993, granted December 1, 1998), and US 10,361,792, "Communications system" (filed August 31, 2016, granted July 23, 2019; Puthoff and [[Christopher A. Eusebi]], inventors). A later patent in the same family, US 11,777,198, filed April 27, 2021 and granted October 3, 2023, lists [[Quantcomm]] LLC as assignee.[^5]
 
+### AAWSAP-era citations
+
+EarthTech appears as a cited source in the Defense Intelligence Agency's FY2009 "Acquisition Threat Support" series of Advanced Aerospace Weapon System Applications (AAWSA) reference documents, released under PURSUE in 2026. "High-Frequency Gravitational Wave Communications" (DOW-UAP-D140, April 6, 2010) cites the earthtech.org/hfgw2/ conference series as the venue where high-frequency gravitational-wave papers were presented.[^6] "Concepts for Extracting Energy From the Quantum Vacuum" (DOW-UAP-D142, April 6, 2010) acknowledges EarthTech staff S. Little and M. Little for technical contributions alongside [[Hal Puthoff]].[^7] "The Role of Superconductors in Gravity Research" (DOW-UAP-D131, March 23, 2010) cites the earthtech.org Hathaway Nightmare List as a reference.[^6]
+
 ### Footnotes
 
 [^1]: To The Stars Academy of Arts and Science Inc., Form 1-K for fiscal 2017, filed April 30, 2018, Item 3 biographies. https://www.sec.gov/Archives/edgar/data/1710274/000114420418023727/0001144204-18-023727.txt
@@ -59,3 +63,5 @@ The two statements of work are described in the filing as related-party transact
 [^3]: Form 1-K for fiscal 2019, filed June 12, 2020 (share counts), fiscal 2020, filed April 30, 2021, and fiscal 2021, filed May 2, 2022 ("was, and still is"). https://www.sec.gov/Archives/edgar/data/1710274/000110465920072815/0001104659-20-072815.txt , https://www.sec.gov/Archives/edgar/data/1710274/000149315221010202/0001493152-21-010202.txt and https://www.sec.gov/Archives/edgar/data/1710274/000149315222011769/0001493152-22-011769.txt
 [^4]: USAspending.gov, spending_by_award search for recipient text "EarthTech" and "Institute for Advanced Studies at Austin," retrieved October 2, 2026. https://api.usaspending.gov/api/v2/search/spending_by_award/
 [^5]: Google Patents, records for US5845220A, US10361792B2 and US11777198B1, retrieved October 2, 2026. https://patents.google.com/patent/US5845220A/en , https://patents.google.com/patent/US10361792B2/en and https://patents.google.com/patent/US11777198B1/en
+[^6]: Defense Intelligence Agency, Defense Warning Office, "High-Frequency Gravitational Wave Communications," DOW-UAP-D140, April 6, 2010; "The Role of Superconductors in Gravity Research," DOW-UAP-D131, March 23, 2010, Acquisition Threat Support, PURSUE Release 06. https://www.war.gov/UFO/
+[^7]: Defense Intelligence Agency, Defense Warning Office, "Concepts for Extracting Energy From the Quantum Vacuum," DOW-UAP-D142, April 6, 2010, Acquisition Threat Support, PURSUE Release 06 (acknowledgments). https://www.war.gov/UFO/
