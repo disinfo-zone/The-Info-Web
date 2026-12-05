@@ -6,33 +6,29 @@ tags:
   - NimitzEncounter
   - BAASS
   - AAWSAP
-summary: \"US Navy lieutenant \"Noodle\" Appezzato, VFA-41 wingman on the 2004 Nimitz Tic Tac intercept.\"
+summary: \"US Navy lieutenant \"Noodle\" Appezzato, VFA-41 weapons systems officer on the 2004 Nimitz Tic Tac intercept.\"
 relations:
   - type: member_of
     with: "[[VFA-41]]"
-    role: "Black Aces, USS Nimitz, November 2004; FASTEAGLE 02 wingman to Fravor's FASTEAGLE 01"
+    role: "Black Aces, USS Nimitz, November 2004; FASTEAGLE 01 weapons systems officer to Fravor"
     start: 2004-11-14
     fn: 1
   - type: participant_in
     with: "[[Tic Tac]]"
-    role: "wingman FASTEAGLE 02 to Fravor FASTEAGLE 01, November 14, 2004"
+    role: "weapons systems officer FASTEAGLE 01 with Fravor, November 14, 2004"
     start: 2004-11-14
     fn: 1
 ---
 
 ### Background
 
-LT Joshua "Noodle" Appezzato flew FASTEAGLE 02 in CDR David Fravor's section of VFA-41 Black Aces aboard USS Nimitz during the November 14, 2004 Tic Tac intercept. He is named in the leaked unredacted copy of the BAASS "Summary Report on BAASS UAP Analysis Capabilities" (November 23, 2010), the contractor report delivered to the Defense Intelligence Agency under contract HHM402-08-C-0072 and published as DOW-UAP-D175.[^1]
+LT Joshua "Noodle" Appezzato was the weapons systems officer in FASTEAGLE 01, the lead aircraft of CDR David Fravor's section of VFA-41 Black Aces aboard USS Nimitz during the November 14, 2004 Tic Tac intercept. He is named in the leaked unredacted copy of the BAASS "Summary Report on BAASS UAP Analysis Capabilities" (November 23, 2010), the contractor report delivered to the Defense Intelligence Agency under contract HHM402-08-C-0072 and published as DOW-UAP-D175.[^1]
 
 ### The November 14, 2004 intercept account
 
-Appezzato's FASTEAGLE 02 trailed Fravor's FASTEAGLE 01 through the engagement. The report records Fravor's account that the object "recognized us" by realigning its axis toward their flight path, after which the wake disturbance on the water ceased; the object then accelerated away supersonically. Appezzato and Fravor both reported different views of the object's shape and lighting, with Appezzato describing a "white candy-coated shell, almost like a white board" while Fravor reported a "discernable midline horizontal axis" on the elongated "Tic Tac" profile.[^1]
+Appezzato flew as Fravor's weapons systems officer in the lead aircraft while FASTEAGLE 02 held high cover. The report records Fravor's account that the object "recognized us" by realigning its axis toward their flight path, after which the wake disturbance on the water ceased; the object then accelerated away supersonically. Appezzato and Fravor both reported different views of the object's shape and lighting, with Appezzato describing a "white candy-coated shell, almost like a white board" while Fravor reported a "discernable midline horizontal axis" on the elongated "Tic Tac" profile.[^1]
 
 After recovery the flight met in the carrier intelligence center and debriefed with Fravor; copies of cockpit tapes were made and a set turned into the intelligence section. Fravor refused to surrender his own tapes, and Appezzato is recorded alongside the flight in that debrief sequence.[^1]
-
-- Corrects the existing page's aircraft assignment: the leaked D175 places Appezzato "in the lead aircraft of the first F/A-18F section," call sign FastEagle 01, flying with CDR Fravor as the weapons systems officer, not in FASTEAGLE 02 as the page states.
-- Adds his callsign "Noodle," his rank at the time (LT), his ordnance answer to Princeton control, his distinct object description, the paraloft/CVIC debrief detail, and his full post-2004 career through CAPT and CO of NAS Oceana.
-- Adds the companion 13-page executive summary and the Princeton event summary as sources alongside D175.
 
 ### Aircraft and role, corrected
 

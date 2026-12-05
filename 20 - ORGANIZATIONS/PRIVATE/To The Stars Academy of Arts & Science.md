@@ -130,6 +130,16 @@ The offering circular dated September 29, 2017 describes the company as "a publi
 
 On October 30, 2021 [[Harvard University|Harvard]]'s [[Galileo Project]] announced Mellon and Elizondo as research affiliates, crediting them with being "pivotal in bringing about the Pentagon's release and confirmation" of the three videos.[^21]
 
+### SEC whistleblower complaints
+
+Kal Korff filed an extensive complaint with the Securities and Exchange Commission in 2018 alleging deceptive practices and possible criminal fraud by TTSA and its principals, covering both TTSA and To the Stars, Inc. Korff's complaint, reported at roughly 2,000 pages, combined whistleblower-supplied internal documents with public filings and alleged the company's public statements about its technology and government relationships could not support the returns promised to investors; Korff alleged that TTSA's public claims, including promised "warp drive" technology and Tom DeLonge's statement that he possessed "alien artifacts," made investor recoupment impossible, and the companies reported combined losses of $4.7 million in 2020 and 2021 per consolidated SEC filings. Korff told the Washington Spectator that "there was no way that investors could ever recoup their money" and that it "would literally require aliens to cooperate, crash, and make their bodies available."[^22]
+
+### Aborted 2019 SEC suit
+
+The SEC prepared a fraud action against TTSA and its principals in 2019. According to the Washington Spectator's account of documents it obtained, the draft complaint's first page named all of the company's principal actors for their involvement in the alleged investor fraud, accusing them and TTSA of making "materially fraudulent statements designed to deliberately deceive investors into investing in TTSA even though its public statements were lies." The action was never filed.[^22][^23]
+
+The initial SEC probe stalled for several years after the draft was prepared; reporting attributed the delay partly to the Covid pandemic's effect on the attorneys assigned, including one death, and partly to allegations that the SEC's then-ombudsman had sabotaged hundreds of whistleblower complaints across matters, an allegation the SEC Office of Inspector General and Bloomberg Law examined after the ombudsman's April 2022 resignation.[^24] DeLonge and To the Stars' attorney Paul Bowles told the Spectator the SEC draft's allegations were "based on lies and totally without merit," and that the company had always complied with SEC, federal, and state law.[^22]
+
 ### Footnotes
 
 [^1]: Elizondo, Luis. *Imminent*. William Morrow, 2024.
@@ -153,3 +163,6 @@ On October 30, 2021 [[Harvard University|Harvard]]'s [[Galileo Project]] announc
 [^19]: SEC EDGAR company page, CIK 1710274 (Atom feed and full-text search, run October 3, 2026). https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1710274&type=1-A
 [^20]: To The Stars Academy of Arts and Science Inc. Offering Circular dated September 29, 2017, Form 253G2, file no. 024-10728. https://www.sec.gov/Archives/edgar/data/1710274/000114420417050693/v476177_253g2.htm (read October 3, 2026; EDGAR submissions index https://data.sec.gov/submissions/CIK0001710274.json).
 [^21]: The Galileo Project, October 30, 2021. https://projects.iq.harvard.edu/files/galileo/files/mellon-elizondo_announcement_final_2.pdf (Internet Archive copy).
+[^22]: Art Levine, "Spaceship of Fools," Washington Spectator, July 20, 2023. https://washingtonspectator.org/spaceship-of-fools/
+[^23]: "Spaceship of Fools," Washington Spectator, July 20, 2023 (documents obtained by the Spectator relating to the aborted SEC lawsuit).
+[^24]: Ibid.; Bloomberg Law account of SEC OIG findings on whistleblower-complaint handling, September 2022.

@@ -69,6 +69,16 @@ The report's own caveats are unusually explicit. Millis writes that the propulsi
 
 The DIRD is a human-factors study conditioned on speculative physics. Its argument is that if breakthrough propulsion (gravity control, propellant-less drives, FTL) is ever achieved, cockpit design must be re-founded on six-degree-of-freedom control, physical displays anchored in human perception limits, and graduated automation from full manual to fully autonomous flight, because the pilot's own inertial and visual reference frames will no longer track the vehicle's motion. By selecting the most demanding plausible regime as the design target and explicitly disclaiming the underlying physics as unproven conjecture, the report functions less as a propulsion assessment than as a roadmap for cockpit research that could proceed independently of when, or whether, the physics arrives.[^8]
 
+### Early AIAA propulsion papers
+
+Millis coauthored "Experimental results of Hooper's gravity-electromagnetism coupling concept" with Gary Scott Williamson of NASA Glenn Research Center, presented at the AIAA/ASME/SAE/ASEE Joint Propulsion Conference in 1995 (DOI 10.2514/6.1995-2601). The paper reported measurements from an experiment testing John Hooper's proposed coupling between gravity and electromagnetism.[^13]
+
+At the August 1997 NASA Breakthrough Propulsion Physics workshop at Marshall Space Flight Center, Millis presented or co-authored "Responding to Mechanical Antigravity" with Nick Thomas, and his workshop papers addressed assessment of breakthrough propulsion options and energy considerations of hypothetical space drives.[^14] He is listed among the approximately 64 participants, which included 26 from industry, 18 from universities, and 12 from government.[^14]
+
+### AFRL acknowledgment
+
+Davis's "Advanced Propulsion Study" (AFRL-PR-ED-TR-2004-0024) thanks "Marc Millis (NASA-Glenn)" in a list of people Davis describes as "influential and instrumental in my life and work," alongside [[Hal Puthoff]], [[Claudio Maccone]], [[Kit Green]], and Bob Bussard.[^15] Davis and Millis later co-edited the AIAA volume *Frontiers of Propulsion Science* (2009).
+
 ### Footnotes
 
 [^1]: "Marc G. Millis," ISDC 2018 team page, nss.org; education listed as BS physics Georgia Tech 1982, MS physics entrepreneurship Case Western Reserve 2006, ISU Summer Session 1998.
@@ -83,3 +93,6 @@ The DIRD is a human-factors study conditioned on speculative physics. Its argume
 [^10]: "Breakthrough Propulsion Study: Assessing Interstellar Flight Challenges and Prospects," NASA Technical Reports Server, ntrs.nasa.gov (first-stage report of the interstellar flight assessment Millis leads at the Ohio Aerospace Institute).
 [^11]: "The 2017 J. William Uhrig and Anastasia Vournas Distinguished Short Course Series: Interstellar Space Flight - Undiscovered Propulsion Breakthroughs," Purdue University School of Aeronautics and Astronautics, engineering.purdue.edu/AAE/aboutus/lectures/Short-Course-Series/Short-Course-Propulsion-2017.
 [^12]: "Frontiers of Propulsion Science" front matter and Millis contributor biography, AIAA, 2009 (lead editor and contributing author; first scholarly compilation on non-propellant space drives and FTL flight).
+[^13]: M. G. Millis and G. S. Williamson, "Experimental results of Hooper's gravity-electromagnetism coupling concept," 31st AIAA/ASME/SAE/ASEE Joint Propulsion Conference, 1995, DOI 10.2514/6.1995-2601.
+[^14]: "NASA Breakthrough Propulsion Physics Workshop Proceedings," NASA Marshall Space Flight Center, August 12-14, 1997 (agenda and participant list). https://archive.org/details/NasaBreakthroughPropulsionPhysicsWorkshopProceedings
+[^15]: Eric W. Davis, "Advanced Propulsion Study," Final Report AFRL-PR-ED-TR-2004-0024, under contract F04611-99-C-0025, September 2004 (acknowledgments). https://documents.theblackvault.com/documents/aviation/ADA426465.pdf

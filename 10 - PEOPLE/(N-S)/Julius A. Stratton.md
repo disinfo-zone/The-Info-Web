@@ -95,7 +95,7 @@ relations:
 
 Julius Adams Stratton (May 18, 1901 to June 22, 1994) was a physicist and electrical engineer who was associated with the [[Massachusetts Institute of Technology]] (MIT) for 74 years, first as an undergraduate, then as a professor, founding director of the [[Research Laboratory of Electronics]], provost, chancellor and president. Colleagues knew him as "Jay."[^1]
 
-Stratton is not the [[Jay Stratton]] who directed the [[UAP Task Force]]. A May 2022 release from [[Radiance Technologies]] announced the hiring of "John F. Stratton Jr.," who had "recently retired" from a Defense Intelligence Senior Executive post with the [[Office of Naval Intelligence]].[^2] This page's subject was born in 1901 and died in 1994.
+Stratton is not the [[Jay Stratton]] who directed the [[UAP Task Force]]. A May 2022 release from [[Radiance Technologies]] announced the hiring of "John F. Stratton Jr.," who had "recently retired" from a Defense Intelligence Senior Executive post with the [[Office of Naval Intelligence]].[^2] This subject was born in 1901 and died in 1994.
 
 ### Early career and the Radiation Laboratory
 

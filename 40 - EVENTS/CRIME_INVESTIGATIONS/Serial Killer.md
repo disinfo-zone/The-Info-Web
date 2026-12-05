@@ -49,7 +49,7 @@ relations:
     fn: 21
 ---
 
-The serial killer profile emerged as a dominant framework in criminal investigations and popular media for understanding cases involving multiple murders.[^1] In the cases examined on this page, the framework was frequently applied to explain complex criminal operations as the product of individual pathology rather than organized networks.
+The serial killer profile emerged as a dominant framework in criminal investigations and popular media for understanding cases involving multiple murders.[^1] In the cases examined here, the framework was frequently applied to explain complex criminal operations as the product of individual pathology rather than organized networks.
 
 ### Coinage and Earlier Usage
 

@@ -107,7 +107,7 @@ The [[Canadian Institute of International Affairs]] published International Terr
 
 A second Foreign Office officer, [[Alexander Basil Peter Smart]], was a first secretary in 1967. Records found do not establish any connection between him and Ian Michael Henry Smart.[^46]
 
-A different Ian Smart, born 1944, wrote on Caribbean literature, including a 1990 study of the poet [[Nicolás Guillén]]. Records found do not establish any connection to this page.[^47]
+A different Ian Smart, born 1944, wrote on Caribbean literature, including a 1990 study of the poet [[Nicolás Guillén]]. Records found do not establish any connection to the subject.[^47]
 
 A 1975 volume, The Political Implications of North Sea Oil and Gas, was published by [[Universitetsforlaget]] under the names of [[Martin Sæter]] and Ian Smart, under the auspices of the Norwegian Institute of International Affairs and the Royal Institute of International Affairs. Its subject matches the energy work above, and records found do not establish whether the co-author is the diplomat.[^48]
 

@@ -69,7 +69,7 @@ The DIRD's stated end-point for ultracapacitors is pulsed-power storage and deli
 [^7]: Justin S. Golightly, Ashley Pietz, Jorge Bonilla, Lowell McCoy, and Mark J. Isaacson, "A Study On Ultra High Capacity Nanostructured Silicon Anodes," ECS Meeting Abstracts, 2010, doi:10.1149/ma2010-02/6/378.
 [^8]: Carolyn R. Mercer et al., "Energy Storage Technology Development for Space Exploration," NASA/TM-2011-216964, January 2011 (acknowledgments name "Justin Golightly at Lockheed Martin Space Systems Co."). https://ntrs.nasa.gov/api/citations/20110007105/downloads/20110007105.pdf
 [^9]: Same DOW-UAP-D147 text: summary, Chapter 1 history and applications, Chapter 4 CNTs/thin films/magnetic capacitors, LMATC CNT-forest passages, and conclusions. PURSUE corpus extract.
-[^10]: TEMP/RESEARCH/2026-12-04_ufo-declassified/people/aap-sweep/IDENTIFICATIONS.md (AAP 84 and AAP 85 entries).
+[^10]: internal research files (AAP 84 and AAP 85 entries).
 [^11]: "AATIP and AAWSAP: The Pentagon UFO Contract in Its Own Files," 4orbs.com research page: contract signed September 22, 2008; sole bidder BAASS; $10 million at award, $21,948,810 total. https://4orbs.com/research/aatip/
 [^12]: Same DOW-UAP-D147 text, summary and conclusions (ultracapacitor end-point: "pulsed power storage and delivery for electric propulsion and directed-energy weapons"). PURSUE corpus extract.
 [^13]: "DOW-UAP-D147, AAWSAP DIRD, Ultracapacitors as Energy and Power Storage Devices," UAP Reading Room file page (34 pages, partial redactions, Release 06). https://uapreadingroom.com/

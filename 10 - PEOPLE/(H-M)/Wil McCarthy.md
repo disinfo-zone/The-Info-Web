@@ -66,7 +66,7 @@ The report treats three application areas in detail. For thermal management it d
 [^6]: McCarthy, Wil, "Programmable Matter: A Retrospective," Nature, October 6, 2000, doi:10.1038/35036656.
 [^7]: ColoradoBiz, "Last year's winners: Where are they now?" November 2, 2012 (RavenBrick funding round, Denver plant, Beijing and Vancouver offices, NREL installation). https://coloradobiz.com/last-years-winners-where-are-they-now/
 [^8]: "RavenBrick: Nifty, thrifty, nonelectric smart windows and smart walls," American Ceramic Society, March 18, 2010. https://ceramics.org/ceramic-tech-today/ravenbrick-nifty-thrifty-nonelectric-smart-windows-and-smart-walls/
-[^9]: "RavenBrick LLC," vault page (RavenWindow launch Q3 2009; co-founding with Alex Burney; ~$16-25M raised; CTO to March 2014).
+[^9]: "RavenBrick LLC," [[RavenBrick LLC]] (RavenWindow launch Q3 2009; co-founding with Alex Burney; ~$16-25M raised; CTO to March 2014).
 [^10]: "Members M-S," SIGMA Forum speaker directory (CTO of Galileo Shipyards; president of The Programmable Matter Corporation). https://www.sigmaforum.org/?page_id=134
 [^11]: sfadb.com, "Wil McCarthy Titles" (Rich Man's Sky Prometheus Award 2022 winner; Beggar's Sky 2025 nominee; novel and short-fiction bibliography). https://sfadb.com/db/Wil_McCarthy_Titles
 [^12]: Defense Intelligence Agency, Defense Warning Office, list of AAWSAP DIRD authors, January 9, 2018, "Dr W McCarthy, Programmable Matter Corporation," per aap-sweep IDENTIFICATIONS.md.

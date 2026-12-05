@@ -51,6 +51,44 @@ On August 17, 2026, Davis appeared on NewsNation's "Katie Pavlich Tonight" and s
 
 A memorandum dated March 23, 2001 and addressed from Davis to [[Robert Bigelow]] of the [[National Institute for Discovery Science]], circulated in leaked NIDS emails published by The Sun and reported by IBTimes in 2017, records Davis's professional evaluation of the "Roswell Alien Autopsy" video attributed to [[Raymond W. Sellian|Raymond Sellian]]. The memo describes a briefing by "a CIA scientist known as [[Kit Green]]" and states: "Kit said that the alien forensic tissues could hypothetically be located at Walter Reed - Armed Forces Institute for Pathology (WR-AFIP) Medical Museum, which is not open to the public and requires a security clearance to get in." This is the earliest located documentary statement tying the claimed alien forensic material to the AFIP/[[Walter Reed Army Medical Center]] chain, and it predates both the [[Advanced Aerospace Threat Identification Program]] and AAWSAP.[^15]
 
+### AFRL contract reports
+
+Davis authored two unclassified technical reports for the [[Air Force Research Laboratory]] Propulsion Directorate at Edwards Air Force Base, both performed through his company Warp Drive Metrics of Las Vegas under contract F04611-99-C-0025, with Dr. David Campbell of ERC, Inc. named as program manager and Dr. Frank Mead, Senior Scientist in AFRL's Advanced Concepts Office, named as the sponsoring scientist.[^16][^17]
+
+The "Teleportation Physics Study" (AFRL-PR-ED-TR-2003-0034, 2003, 88 pages, DTIC accession ADA425545) surveyed quantum teleportation theory and technology, then proposed two quasi-classical teleportation concepts: one based on engineering the spacetime metric to induce a traversable wormhole, and one based on [[Hal Puthoff]]'s polarizable-vacuum representation of general relativity. Davis wrote that Puthoff "gave me a great deal of valuable insight and personal knowledge about the Remote Viewing Program" during their discussions on the quasi-classical teleportation concept.[^16]
+
+The "Advanced Propulsion Study" (AFRL-PR-ED-TR-2004-0024, September 2004, DTIC accession ADA426465) reviewed advanced propulsion concepts for Earth-to-orbit applications, covered gravity and inertia modification, spacetime metric modification, and vacuum energy extraction, and recommended five breakthrough candidates. Its acknowledgments thank [[Robert L. Forward]] (first mentor), Dave Froning of [[Flight Unlimited]], [[Paul March]] of Lockheed Martin, Stan Friedman, [[Marc Millis]] of NASA Glenn, Bernie Haisch of CIPA, Mike LaPointe of the Ohio Aerospace Institute, Bill Haloulakos, Bob Bussard, [[Alan C. Holt]] of NASA JSC, Steve Howe, [[Claudio Maccone]] of Alenia Spazio, Greg Matloff, Stan Borowski of NASA Glenn, Ivan Bekey, Dennis Cravens, Bill McGarity, Kirk Goodall and Bob Frisbee of NASA JPL, Ron Koczor of NASA MSFC, Marty Piltch of LANL, [[Kit Green]], [[John Alexander]], and Hal Puthoff, who Davis calls "the most influential and instrumental of all my colleagues."[^17]
+
+### Mentorship chain
+
+Davis wrote in both reports that he first met Robert L. Forward "at an AIAA Joint Propulsion Conference in Las Vegas, NV while I was in high school (ca. 1978)" and that Forward "was the first to influence my interests in interstellar flight and advanced breakthrough propulsion physics concepts (i.e., 'Future Magic')."[^16][^17]
+
+### NIDS affiliation and WHIP
+
+In the August 1997 NASA Breakthrough Propulsion Physics workshop proceedings, Davis is listed with the affiliation "National Institute for Discovery Science, Los Vegas, NV" and presented a poster paper, "Wormhole Induction Propulsion (WHIP)."[^18] His 1998 AIP Conference Proceedings paper "Interstellar travel by means of Wormhole Induction Propulsion (WHIP)" extends the concept.[^19]
+
+### STAIF 2006 and later work
+
+At the 2006 Space Technology and Applications International Forum (STAIF), published as AIP Conference Proceedings volume 813, Davis presented two papers in the breakthrough-propulsion session: "Experimental Concepts for Generating Negative Energy in the Laboratory" (p. 1362, DOI 10.1063/1.2169321) and "Review of Experimental Concepts for Studying the Quantum Vacuum Field" (p. 1390, DOI 10.1063/1.2169324). The same session carried [[George H. Miley]], [[James F. Woodward]], [[Paul March]], [[Franklin Felber]], [[Martin Tajmar]], [[Robert M. L. Baker]], Nembo Buldrini, Glen A. Robertson, and [[David Froning]].[^20]
+
+Davis also coauthored "New Frontiers in Space Propulsion Sciences" with Glen A. Robertson and Paul Murad in Energy Conversion and Management (2007), and "Space testing of electromagnetically sensitive materials for breakthrough propulsion physics" with [[Alan C. Holt]] and [[Hal Puthoff]] at the 35th AIAA/ASME/SAE/ASEE Joint Propulsion Conference in 1999.[^21][^22]
+
+### AFRL Propulsion Directorate Report Series
+
+Davis's earthtech.org bibliography lists five unclassified final reports for the [[Air Force Research Laboratory]] Propulsion Directorate at Edwards Air Force Base, all performed through his company Warp Drive Metrics (4849 San Rafael Ave., Las Vegas, NV 89120) under one tasking: contract F04611-99-C-0025, project 4847, task 0159, work unit 549907, sponsor AFRL/PRSP (10 E. Saturn Blvd., Edwards AFB CA 93524-7680), program manager Dr. David Campbell of ERC, Inc. (the 2004-0024 cover notes "Prepared for ERC Purchase Order #RP030157"), and sponsoring scientist Dr. Frank Mead, Senior Scientist in AFRL's Advanced Concepts Office.[^23][^24][^25]
+
+The series spans 2003 to 2006 report dates, roughly four years before Davis's first AAWSAP DIRD (March 2010):
+
+- "Ball Lightning Study," AFRL-PR-ED-TR-2002-0039, report date February 24, 2003, final report May 2003, 88-plus pages; literature review of the ball lightning phenomenon with emphasis on the Nachamkin axially symmetric force-free time-harmonic plasmoid model (Black Vault PDF).[^24]
+- "Study to Determine the Effectiveness and Cost of a Laser-Propelled 'Lightcraft' Vehicle System," AFRL-PR-ED-TR-2003-0033, co-authored with Horst D. Froning of [[Flight Unlimited]], final report 2006.[^23]
+- "Teleportation Physics Study," AFRL-PR-ED-TR-2003-0034, August 2004 special report, 88 pages, DTIC accession ADA425545 (invisible-college lane covers its Puthoff remote-viewing disclosure).[^26]
+- "Advanced Propulsion Study," AFRL-PR-ED-TR-2004-0024, September 2004 special report, DTIC accession ADA426465 (invisible-college lane covers its acknowledgment roster).[^27]
+- "Military Aerospace Vehicles: Breakthrough Capabilities & Features in 2050," AFRL-PR-ED-TR-2004-0081, final report 2006.[^23]
+
+The accession numbers confirmed in public copies are ADA425545 (teleportation) and ADA426465 (advanced propulsion); accession numbers for the other three reports remain unconfirmed - the Black Vault hosts the Ball Lightning study as a cover-sheet scan whose DTIC block is partially populated, and the Lightcraft and Military Aerospace Vehicles reports circulate on earthtech.org and mirrors without verified AD numbers.[^23][^28]
+
+The subject matter of the five reports - ball lightning, laser lightcraft, teleportation, advanced Earth-to-orbit propulsion, and 2050 military aerospace vehicles - is the same exotic-physics bibliography that recurs across Davis's six AAWSAP DIRDs (antigravity, traversable wormholes, quantum-vacuum energy, lightcraft nanosatellites), indicating the DIRD work drew directly on the earlier AFRL tasking base rather than constituting a new research direction.[^23]
+
 ### Footnotes
 [^1]: Elizondo, Luis. *Imminent*. William Morrow, 2024.
 [^2]: David Hooper (@davidhooperr), post, June 15, 2024. https://x.com/davidhooperr/status/1802138370790809628
@@ -67,3 +105,16 @@ A memorandum dated March 23, 2001 and addressed from Davis to [[Robert Bigelow]]
 [^13]: "Feds sitting on 4 types of dead aliens: Prospective UFO whistleblower," NewsNation video transcript, August 2026. https://www.newsnationnow.com/video/feds-sitting-on-4-types-dead-aliens-prospective-ufo-whistleblower-katie-pavlich-tonight/12078558/
 [^14]: "The Civil War Institute and the Non-Human Bodies: Decoding Eric Davis," Unidentified Phenomena, August 20, 2026 (summary and quotes from the appearance; notes SF-312 NDA and FOIA ineligibility claims). https://unidentifiedphenomena.com/topics/the-civil-war-institute-and-the-non-human-bodies-decoding-eric-davis/
 [^15]: Christian Nogot Puno, "Eric Davis' Alien Bodies Claim Points to Bizarre Civil War-Era Military Institute Shut Down in 2011," International Business Times UK, November 9, 2026 (contents of the March 23, 2001 Davis-to-Bigelow memo on the Santilli film, leaked NIDS emails reported by The Sun). https://www.ibtimes.co.uk/eric-davis-claims-us-holds-alien-bodies-1830936
+[^16]: Eric W. Davis, "Teleportation Physics Study," Final Report AFRL-PR-ED-TR-2003-0034, Air Force Research Laboratory, September 2003, DTIC ADA425545. https://archive.org/details/DTIC_ADA425545
+[^17]: Eric W. Davis, "Advanced Propulsion Study," Final Report AFRL-PR-ED-TR-2004-0024, Air Force Research Laboratory, September 2004, DTIC ADA426465. https://documents.theblackvault.com/documents/aviation/ADA426465.pdf
+[^18]: "NASA Breakthrough Propulsion Physics Workshop Proceedings," NASA Marshall Space Flight Center, August 12-14, 1997 (poster papers listing). https://archive.org/details/NasaBreakthroughPropulsionPhysicsWorkshopProceedings
+[^19]: E. W. Davis, "Interstellar travel by means of Wormhole Induction Propulsion (WHIP)," AIP Conference Proceedings, 1998, DOI 10.1063/1.54779.
+[^20]: AIP Conference Proceedings vol. 813 (STAIF 2006) table of contents. https://pubs.aip.org/aip/acp/vol/813/1
+[^21]: G. A. Robertson, P. Murad, and E. W. Davis, "New frontiers in space propulsion sciences," Energy Conversion and Management 48 (2007), DOI 10.1016/j.enconman.2007.10.013.
+[^22]: A. C. Holt, E. W. Davis, and H. E. Puthoff, "Space testing of electromagnetically sensitive materials for breakthrough propulsion physics," 35th AIAA/ASME/SAE/ASEE Joint Propulsion Conference, 1999, DOI 10.2514/6.1999-2143.
+[^23]: Davis, E. W., "Publications," EarthTech International, earthtech.org/pubs/davis/, "U.S. Government Program Contract Reports" section. https://earthtech.org/pubs/davis/
+[^24]: Davis, E. W., "Ball Lightning Study," Final Report AFRL-PR-ED-TR-2002-0039, Air Force Research Laboratory, May 2003 (report date February 24, 2003; contract block blank on cover; project 4847, task 0159, work unit 549907). The Black Vault, documents2.theblackvault.com/documents/usaf/AFRL_2002-0039_Ball_Lightning_Study.pdf
+[^25]: Davis, E. W., "Advanced Propulsion Study," Final Report AFRL-PR-ED-TR-2004-0024, Air Force Research Laboratory, September 2004, DTIC ADA426465 (contract F04611-99-C-0025; ERC Purchase Order #RP030157; performer Warp Drive Metrics). https://documents.theblackvault.com/documents/aviation/ADA426465.pdf
+[^26]: Davis, E. W., "Teleportation Physics Study," Final Report AFRL-PR-ED-TR-2003-0034, Air Force Research Laboratory, August 2004, DTIC ADA425545. https://archive.org/details/DTIC_ADA425545 ; mirror https://sgp.fas.org/eprint/teleport.pdf
+[^27]: Davis, E. W., "Advanced Propulsion Study," Final Report AFRL-PR-ED-TR-2004-0024, September 2004 (see [^25]).
+[^28]: Froning, H. D. and Davis, E. W., "Study to Determine the Effectiveness and Cost of a Laser-Propelled 'Lightcraft' Vehicle System," Final Report AFRL-PR-ED-TR-2003-0033, 2006; Davis, E. W., "Military Aerospace Vehicles: Breakthrough Capabilities & Features in 2050," Final Report AFRL-PR-ED-TR-2004-0081, 2006 - both listed at earthtech.org/pubs/davis/; DTIC accession numbers unconfirmed.

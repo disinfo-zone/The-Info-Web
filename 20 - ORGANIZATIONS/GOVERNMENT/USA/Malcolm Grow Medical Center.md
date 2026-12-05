@@ -34,6 +34,14 @@ The Joint Pathology Center's [[Joint Pathology Center Submission Manual|Submissi
 
 The laboratory's 2026 JPC specimen-collection guidance directs military treatment facilities and Veterans Affairs medical centers to collect embedded metal fragments during routine surgical procedures and route them through their local pathology laboratory to JPC headquarters in [[Silver Spring, Maryland|Silver Spring]], rather than shipping fragments directly to the Biophysical Toxicology Laboratory.[^11]
 
+### OSHA inspections
+
+The Department of Labor's OSHA IMIS bulk data records one establishment for the U.S. Air Force at Malcolm Grow USAF Medical Center, Andrews AFB MD. Activity 102638129 opened June 3, 1992 on a planned health inspection (type H), complete scope, 300 employees, closing June 29, 1992 with no violations recorded.[^12] A second record, activity 305709859, opened June 11, 2003 for J C Grimberg Co Inc, a construction contractor working at the medical center in Camp Springs MD (planned, safety, partial scope, 4 employees), closing June 17, 2003 with no violations.[^12]
+
+### Laboratory accreditation systems
+
+The Biophysical Toxicology Laboratory's 2012 certificate (DOD 2091002) is a College of American Pathologists Laboratory Accreditation Program accreditation, not a CMS CLIA certificate; DoD military laboratories are otherwise certified under the Clinical Laboratory Improvement Program administered by the Center for Clinical Laboratory Medicine under ASD(HA)/DHA, which is why CMS's CLIA QCOR database contains no Malcolm Grow, Walter Reed or Joint Pathology Center records.[^13] Whether CLIP certification status is publicly queryable remains unresolved; A2LA performs the CLIP accreditation assessments and CCLM reports suspended laboratories to ASD(HA).
+
 ### Footnotes
 
 [^1]: "USAF Hospital Andrews: 50 Years of Service," Joint Base Andrews, jba.af.mil (construction June 1955-May 1958, $5.5 million, dedication November 7, 1958, opening August 4, 1958, 1962 renaming for Malcolm Grow; Grow biography). https://www.jba.af.mil/News/Article-Display/Article/196053/usaf-hospital-andrews-50-years-of-service/
@@ -47,3 +55,5 @@ The laboratory's 2026 JPC specimen-collection guidance directs military treatmen
 [^9]: Jose A. Centeno, curriculum vitae, University of Puerto Rico Mayaguez (Senior Research Scientist and Division Director, Division of Biophysical Toxicology, Embedded Fragment and Depleted Uranium Program, Joint Pathology Center, National Walter Reed Medical Center, Andrews Air Force Base, Malcolm Grow Hospital, July 2011-July 2015; AFIP Depleted Uranium Laboratory 1997-2011; FDA CDRH 2015-2019). https://www.uprm.edu/ccs-cicsa/wp-content/uploads/sites/183/2021/12/CV-JOSE-CENTENO.pdf
 [^10]: Joint Pathology Center, "Joint Pathology Center" page, jpc.capmed.mil (Biophysical Toxicology Laboratory mission for embedded metal fragments and depleted uranium). https://www.jpc.capmed.mil/
 [^11]: Joint Pathology Center, "Metal Fragment Collection and Submission Instructions," version 3.4, May 13, 2026 (embedded metal fragment specimens routed via MTF/VAMC pathology laboratories to JPC rather than directly to the Biophysical Toxicology Laboratory). https://www.jpc.capmed.mil/education/publications/Metal%20Fragment%20Collection%20and%20Submission%20Instructions%20V3.4.pdf
+[^12]: U.S. Department of Labor, OSHA IMIS bulk datasets (data.dol.gov), inspection table, activity numbers 102638129 and 305709859, queried December 2026.
+[^13]: College of American Pathologists Laboratory Accreditation Program certificate DOD 2091002; DoD Instruction 6440.02 and DoDM 6440.02 on the Clinical Laboratory Improvement Program.

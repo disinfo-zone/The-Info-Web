@@ -81,9 +81,9 @@ Turki's three UK officer records carry "Turki Bin Saud Bin Mohammed BIN ABDULAZI
 
 Prince Mohammed bin Abdulaziz Al Saud (1910-1988), a son of King Abdul-Aziz ibn Saud and the first Saudi-era emir of Madinah, had thirteen children, including a son named Badr. He is not the Mohammed in the lineage above, which runs through Saud bin Faisal.[^15]
 
-Prince Badr bin Abdulaziz, a half-brother of King Abdullah, was deputy commander of the [[Saudi Arabian National Guard]] from 1968 until he retired in November 2010. He died in late March 2013 in his early eighties.[^16] He is a different person from the subject of this page.
+Prince Badr bin Abdulaziz, a half-brother of King Abdullah, was deputy commander of the [[Saudi Arabian National Guard]] from 1968 until he retired in November 2010. He died in late March 2013 in his early eighties.[^16] He is a different person from Bader bin Saud bin Mohammed Al Saud.
 
-Badr bin Abdul Mohsen Al Saud, a son of Prince Abdul Mohsen bin Abdulaziz, was a poet who died on May 4, 2024.[^17] He is a different person from the subject of this page.
+Badr bin Abdul Mohsen Al Saud, a son of Prince Abdul Mohsen bin Abdulaziz, was a poet who died on May 4, 2024.[^17] He is a different person from Bader bin Saud bin Mohammed Al Saud.
 
 ### Footnotes
 

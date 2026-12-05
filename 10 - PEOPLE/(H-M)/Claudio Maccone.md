@@ -57,8 +57,6 @@ Maccone's route into the AAWSAP author pool ran through the same advanced-propul
 
 Maccone died at his home in Turin on August 20, 2025. The SETI Institute's obituary credited him with statistical frameworks for the evolution of life on Earth and beyond, and its president Bill Diamond suggested the lunar far-side observatory might one day be powered up as the "Maccone Lunar Observatory."[^12] His statistical Drake equation and Evo-SETI theory remain his principal scientific legacies.[^12]
 
-New material vs. existing page: his final publications (last arXiv March 2022; last works October and November 2025, including a posthumous Elsevier book chapter); the public IAA SETI Permanent Committee archive (meeting minutes 2015-2026, declarations, position papers); his own 2021 outgoing-chair report; the October 2025 tribute slides by Nicolò Antonietti; and a correction: he was not president of Icarus Interstellar (that was Richard Obousy then Andreas Tziolas) but held IAA and I4IS advisory roles.
-
 ### Final publications
 
 Maccone's last arXiv preprints are from March 2022: "Evo-SETI: A Mathematical Tool for Cladistics, Evolution, and SETI" (2203.10189), "SETI, evolution and human history merged into a mathematical model" (2203.10116), and "Radio bridges of the future between Solar system and the nearest 50 stars" (2201.04969, January 2022).[^24] His last works before and around his August 20, 2025 death include:
@@ -83,11 +81,17 @@ Maccone was not president of Icarus Interstellar. Icarus Interstellar Inc. (501(
 
 ### Memorials
 
-Obituaries appeared from the SETI Institute (August 21, 2025; Bill Diamond suggested the "Maccone Lunar Observatory" name), the IAA, INAF/Media Inaf (August 22, 2025, by Nicolò Antonietti), the Unione Astrofili Italiani, and the Moon Village Association (August 25, 2025).[^28][^34] His personal site maccone.com remains live and carries his CV with a Turin home address; Wayback Machine snapshots exist through September 2026. Do not republish his personal contact details; the CV itself is the archival record of his self-described bibliography.
+Obituaries appeared from the SETI Institute (August 21, 2025; Bill Diamond suggested the "Maccone Lunar Observatory" name), the IAA, INAF/Media Inaf (August 22, 2025, by Nicolò Antonietti), the Unione Astrofili Italiani, and the Moon Village Association (August 25, 2025).[^28][^34] His personal site maccone.com remains live and carries his CV with a Turin home address; Wayback Machine snapshots exist through September 2026. His personal contact details should not be republished; the CV itself is the archival record of his self-described bibliography.
 
 ### Estate and archives
 
 No university papers collection was located. He held degrees from the University of Turin (physics 1972, mathematics 1974), a PhD in mathematics from King's College London (1980), and post-doctoral teaching at Politecnico di Torino (2005-2009); Italian university archives would hold degree records only, and the KCL thesis deposit is an open thread. Italian succession records are not public. The iMEX.A company (Derosa, Caliendo, Antonietti) appears to hold his final collaborative papers.[^25]
+
+### SETI-Italia collaboration
+
+Maccone appears as a coauthor on "SETI-Italia 2003 status report and first results of a KL transform algorithm for ETI signal detection," published in Acta Astronautica in 2005 (DOI 10.1016/j.actaastro.2005.09.003). The paper carries 15 authors drawn mostly from the Istituto di Radioastronomia di Bologna and INAF, plus Domenico Caliendo and Cosimo B. Cosmovici, with Maccone listed under his International Academy of Astronautics affiliation.[^35]
+
+One coauthor, Massimo Teodorani of the Istituto di Radioastronomia di Bologna, is a professional astrophysicist who also researches unidentified anomalous phenomena including the [[Hessdalen lights]], placing a documented SETI-orbit node inside the UFO-research community that shares personnel with the [[Breakthrough Propulsion Physics Project]] orbit.[^36][^37]
 
 ### Footnotes
 
@@ -125,3 +129,6 @@ No university papers collection was located. He held degrees from the University
 [^32]: ProPublica Nonprofit Explorer, Icarus Interstellar, EIN 45-0966612. https://projects.propublica.org/nonprofits/organizations/450966612
 [^33]: "Invitation to ETI: Claudio Maccone," ieti.org. https://ieti.org/who/maccone.htm ; "Claudio Maccone - Obituary, 1948-2025," Moon Village Association, August 25, 2025. https://moonvillageassociation.org/claudio-maccone-obituary-1948-2025/
 [^34]: "Addio a Claudio Maccone," Media Inaf, August 22, 2025. https://www.media.inaf.it/2025/08/22/addio-a-claudio-maccone/
+[^35]: S. Montebugnoli et al. (including M. Teodorani and C. Maccone), "SETI-Italia 2003 status report and first results of a KL transform algorithm for ETI signal detection," Acta Astronautica, 2005, DOI 10.1016/j.actaastro.2005.09.003.
+[^36]: OpenAlex work record W1969975910 (author list and affiliations). https://openalex.org/W1969975910
+[^37]: M. Teodorani, UFO research publications on the Hessdalen phenomenon.

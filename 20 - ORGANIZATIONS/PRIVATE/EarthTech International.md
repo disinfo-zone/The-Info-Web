@@ -58,6 +58,12 @@ EarthTech appears as a cited source in the Defense Intelligence Agency's FY2009 
 
 EarthTech is also the author affiliation on at least one DIRD outright. The unredacted title page of "Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering" (DOW-UAP-D132, DIA-08-1003-015, March 29, 2010) credits "[[Hal Puthoff|H.E. Puthoff]], Ph.D., EarthTech International, Inc., 11855 Research Blvd., Austin, Texas 78759," masked in the PURSUE release as "AAP Person 57."[^8] The DIA's own FY2009 review of AAWSAP contract deliverables maps the corresponding deliverable "Space-Time Modifications for Spaceflight Applications" to that pseudonym at EarthTech, while the antigravity, wormholes, and vacuum-energy deliverables map to a second EarthTech pseudonym, "MP Person 58," resolved to [[Eric Davis]].[^9] The same title was published by Puthoff in the Journal of the British Interplanetary Society 63 (3), 82-89 (2010).[^10]
 
+### Federal Award Records
+
+The SBIR.gov award database, swept by company-name substring across the full CSV on December 4-5, 2026, contains no rows for EarthTech International, EarthTech variants matching the Austin entity, or the Institute for Advanced Studies at Austin. The company's funding pattern in the AAWSAP window was subcontract income through [[Bigelow Aerospace Advanced Space Studies]] on the [[Advanced Aerospace Weapon System Applications|AAWSAP]] contract plus the later [[To The Stars Academy of Arts & Science]] statements of work described above; no public prime or subaward record for EarthTech exists in the federal award layer.[^11][^12]
+
+USAspending subaward searches for EarthTech name variants likewise return no records, consistent with the prime-award negative above and indicating that BAASS's subcontract payments were not reported into the public subaward system.[^12]
+
 ### Footnotes
 
 [^1]: To The Stars Academy of Arts and Science Inc., Form 1-K for fiscal 2017, filed April 30, 2018, Item 3 biographies. https://www.sec.gov/Archives/edgar/data/1710274/000114420418023727/0001144204-18-023727.txt
@@ -70,3 +76,5 @@ EarthTech is also the author affiliation on at least one DIRD outright. The unre
 [^8]: Defense Intelligence Agency, Defense Warning Office, "Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering," Acquisition Threat Support, DIA-08-1003-015, March 29, 2010; unredacted title page. https://www.war.gov/UFO/
 [^9]: Defense Intelligence Agency, Defense Warning Office, "Review of AAWSAP Contract Deliverables," DOW-UAP-D188, October 2009, FY2009 Technical Reports table. https://www.war.gov/UFO/
 [^10]: H. E. Puthoff, "Advanced space propulsion based on vacuum (spacetime metric) engineering," Journal of the British Interplanetary Society 63 (3), 82-89 (2010), arXiv:1204.2184; earthtech.org/pubs/puthoff/.
+[^11]: SBIR.gov award database CSV export (award_data_no_abstract.csv), company-name sweep for "EARTHTECH" and "ADVANCED STUDIES AT AUSTIN," zero rows, executed December 4-5, 2026.
+[^12]: USAspending.gov API v2 subawards and spending_by_award queries for EarthTech variants, executed December 4-5, 2026. https://api.usaspending.gov/api/v2/subawards/

@@ -52,7 +52,7 @@ The story was reproduced in the CIA's STARGATE collection (CIA-RDP96-00787R00070
 
 ### Footnotes
 
-[^1]: Magnet, Myron. "Irreplaceable Steve," *City Journal,* 2018. https://www.city-journal.org/article/irreplaceable-steve (birth date May 17, 1933 and death date June 19, 2018 as carried on the prior vault page; the tribute gives his eighty-fifth birthday as May 17, 2018).
+[^1]: Magnet, Myron. "Irreplaceable Steve," *City Journal,* 2018. https://www.city-journal.org/article/irreplaceable-steve (birth date May 17, 1933 and death date June 19, 2018; the tribute gives his eighty-fifth birthday as May 17, 2018).
 [^2]: "Boom Times on the Psychic Frontier," *Time,* March 4, 1974, cover story and Publisher's Letter, CIA-RDP96-00787R000700030001-3. Read in the archive.org mirror of the CIA FOIA Reading Room STARGATE collection: https://archive.org/details/cia-readingroom-document-cia-rdp96-00787r000700030001-3
 [^3]: Magnet, Myron. "Irreplaceable Steve," *City Journal,* 2018. https://www.city-journal.org/article/irreplaceable-steve
 [^4]: Memorandum for the Record, "Request for Information about Stanford Research Institute (SRI) Paranormal Research Project by Mr. Wilhelm former Time Reporter," April 16, 1974, CIA-RDP96-00787R000200200023-5. Read in the archive.org mirror of the CIA FOIA Reading Room STARGATE collection.

@@ -48,6 +48,34 @@ In mid-2011 Directed Technologies was acquired by Strategic Analysis, Inc., a fe
 
 "State of the Art and Evaluation of High Energy Laser Weapons" (DIA-08-0910-001, coded October 2009, released March 31, 2010) is an [[Advanced Aerospace Weapon System Applications|AAWSA]] "Acquisition Threat Support" volume released in both unclassified and SECRET//NOFORN versions, the latter once being the only withheld DIRD in the series. Its released author field reads "AAP Person 79." The [[Defense Intelligence Agency|DIA]]'s January 9, 2018 letter listing the authors of the 38 AAWSAP reference volumes attributes the report to "[[John R. Albertine|J Albertine]], M.S., Directed Technologies"; the DIA's internal FY2009 review (DOW-UAP-D188) maps the tag to "MP Person 79 Priv Consultant" and its review excerpt lists the author as "Independent Consultant." The BAASS monthly reports released under [[Presidential Unsealing and Reporting System for UAP Encounters|PURSUE]] list AAP Person 79's organization as "DoD consultant" with the topic "Laser weapons."[^15][^16][^17][^18]
 
+### SBIR Record Corrections
+
+The complete SBIR.gov award CSV (all agencies, all phases) contains ten rows for Directed Technologies Inc. (DUNS 101908960), of which nine are real awards and one is a $0 placeholder:[^19]
+
+| Year | Phase | Agency | Amount | Contract | Title | PI |
+|---|---|---|---|---|---|---|
+| 1985 | I | DoD Navy | $49,940 | 2061 | DEWPOINT anti-sensor system | Ira F. Kuhn Jr. |
+| 1986 | II | DoD Navy | $500,000 | 2061 | DEWPOINT | Ira F. Kuhn Jr. |
+| 1993 | I | DoD Army | $49,913 | 20512 | High Pressure Hydrogen Supply for Increased Fuel Cell Efficiency | George N. Baum |
+| 1993 | I | DOT | $73,734 | 21818 | Luggage simulation tool for explosives detection | Kenneth C. Maffei |
+| 1997 | I | DOE | $75,000 | DE-FG02-97ER82357 | LNG storage and delivery analysis | Brian D. James |
+| 1999 | I | NSF | $99,996 | 9861082 | Low-cost PEM fuel-cell materials | Franklin Lomax |
+| 2000 | I | NSF | $0 | 9983456 | Placeholder row | Franklin Lomax |
+| 2000 | II | NSF | $399,924 | 9983456 | Phase II continuation | Franklin Lomax |
+| 2008 | I | DOE | $99,968 | DE-FG02-08ER85111 | Aqueous Phase BFR renewable fuels | Brian D. James |
+| 2009 | II | DOE | $749,951 | DE-FG02-08ER85111 | Aqueous Phase BFR renewable fuels | Brian D. James |
+
+The 1993 Army Phase I award on hydrogen supply for fuel-cell efficiency adds a military fuel-cell thread alongside the firm's better-known directed-energy and explosives-detection work, with George N. Baum named principal investigator.[^19] The DOE Phase II figure in the SBIR.gov database is $749,951, not the $849,919 carried from the inknowvation aggregator profile; the CSV field "Award Amount" is the authoritative award value, so the $849,919 figure should be treated as an aggregator discrepancy pending the SBIR.gov award page for that record.[^19][^20]
+
+### Strategic Analysis Entities
+
+Two separate SBIR awardees share the "Strategic Analysis" name and appear in the same database:[^21]
+
+- "STRATEGIC ANALYSIS, INC." (Arlington, Virginia): five Department of Energy awards, 2018-2024, totaling about $1.9 million, on nuclear energy system cost analysis, hydrogen sustainability assessment, blockchain energy trading and phase-change materials. This is the entity that acquired Directed Technologies in mid-2011.
+- "STRATEGIC ANALYSIS ENTERPRISES, INC." (Charles City, Virginia): five awards, 2012-2022, totaling about $4.76 million, from DARPA and the Air Force on discourse analysis for group identity, deterrence assessment in the gray zone, and COA assessment for influence operations.
+
+Whether the Enterprises entity is a subsidiary, successor or unrelated namesake of Strategic Analysis, Inc. is unconfirmed in the public record; the portfolios (energy economics versus information-operations analysis) suggest distinct research lines.[^21]
+
 ### Footnotes
 
 [^1]: allbiz business directory listing for Directed Technologies Inc., Arlington, VA (founded 1982; CEO Ira F. Kuhn; addresses 3601 Wilson Blvd and 4001 North Fairfax Drive; contacts including Nancy J. Chesser). https://www.allbiz.com/business/directed-technologies-inc_4x
@@ -68,3 +96,6 @@ In mid-2011 Directed Technologies was acquired by Strategic Analysis, Inc., a fe
 [^16]: Defense Intelligence Agency, Defense Warning Office, "State of the Art and Evaluation of High Energy Laser Weapons," Acquisition Threat Support, DIA-08-0910-001, coded October 2009, released March 31, 2010 (unclassified and SECRET//NOFORN versions), PURSUE release DOW-UAP-D137. https://www.war.gov/UFO/
 [^17]: Defense Intelligence Agency, Defense Warning Office, "Review of AAWSAP Contract Deliverables," Info Memo U-429-09/DWO, October 30, 2009 ("MP Person 79 Priv Consultant"; review excerpt: "Independent Consultant"), PURSUE release DOW-UAP-D188. https://www.war.gov/UFO/
 [^18]: Bigelow Aerospace Advanced Space Studies, monthly reports for March 2009 and June 2009, PURSUE releases DOW-UAP-D169 and DOW-UAP-D171 (contributor table: AAP Person 79, "DoD consultant," topic "Laser weapons"). https://www.war.gov/UFO/
+[^19]: SBIR.gov award database CSV export (award_data_no_abstract.csv), full-file company-name sweep, executed December 4-5, 2026; ten rows for "DIRECTED TECHNOLOGIES INC," DUNS 101908960.
+[^20]: inknowvation.com SBIR company profile for Directed Technologies Inc., which lists the 2009 DOE Phase II at $849,919. https://www.inknowvation.com/sbir/companies/directed-technologies-inc
+[^21]: SBIR.gov award database CSV export, rows for "STRATEGIC ANALYSIS, INC." (5 awards, $1,898,351 total) and "STRATEGIC ANALYSIS ENTERPRISES, INC." (5 awards, $4,757,546 total), executed December 4-5, 2026.

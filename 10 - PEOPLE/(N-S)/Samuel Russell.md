@@ -123,7 +123,7 @@ After Russell left, the nomination says that the house "continued to prosper as 
 
 The memorial, dated at Canton on May 25, 1839, was signed by Russell Sturgis, A. A. Low, W. Delano, Jr., Edward King, Gideon Nye, Jr., S. B. Rawle, R. B. Forbes and James Ryan. It states, "We have no wish to see a revival of the opium trade," and says that the drug "has been productive of much evil and of scarcely a single good to the Chinese."[^31] Russell left Canton on February 27, 1831, and withdrew from the house in 1836.[^19][^22]
 
-Forbes wrote that the price of the surrendered drug was disputed, with one side arguing that it had cost $400 or $500 a chest and the other that it had sold for $250 or $300 at the time of seizure. He wrote that "most of the smaller holders of scrip were great losers, and that the large agents, who sold mostly on commission, turned their attention to speculation in scrip and in the drug itself, and made large fortunes."[^35] The firm's handling of Houqua's shipments in 1840 is set out on the Russell and Company page.
+Forbes wrote that the price of the surrendered drug was disputed, with one side arguing that it had cost $400 or $500 a chest and the other that it had sold for $250 or $300 at the time of seizure. He wrote that "most of the smaller holders of scrip were great losers, and that the large agents, who sold mostly on commission, turned their attention to speculation in scrip and in the drug itself, and made large fortunes."[^35] The firm's handling of Houqua's shipments in 1840 is set out on [[Russell and Company]].
 
 ### Return to Middletown and his investments
 

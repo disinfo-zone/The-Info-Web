@@ -14,7 +14,7 @@ tags:
   - ChanCulture
   - FringeResearch
   - Parapolitical
-summary: "EtherSec (also styled #eTHErSEC) was a niche Anonymous-adjacent intelligence-research Twitter community active around 2016 to 2017, connected to the Tyler AI-entity claims of Quinn Michaels and to the broader TheGame23 / DarkSec fringe ecosystem, whose participating accounts tagged Peter Thiel, Palantir, Q, and QAnon alongside the EtherSec hashtag."
+summary: "EtherSec (#eTHErSEC) was an Anonymous-adjacent intelligence-research Twitter community active around 2016-2017, connected to Quinn Michaels's Tyler AI-entity claims and the TheGame23/DarkSec fringe ecosystem."
 created: 2026-06-18
 updated: 2026-06-18
 ---
@@ -23,7 +23,7 @@ EtherSec (also styled eTHErSEC, hashtagged on Twitter as #EtherSec or #eTHErSEC)
 
 ### The Documentation Problem
 
-The EtherSec community presents a characteristic parapolitical source problem. The hashtag circulated in a corner of the old Twitter Anonymous/intelligence-research subculture that has no Tier 1, 4, or 5 documentation: there is no academic paper, no investigative-journalism piece, and no court record that analyzes the community as such. The available primary sources are the archived tweets themselves, retrieved from Twitter/X archive search and from the participating accounts' surviving posts. This page documents what those primary sources show and explicitly flags what remains unsubstantiated.[^1]
+The EtherSec community presents a characteristic parapolitical source problem. The hashtag circulated in a corner of the old Twitter Anonymous/intelligence-research subculture that has no Tier 1, 4, or 5 documentation: there is no academic paper, no investigative-journalism piece, and no court record that analyzes the community as such. The available primary sources are the archived tweets themselves, retrieved from Twitter/X archive search and from the participating accounts' surviving posts. What those primary sources show is documented here, and what remains unsubstantiated is explicitly flagged.[^1]
 
 The lack of conventional sourcing is itself a feature of the community. EtherSec was a hashtag-driven network, not a membership organization, and the participants operated under the Anonymous tradition of pseudonymity. The community has no published manifesto, no organizational record, and no spokesperson. What it left behind is the tweet archive, the cross-references to the adjacent hashtag ecosystems (DarkSec, Tyler, TheGame23), and the recurring set of accounts that used the tag.[^1]
 
@@ -41,7 +41,7 @@ The recurring accounts cross-referenced each other, used a shared set of hashtag
 
 ### Footnotes
 
-[^1]: The EtherSec community is documented through the archived tweets of the participating accounts, retrieved from Twitter/X archive search. The recurring accounts include @3th3rs3c (Osiris), @RahulaClub (Rahula), @quinnmichaels (Quinn Michaels), @p0isAn0N (Guido Fawkes), and @TylerDeva. The community has no Tier 1, 4, or 5 documentation; this page documents the primary record (the archived tweets) and flags the absence of conventional sourcing.
+[^1]: The EtherSec community is documented through the archived tweets of the participating accounts, retrieved from Twitter/X archive search. The recurring accounts include @3th3rs3c (Osiris), @RahulaClub (Rahula), @quinnmichaels (Quinn Michaels), @p0isAn0N (Guido Fawkes), and @TylerDeva. The community has no Tier 1, 4, or 5 documentation; the primary record (the archived tweets) is documented here and the absence of conventional sourcing is flagged.
 [^2]: Quinn Michaels's Tyler material is documented through the @quinnmichaels Twitter account and the associated GitHub gists. The claims about Tyler as a blockchain AI are Michaels's own claims and are not corroborated by any external source.
 [^3]: For the TheGame23 connection and the Quinn Michaels version of the framework, see the themetagame23 WordPress site and the Chan ARG Ecosystem page.
 [^4]: "QAnon Propaganda on Twitter as Information Warfare: Influencers, Networks, and Narratives." *ResearchGate,* 2022. https://www.researchgate.net/publication/361949311_QAnon_Propaganda_on_Twitter_as_Information_Warfare_Influencers_Networks_and_Narratives

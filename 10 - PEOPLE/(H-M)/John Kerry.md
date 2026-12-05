@@ -29,7 +29,7 @@ John Kerry is a former Democratic Senator from [[Massachusetts]] who chaired the
 
 ### Family
 
-Kerry's mother, Rosemary Isabel Forbes, was born in Paris on October 27, 1913, and died at Manchester-by-the-Sea, Massachusetts on November 14, 2002. She was the daughter of James Grant Forbes (1879 to 1955), born at Shanghai, and Margaret Tyndal Winthrop, a daughter of Robert Charles Winthrop Jr., whom he married at Boston on November 28, 1906. She married Richard John Kerry at Montgomery, Alabama on February 8, 1941.[^2] James Grant Forbes was a son of Francis Blackwell Forbes (1839 to 1908), who went to China in 1857 and became a partner in [[Russell and Company]], and a grandson of the Reverend John Murray Forbes (1807 to 1885), a first cousin of the [[Robert Bennet Forbes]] and [[John Murray Forbes]] of Milton who appear on the [[Forbes family]] page.[^3]
+Kerry's mother, Rosemary Isabel Forbes, was born in Paris on October 27, 1913, and died at Manchester-by-the-Sea, Massachusetts on November 14, 2002. She was the daughter of James Grant Forbes (1879 to 1955), born at Shanghai, and Margaret Tyndal Winthrop, a daughter of Robert Charles Winthrop Jr., whom he married at Boston on November 28, 1906. She married Richard John Kerry at Montgomery, Alabama on February 8, 1941.[^2] James Grant Forbes was a son of Francis Blackwell Forbes (1839 to 1908), who went to China in 1857 and became a partner in [[Russell and Company]], and a grandson of the Reverend John Murray Forbes (1807 to 1885), a first cousin of the [[Robert Bennet Forbes]] and [[John Murray Forbes]] of Milton who appear on [[Forbes family]].[^3]
 
 ### Yale and Skull and Bones
 

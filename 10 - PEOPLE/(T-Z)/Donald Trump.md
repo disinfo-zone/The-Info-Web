@@ -144,7 +144,7 @@ Trump nominated [[Neil Gorsuch|Neil Gorsuch]], [[Brett Kavanaugh|Brett Kavanaugh
 
 Leonard Leo, the longtime executive vice president of the [[Federalist Society|Federalist Society]], advised Trump on all three selections, according to [[ProPublica|ProPublica]], which reported on Leo's role in March 2023.[^25] The [[Judicial Crisis Network|Judicial Crisis Network]], later renamed the [[Concord Fund|Concord Fund]], funded campaigns for the confirmations. Leo managed the Kavanaugh confirmation strategy, and the Judicial Crisis Network and Concord Fund network spent millions of dollars on advertising and grassroots mobilization.[^25] The Kavanaugh confirmation followed a sexual assault allegation against Kavanaugh, and the [[Senate Judiciary Committee|Senate Judiciary Committee]] held hearings on it. The Court's 2022 decision in [[Dobbs v. Jackson Women's Health Organization|Dobbs v. Jackson Women's Health Organization]] overturned [[Roe v. Wade|Roe v. Wade]]. The conservative majority that followed the three confirmations has decided cases on abortion, gun regulation, campaign finance and executive power.
 
-The Leo and Thiel operations share the [[Teneo Network|Teneo Network]] institutional terrain and the 501(c)(4) dark-money structure described on the Leo page.[^25]
+The Leo and Thiel operations share the [[Teneo Network|Teneo Network]] institutional terrain and the 501(c)(4) dark-money structure described on [[Leonard Leo]].[^25]
 
 ### Palantir and the Immigration Contracts
 

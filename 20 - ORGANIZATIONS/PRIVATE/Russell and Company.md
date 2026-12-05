@@ -302,7 +302,7 @@ The [[Hong Kong Telegraph]] of August 31, 1891 printed a letter signed A. B. McK
 
 [^9]: Robert Bennet Forbes, *Personal Reminiscences* (1882), pp. 131-132, his plans in 1829-1830 for the command of the Lintin station, arranged with the Perkins family and Bryant and Sturgis, whom he calls "my powerful friends," and the Tartar then on the station. https://archive.org/details/personalreminis01forbgoog
 
-[^10]: Franklin D. Roosevelt Presidential Library, finding aid for the Delano family papers, biographical introduction to Warren Delano II (1809-1898), pp. 1-2 of the PDF, and the description of the papers. The library's numbering is Warren Delano II; this page uses the name Warren Delano Jr. https://www.fdrlibrary.org/documents/356632/390886/findingaid_delanofamily.pdf
+[^10]: Franklin D. Roosevelt Presidential Library, finding aid for the Delano family papers, biographical introduction to Warren Delano II (1809-1898), pp. 1-2 of the PDF, and the description of the papers. The library's numbering is Warren Delano II; the name used here is Warren Delano Jr. https://www.fdrlibrary.org/documents/356632/390886/findingaid_delanofamily.pdf
 
 [^11]: Robert Bennet Forbes, *Personal Reminiscences* (1882), p. 223, his partnership in Russell and Company from January 1, 1840 to January 1, 1844 and from January 1, 1849 to January 1, 1857, and his service as vice-consul. https://archive.org/details/personalreminis01forbgoog
 

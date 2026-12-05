@@ -33,7 +33,7 @@ The Task Force's overall conclusion was that Ben-Menashe's account of the Octobe
 
 ### Status
 
-Kashani's independent existence and the details of his biography remain unverified. He surfaced only through Ben-Menashe's testimony and the Task Force's unsuccessful attempt to interview him in Madrid; no Iranian official, business, or academic record placing him in the alleged 1980-1981 role has been produced.[^3] Where the vault's [[October Surprise]] and related pages discuss him, the sourcing is Ben-Menashe's account as tested and rejected by the congressional investigations.
+Kashani's independent existence and the details of his biography remain unverified. He surfaced only through Ben-Menashe's testimony and the Task Force's unsuccessful attempt to interview him in Madrid; no Iranian official, business, or academic record placing him in the alleged 1980-1981 role has been produced.[^3] Where [[October Surprise]] and related pages discuss him, the sourcing is Ben-Menashe's account as tested and rejected by the congressional investigations.
 
 ### Footnotes
 

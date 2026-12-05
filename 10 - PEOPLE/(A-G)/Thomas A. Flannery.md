@@ -23,10 +23,6 @@ In 1969, Flannery commissioned a team from [[Peat, Marwick, Mitchell & Co]] to d
 
 President Nixon nominated Flannery to the U.S. District Court for the District of Columbia on November 18, 1971. The Senate confirmed him on December 1, 1971, and his commission issued on December 6, 1971. He assumed senior status on May 10, 1985 and died on September 20, 2007.[^1] He served as Chief Judge of the U.S. District Court for the District of Columbia from 1977 until approximately 1987, and continued as a senior judge thereafter.
 
-### Dresser Industries cases, 1978 and 1982" at the end of the page's body, before the footnotes. The live page does not mention Dresser. The reported opinions identify the judge as "Flannery, J." (1978) and "The Honorable Thomas A. Flannery of this Court" (1982). Footnotes D1 and D2.
-
-Insert-ready section:
-
 ### Dresser Industries cases, 1978 and 1982
 
 In the SEC's investigation of questionable foreign payments by [[Dresser Industries]], Flannery denied Dresser's motion to compel discovery from the Commission on June 16, 1978, explaining in court that discovery is rarely necessary in subpoena enforcement cases, and on June 30, 1978 issued an opinion, reported at 453 F. Supp. 573, requiring Dresser to comply with the SEC subpoena. The Court of Appeals for the District of Columbia Circuit affirmed en banc in 1980.[^4]

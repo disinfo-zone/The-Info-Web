@@ -35,7 +35,7 @@ USAspending.gov records prime contract awards to the laboratory under the recipi
 
 ### JPEO-CBD program technology support
 
-USAspending records show delivery order 0617 to the laboratory for $1,124,298.55, signed October 20, 2015, funded by the Department of the Navy, described as "PROGRAM TECHNOLOGY SUPPORT TO JPEO-CBD" under the Joint Program Executive Office for Chemical and Biological Defense, the predecessor of the [[Joint Program Executive Office for Chemical, Biological, Radiological and Nuclear Defense]].[^10] The order sits alongside the NASIC-funded "NASIC FME" delivery order FA868422F7013 ($4,812,298) already recorded on this page, placing the laboratory on both the Air Force foreign-materiel-exploitation and the Army chemical-biological-defense support ledgers.[^11]
+USAspending records show delivery order 0617 to the laboratory for $1,124,298.55, signed October 20, 2015, funded by the Department of the Navy, described as "PROGRAM TECHNOLOGY SUPPORT TO JPEO-CBD" under the Joint Program Executive Office for Chemical and Biological Defense, the predecessor of the [[Joint Program Executive Office for Chemical, Biological, Radiological and Nuclear Defense]].[^10] The order sits alongside the NASIC-funded "NASIC FME" delivery order FA868422F7013 ($4,812,298) described above, placing the laboratory on both the Air Force foreign-materiel-exploitation and the Army chemical-biological-defense support ledgers.[^11]
 
 ### Footnotes
 [^1]: Johns Hopkins University Applied Physics Laboratory, "History." https://www.jhuapl.edu/about/history
@@ -48,4 +48,4 @@ USAspending records show delivery order 0617 to the laboratory for $1,124,298.55
 [^8]: USAspending.gov API, /api/v2/search/spending_by_category/awarding_agency/, recipient_search_text "C1HBCJ9RMBV3", award_type_codes A-D, time_period 2007-10-01 to 2026-09-30, queried October 14, 2026.
 [^9]: USAspending.gov, award CONT_AWD_FA868422F7013_9700_FA868420D7000_9700. https://www.usaspending.gov/award/CONT_AWD_FA868422F7013_9700_FA868420D7000_9700
 [^10]: USAspending.gov award record for order 0617 under the JPEO-CBD vehicle, recipient "The Johns Hopkins University Applied Physics Laboratory LLC," $1,124,298.55, October 20, 2015, Department of the Navy awarding office, queried December 3, 2026.
-[^11]: USAspending.gov award record FA868422F7013 under FA868420D7000, "NASIC FME," cited in the live page's footnote 9.
+[^11]: USAspending.gov award record FA868422F7013 under FA868420D7000, "NASIC FME," $4,812,298 total obligation, date signed November 21, 2021, period of performance November 25, 2022 to April 30, 2026.

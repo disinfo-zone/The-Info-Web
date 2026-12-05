@@ -66,17 +66,6 @@ The domain skywatcher.ai was registered December 6, 2024; its public registratio
 - November 27, 2024: Skywatcher Technologies Corporation incorporated in Delaware.[^10]
 - December 6, 2024: skywatcher.ai registered to "Skywatcher Technologies."[^18]
 - January 2025: public announcement of Skywatcher with Barber, as described above.
-- November 12, 2025: ENNEA LLC's response to a USPTO office action submits a Facebook post by the "Disclosure Team" account (January 28, 2025) whose snippet reads "Ennea, which is a sister organization to Skywatcher and comprised of ...," and an Instagram reel by the same account captioned "Matthew Pines reveals he is working as an outside advisor for the @skywatcherhq team and Ennea." The wording is the Disclosure Team's; the exhibits were selected by ENNEA's attorney.[^20]
-
-### Dated sequence
-
-- January 5, 2024: ennea.io registered; ENNEA LLC's Delaware certificate gives its formation as January 1, 2024.[^17][^19]
-- May 22 and August 9, 2024: ennea.io captures read "The central node for capital, research, and relationships fueling contrarian ideas."[^19]
-- October 14 to 18, 2024: the "Explorer's Club by Ennea" gathering at the Esalen Institute, announced as "patron-funded, invite-only"; no organizer is named on the captured pages.[^19]
-- November 20, 2024: SKYWATCHER application filed in ENNEA LLC's name.[^16]
-- November 27, 2024: Skywatcher Technologies Corporation incorporated in Delaware.[^10]
-- December 6, 2024: skywatcher.ai registered to "Skywatcher Technologies."[^18]
-- January 2025: public announcement of Skywatcher with Barber, as described above.
 - November 12, 2025: ENNEA LLC's response to a USPTO office action submits a [[Facebook]] post by the "Disclosure Team" account (January 28, 2025) whose snippet reads "Ennea, which is a sister organization to Skywatcher and comprised of ...," and an [[Instagram]] reel by the same account captioned "[[Matt Pines|Matthew Pines]] reveals he is working as an outside advisor for the @skywatcherhq team and Ennea." The wording is the Disclosure Team's; the exhibits were selected by ENNEA's attorney.[^20]
 
 ### Field operations

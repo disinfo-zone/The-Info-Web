@@ -90,7 +90,7 @@ A page on Minerva's admissions site, captured on September 21, 2020, is headed "
 
 ### Jeffrey Epstein
 
-Nelson's name appears in the scheduling records of [[Jeffrey Epstein]]. The schedule for Friday, February 22, 2013 lists "12:00pm Lunch w/Professor Kosslyn, Ben Nelson and Senator Bob Kerrey."[^19] The previous day [[Stephen Kosslyn]] had written to Epstein's scheduler: "Ben wants to bring Senator Bob Kerrey with him. Would that be OK with JEE?"[^20] An undated company overview in the Epstein files states that "Minerva was founded by CEO Ben Nelson in 2011 and received a $25 million seed".[^21] The rest of the correspondence between Epstein and Minerva is set out on the Minerva Project page.
+Nelson's name appears in the scheduling records of [[Jeffrey Epstein]]. The schedule for Friday, February 22, 2013 lists "12:00pm Lunch w/Professor Kosslyn, Ben Nelson and Senator Bob Kerrey."[^19] The previous day [[Stephen Kosslyn]] had written to Epstein's scheduler: "Ben wants to bring Senator Bob Kerrey with him. Would that be OK with JEE?"[^20] An undated company overview in the Epstein files states that "Minerva was founded by CEO Ben Nelson in 2011 and received a $25 million seed".[^21] The rest of the correspondence between Epstein and Minerva is set out on [[Minerva Project]].
 
 ### Education and early career
 

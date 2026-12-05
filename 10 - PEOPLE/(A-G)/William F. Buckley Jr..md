@@ -222,7 +222,7 @@ James L. Buckley, Buckley's brother, served in the United States Senate from Jan
 
 ### H.L. Hunt
 
-Buckley's comment on [[H.L. Hunt]] appears on the Hunt page in the account of his will and estate. Texas Monthly reported in March 1975 that in a column published shortly after Hunt's death Buckley declared that Hunt had left "capitalism a bad name, not, goodness knows, by frenzies of extravagance, but by his eccentric understanding of public affairs, his yahoo bigotry and his appallingly bad manners."[^65]
+Buckley's comment on [[H.L. Hunt]] appears on [[H.L. Hunt]] in the account of his will and estate. Texas Monthly reported in March 1975 that in a column published shortly after Hunt's death Buckley declared that Hunt had left "capitalism a bad name, not, goodness knows, by frenzies of extravagance, but by his eccentric understanding of public affairs, his yahoo bigotry and his appallingly bad manners."[^65]
 
 ### Skull and Bones and the 1992 campaign
 

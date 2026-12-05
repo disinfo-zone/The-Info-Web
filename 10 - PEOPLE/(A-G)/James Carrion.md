@@ -70,3 +70,9 @@ Footnotes:
 [^16]: "MUFON: A look at the Organization," Richard Lang, mufonalookattheorganization.yolasite.com. https://mufonalookattheorganization.yolasite.com/2-baass-mufon-sip-program.php
 [^17]: Bigelow Aerospace Advanced Space Studies, "Monthly Report," March 2009 (PURSUE release DOW-UAP-D169), MUFON/SIP staffing section. https://www.war.gov/UFO/search/dird/
 [^18]: Bigelow Aerospace Advanced Space Studies, "Monthly Report," November 2009 (PURSUE release DOW-UAP-D173), MUFON investigator correspondence section. https://www.war.gov/UFO/search/dird/
+[^19]: James Carrion, "MUFON: A look at the Organization," mufonalookattheorganization.yolasite.com (archived; Business Manager transition, March 1, 2010; Mountain View Systems description). https://mufonalookattheorganization.yolasite.com
+[^20]: John F. Schuessler, "A Brief History of MUFON," mufon.com/history-2/ (director succession). https://mufon.com/history-2/
+[^21]: Mountain View Systems, LLC corporate record, Bellvue/Fort Collins CO, founded 1996, computer facilities management (D&B/Dun & Bradstreet listing; OID 1.3.6.1.4.1.37973). https://www.dnb.com
+[^22]: "The MUFON Case Management System," Unidentified Anomalous Phenomena - scientific research blog, October 30, 2020 (Pandora Project; CUFOS contact Mark Rodeghiero). https://ufos-scientificresearch.blogspot.com/2020/10/the-mufon-case-management-system.html
+[^23]: The Other Side of Truth podcast, episode 1.4, James Carrion interview, recorded February 2011. https://www.othersideofthetruth.com
+[^24]: James Carrion, "Strange Bedfellows," Follow The Magic Thread blog, January 31, 2011. https://ufos-scientificresearch.blogspot.com

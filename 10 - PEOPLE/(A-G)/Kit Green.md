@@ -162,7 +162,7 @@ In 2011 Green claimed he was delivered to his Detroit doorstep a package of mate
 
 ### Walter Reed and the AFIP Tissue Claim
 
-The page's UFO-claims record already covers Green's reported statements about classified UAP material, the 2011 doorstep package of purported alien autopsy tissue, and Flickinger's 1994 claim to have seen "alien autopsy" materials. Three further items extend that record specifically to the [[Walter Reed Army Medical Center]] campus and the [[Armed Forces Institute of Pathology]].
+The UFO-claims record covers Green's reported statements about classified UAP material, the 2011 doorstep package of purported alien autopsy tissue, and Flickinger's 1994 claim to have seen "alien autopsy" materials. Three further items extend that record specifically to the [[Walter Reed Army Medical Center]] campus and the [[Armed Forces Institute of Pathology]].
 
 Per UFO Explorations, Green has said that in the spring of 1978, while still a CIA officer, he visited Walter Reed for professional reasons and was escorted around the facility by Dr. [[Charles J. Stahl|Charles Stahl]], then chief of forensic pathology at AFIP. Stahl stopped in the parking lot, pointed to the pathology building, and told Green, "This is where the alien tissue samples are stored," refusing to elaborate. The building referenced is consistent with AFIP's Building 54, the bomb-resistant structure AFIP occupied on the Walter Reed campus from 1955 to its September 15, 2011 closure.[^35][^36]
 
@@ -185,6 +185,14 @@ The DIRD's technical content pairs historical close-encounter injury reports wit
 The INSCOM document the DIRD analyzes is the 1998 "Addendum to Nonlethal Technologies - Worldwide" (NGIC-1147-101-98), "Bioeffects of Selected Nonlethal Weapons," which carried SECRET/NOFORN handling until its 2006 declassification and FOIA release. The release chain is documented: researcher Donald Friedman requested the addendum from the Army on May 25, 2006; the Defense Department's FOIA division referred it to INSCOM that September; INSCOM's FOI/PA office replied December 13, 2006 releasing it after mandatory declassification review, and an Army FOIA posting shows the file regraded UNCLASSIFIED on March 16, 2010. D128's preface recounts that the requester who obtained it, a man later diagnosed paranoid schizophrenic after claiming electromagnetic harassment whose "vaporized" shoe heels the court found were simply worn, nonetheless produced a genuine government document describing field-effect weapons, and the author argues the man's claims were "directionally indicative" of real systems. The author also records that the document's described effects "are real and potential," that aiming devices "are currently available," and that effective range "could be meters, or even hundreds of meters."[^20][^26]
 
 Green's AAWSAP-era activity extended beyond the DIRD. In October 2008 he told Vallee that AAWSAP funding could reach $240 million with backing from several key congressmen including Harry Reid; a secondary account describes the volume as the only DIRD in the series to address UAP encounters directly and attributes to Green a parallel pro bono practice, begun around 2005, of forensic medical examination of personnel reporting injuries after anomalous encounters.[^21][^27][^29] Basterfield's reconstruction of the AAWSAP contract record also references a November 2007 "Proposal to Analyse Probable ET Generated Specific Near-Field Electromagnetic Emissions" associated with Green and addressed toward Hal Puthoff and Eric Davis, and companion "Technical Study 10" materials cited inside the DIRD itself.[^29]
+
+### AFRL acknowledgment
+
+Davis's "Advanced Propulsion Study" thanks "Kit Green" in a list of people he describes as "influential and instrumental in my life and work," alongside [[Hal Puthoff]], [[Marc Millis]], [[Claudio Maccone]], Bob Bussard, and [[Robert L. Forward]].[^39]
+
+### NIDS overlap
+
+The August 1997 Breakthrough Propulsion Physics workshop proceedings list Davis's affiliation as "National Institute for Discovery Science, Los Vegas, NV," where he presented "Wormhole Induction Propulsion (WHIP)."[^41] Green served as chairman of the NIDS Science Advisory Board from 1995 to 1999, overlapping Davis's documented NIDS-era activity in the same propulsion-research community.[^40][^41]
 
 ### Footnotes
 
@@ -226,3 +234,6 @@ Green's AAWSAP-era activity extended beyond the DIRD. In October 2008 he told Va
 [^36]: U.S. Army Medical Department Center and School, "Borden's Dream: The Walter Reed Army Medical Center" (Building 54, AFIP occupancy 1955-2011). https://medcoe.army.mil/pfw-images/borden/centennial/decade5GPO.pdf
 [^37]: Christian Nogot Puno, "Eric Davis' Alien Bodies Claim Points to Bizarre Civil War-Era Military Institute Shut Down in 2011," International Business Times UK, November 9, 2026 (contents of the March 23, 2001 Davis-to-Bigelow memo on the Santilli film, from leaked NIDS emails reported by The Sun). https://www.ibtimes.co.uk/eric-davis-claims-us-holds-alien-bodies-1830936
 [^38]: "Flickinger autopsy material claim," ufos.dev (Robert Sheaffer's note that Stahl appears in leaked NIDS emails as escorting Green to a facility where "alien tissue samples" were supposedly stored). https://ufos.dev/articles/374/flickinger-autopsy-material-claim
+[^39]: Eric W. Davis, "Advanced Propulsion Study," Final Report AFRL-PR-ED-TR-2004-0024, Air Force Research Laboratory, under contract F04611-99-C-0025, September 2004 (acknowledgments). https://documents.theblackvault.com/documents/aviation/ADA426465.pdf
+[^40]: Kit Green relations record (NIDS Science Advisory Board chairman, 1995-1999).
+[^41]: "NASA Breakthrough Propulsion Physics Workshop Proceedings," NASA Marshall Space Flight Center, August 12-14, 1997 (poster papers listing). https://archive.org/details/NasaBreakthroughPropulsionPhysicsWorkshopProceedings

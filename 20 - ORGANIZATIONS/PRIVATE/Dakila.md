@@ -33,7 +33,7 @@ Daniel Gevaerd's February 10, 2026 comunicado announced that after six months of
 
 ### Litigation and public positions
 
-On February 6, 2026, the Ecossistema Dakila announced new judicial actions including a lawsuit against a journalist and the newspaper Jornal Correio do Estado; the announcement did not detail the claims.[^8] On March 2, 2026 it issued a "Nota oficial sobre o conflito no Oriente Medio," indicating the organization takes public positions on geopolitical events.[^9]
+On February 6, 2026, the Ecossistema Dakila announced new judicial actions including a lawsuit against a journalist and the newspaper Jornal Correio do Estado; the announcement did not detail the claims.[^8] The lawsuit against Midiamax (the MidiaMax news portal) appears in the São Paulo state court docket system (Esaj) as case 4029817-27.2026.8.26.0100, Foro Regional XI Pinheiros numbering, filed 2026.[^11] On March 2, 2026 it issued a "Nota oficial sobre o conflito no Oriente Medio," indicating the organization takes public positions on geopolitical events.[^9]
 
 The organization has received recognitions including "Lideres do Brasil," the Trofeu ABRID fourth edition, and a Medalha Exercito Brasileiro, documented on dakila.com.br homage pages, and Urandir has appeared on Jovem Pan and received a "Novo Comendador" homage and honors at a national congress.[^10]
 
@@ -49,3 +49,4 @@ The organization has received recognitions including "Lideres do Brasil," the Tr
 [^8]: "Ecossistema Dakila protocola novas acoes judiciais e inclui processo contra jornalista e jornal Correio do Estado," dakila.com.br, February 6, 2026. https://www.dakila.com.br/noticias/
 [^9]: "Nota oficial sobre o conflito no Oriente Medio," dakila.com.br, March 2, 2026. https://www.dakila.com.br/noticias/nota-oficial-sobre-o-conflito-no-oriente-medio/
 [^10]: dakila.com.br homage pages ("Lideres do Brasil," Trofeu ABRID 4th edition, Medalha Exercito Brasileiro) and Urandir biography pages. https://www.dakila.com.br/lideres-do-brasil/ ; https://www.dakila.com.br/urandir/
+[^11]: TJSP Esaj docket, processo 4029817-27.2026.8.26.0100 (2026). https://esaj.tjsp.jus.br/

@@ -72,27 +72,29 @@ Public discussion of the incident remained limited while he worked in the indust
 
 After leaving BAASS in June 2013, Kurth worked as an F-35 flight instructor and subject matter expert at [[Lockheed Martin]] from November 2017 to October 2022, then as a senior operations analyst for fighter aircraft at T3I Solutions and as a fifth-generation simulation pilot for the Joint Simulation Environment at Nellis Air Force Base through March 2024, when he retired; his public profile lists an active Top Secret/SCI clearance and residence in [[Las Vegas]], Nevada.[^10]
 
-New material versus the existing page: the leaked unredacted copy of the BAASS "Summary Report on BAASS UAP Analysis Capabilities" (November 23, 2010, 141 pages; released counterpart DOW-UAP-D175) names Kurth in full as "LT Col Douglas 'Cheeks' Kurth, Commanding Officer VMFA-232" and recounts his November 14, 2004 F/A-18C Functional Check Flight intercept of the Tic Tac anomalous aerial vehicle from the Princeton side of the Nimitz Carrier Strike Group workup. The released PURSUE version redacts every personal name in the witness narrative under "1843(a)(2)" markers.
-
 ### The Princeton-side intercept account
 
-Kurth launched from USS Nimitz at approximately 1030L on November 14, 2004, for a Functional Check Flight, then received Princeton's radar vectors to the contact. He observed a visual disturbance on the water below the object resembling frothy waves or boiling water, attempted an unsuccessful "helmet lock" using the Joint Helmet Mounted Cuing System, and heard radio dialogue describing the object as "holding like a Harrier." He recovered aboard Nimitz at approximately 1200L and reported to the Carrier Intelligence Center, where his Intelligence Officer Capt. Cory Knox asked whether he had seen the "supersonic Tic Tac." Kurth assessed that the disturbance was possibly caused by an object "cloaked" or invisible to the human eye, since the Princeton-side flights never made visual contact.[^15]
+Kurth launched from USS Nimitz at approximately 1030L on November 14, 2004, for a Functional Check Flight, then received Princeton's radar vectors to the contact. He observed a visual disturbance on the water below the object resembling frothy waves or boiling water, attempted an unsuccessful "helmet lock" using the Joint Helmet Mounted Cuing System, and heard radio dialogue describing the object as "holding like a Harrier." He recovered aboard Nimitz at approximately 1200L and reported to the Carrier Intelligence Center, where his Intelligence Officer, then a first lieutenant, Cory Knox, asked whether he had seen the "supersonic Tic Tac." Kurth assessed that the disturbance was possibly caused by an object "cloaked" or invisible to the human eye, since the Princeton-side flights never made visual contact.[^15]
 
 The Kurth/Princeton narrative is the report's second, independent witness stream alongside the Fravor/Underwood VFA-41 account, and the two differ in their descriptions of the object's shape, altitude, and motion.[^15]
-
-- Corrects "his Intelligence Officer Capt. Cory Knox": the leaked D175 identifies Knox as "1stLt Cory Knox" at the time, "now Capt. Knox" when questioned for the 2010 report.
-- Refines the VFA-41 roster in the page's framing: the "second section's sensor narrative" belongs to a separate second F/A-18F section (LT Page Felini with WSO [[Chad Underwood]], launched ~1500L), not to FASTEAGLE 02 (which was [[Alex Dietrich]] with WSO LCDR Jim "Clean" Slaight, holding high cover). The FASTEAGLE section was [[Dave Fravor]] with WSO LT [[Joshua Appezzato]] in FASTEAGLE 01.
-- Adds the CVW-11 event summary chronology for the FASTEAGLE intercept and the Princeton event summary's attribution of the FLIR recording to the second-section WSO.
 
 ### Corrections to the witness roster
 
 The leaked unredacted BAASS report and its companion executive summary, read together with the Princeton command's event summary, establish three VFA-41 aircraft on November 14, 2004: FASTEAGLE 01 (Fravor/Appezzato, lead), FASTEAGLE 02 (Dietrich/Slaight, high cover), and the second section launched after FASTEAGLE (Fellini/Underwood), which conducted the radar/FLIR tracking and recorded the infrared video.[^17][^18][^19] Kurth's own F/A-18C FCF was a separate Princeton-directed intercept of the water disturbance.[^17]
 
-The page's description of "the Fravor/Underwood VFA-41 narrative" should read as the FASTEAGLE (Fravor/Appezzato) visual account versus the second-section (Underwood) sensor account; Underwood was not on Fravor's flight.[^17][^19]
+The VFA-41 accounts divide into the FASTEAGLE (Fravor/Appezzato) visual account and the second-section (Underwood) sensor account; Underwood was not on Fravor's flight.[^17][^19] The report also identifies Knox as "1stLt Cory Knox" at the time, "now Capt. Knox" when questioned for the 2010 report.[^17]
 
 ### Chronology additions
 
 The CVW-11 event summary records FAST EAGLES 110/100 vectored by Princeton and BANGER at 1410L to the contact at 160@40NM, the 1430L "LARGE UNID OBJECT IN WATER" sighting with steam and churning, the capsule's estimated 600 to 700 knots and loss in haze at 14,000 feet heading east, and closest point of approach of 4,000 to 5,000 feet.[^20] Kurth's recovery and CVIC debrief at approximately 1200L precedes the FASTEAGLE launch cycle (reported as 1332L in the SCU forensic analysis) and the second-section engagement at approximately 1500L.[^17][^20][^21]
+
+### Contract flying
+
+Public profile aggregators list Kurth as a contract pilot for Cheeks Air Ltd. (a Nevada flight-services company) during 2011-2015, overlapping his final BAASS years rather than the post-2013 gap; the same aggregator notes that its employment dates "cannot be relied upon."[^22] The entry is reported here as a possible but unverified bridge between the BAASS and Lockheed Martin periods documented above.
+
+### Retirement
+
+Kurth's LinkedIn record lists retirement in February 2024 following the March 2024 end of his fifth-generation simulation pilot role at MTSI's Joint Simulation Environment on Nellis Air Force Base, capping what the profile describes as seventeen years as a defense contractor.[^23]
 
 ### Footnotes
 
@@ -117,3 +119,5 @@ The CVW-11 event summary records FAST EAGLES 110/100 vectored by Princeton and B
 [^19]: USS Princeton (CG-59), "Overview of Event of 14 November 2004," Navy document, NICAP mirror. http://www.nicap.org/reports2/2004_Summary%20of%20USS%20Princeton%20event%20Nov%2014%202004.pdf
 [^20]: Carrier Air Wing 11, "Event Summary, 14 November 04," Navy document, NICAP mirror. https://nicap.org/reports2/2004_Navy%20event%20document%202004%20Nov%2014.pdf
 [^21]: Powell, Robert, et al., "A Forensic Analysis of Navy Carrier Strike Group Eleven's Encounter with an Anomalous Aerial Vehicle," Scientific Coalition for Ufology, March 2019. https://www.nicap.org/match/1-correlations-early/20041114/Nimitx-report.pdf
+[^22]: "Douglas Kurth" profile aggregators (parabunk/aviation employment records; Cheeks Air Ltd. contract pilot 2011-2015, dates flagged unreliable). https://www.parabunk.com
+[^23]: "Douglas Kurth," LinkedIn profile (BAASS Dec 2007-Jun 2013; Lockheed Martin F-35 instructor Nov 2017-Oct 2022; T3I Solutions senior operations analyst; MTSI JSE simulation pilot Oct 2022-Mar 2024; retired Feb 2024; Las Vegas; TS/SCI). https://linkedin.com/in/douglas-kurth-25195b145

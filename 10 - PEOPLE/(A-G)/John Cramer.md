@@ -64,6 +64,12 @@ The report opens with the EPR paradox and the experimental record, citing the Fr
 
 The central construct is a retrocausal-signaling thought experiment built on a photon source emitting at 10 MHz, discussed against the Zeilinger group's IQOQI source producing 2.73 x 10^5 entangled pairs per second per milliwatt per nanometer from periodically poled KTP.[^10] Cramer examines the bilking and "immaculate conception" paradoxes associated with the Wheeler-Feynman absorber theory and Thorne's work, and the Hawking vacuum-fluctuation argument against extracting usable energy from the quantum vacuum, closing with a glossary and a reference list drawn from the foundations literature.[^10][^11]
 
+### 1997 Breakthrough Propulsion Physics workshop
+
+Cramer is listed in the workshop agenda as "John Cramer, University of Washington, Seattle, WA," presenting "Quantum Nonlocality and Possible Superluminal Effects."[^14] The workshop gathered roughly 64 participants, including 26 from industry, 18 from universities, and 12 from government, and is the foundational convening of the Breakthrough Propulsion Physics research program that [[Marc Millis]] later led at NASA Glenn.[^15]
+
+Cramer's workshop topic, quantum nonlocality and possible superluminal effects, sits inside the same vacuum-fluctuation and quantum-interpretation research stream that produced the [[Advanced Aerospace Threat Identification Program|AAWSAP]] DIRD "The Space Communication Implications of Quantum Entanglement and Nonlocality" for which he is credited as author under the pseudonym AAP Person 76.[^14]
+
 ### Footnotes
 
 [^1]: "Dr J Cramer, Univ of Washington," author attribution in the DIA's January 9, 2018 letter to congressional committees listing the 38 AAWSAP DIRD products; reproduced at http://parabunk.blogspot.com/2018/07/aawsap-dirds.html and https://4orbs.com/research/aatip/
@@ -74,8 +80,10 @@ The central construct is a retrocausal-signaling thought experiment built on a p
 [^6]: Defense Intelligence Agency, "The Space Communication Implications of Quantum Entanglement and Nonlocality," DOW-UAP-D133, March 30, 2010, PURSUE Release 06 (author field "AAP Person 76"). https://www.war.gov/UFO/
 [^7]: John G. Cramer, nonlocal-communication research program 2007-2014, summarized on his University of Washington faculty page and in secondary profiles; conclusion that complementary "anti-interference patterns" erase potential nonlocal signals.
 [^8]: John G. Cramer, "The Quantum Handshake: Entanglement, Nonlocality and Transactions," Springer, 2016. Listed on http://faculty.washington.edu/jcramer/
-[^9]: TEMP/RESEARCH/2026-12-04_ufo-declassified/people/aap-sweep/IDENTIFICATIONS.md (AAP 76 entry); corpus-pi-dig THREAD_DOC_NUMBERS.md (D133 = DIA-08-1003-016; the earlier sweep draft's -015 figure was a transcription error corrected against the Black Vault PDF).
+[^9]: internal research files (AAP 76 entry); corpus-pi-dig THREAD_DOC_NUMBERS.md (D133 = DIA-08-1003-016; the earlier sweep draft's -015 figure was a transcription error corrected against the Black Vault PDF).
 [^10]: Same DOW-UAP-D133 text: EPR/no-signaling critique chapters, Ghost Interference and Dopfer discussion, Saleh-group complementarity, 10 MHz retrocausal thought experiment, IQOQI source parameters, bilking and immaculate-conception paradoxes, self-cited TI references, "Transactional Interpretation Diagrams" figures. PURSUE corpus extract.
 [^11]: Same DOW-UAP-D133 text, Hawking vacuum-fluctuation argument, spacelike/timelike interval discussion, glossary, and references (Freedman-Clauser 1972, Aspect 1982, Wheeler-Feynman, Thorne). PURSUE corpus extract.
 [^12]: Dr. John Cramer guest profile, The Space Show (society fellowships, committee service, sabbaticals, publication counts). https://www.thespaceshow.com/support/guest/dr.-john-cramer-0
 [^13]: John Gleason Cramer Jr., University of Washington faculty page (b. October 24, 1934, Houston; Rice B.A. 1957, M.A. 1959, Ph.D. 1961; Indiana postdoc and assistant professorship 1961-1964; UW assistant professor 1964-1968, associate 1968-1974, professor 1974, emeritus; STAR Collaboration council member and deputy spokesman at RHIC; NA35/NA49 at CERN; faculty page updated March 19, 2025). https://faculty.washington.edu/jcramer/
+[^14]: "NASA Breakthrough Propulsion Physics Workshop Proceedings," NASA Marshall Space Flight Center, August 12-14, 1997 (agenda). https://archive.org/details/NasaBreakthroughPropulsionPhysicsWorkshopProceedings
+[^15]: Ibid. (workshop overview and participant statistics).

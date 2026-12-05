@@ -22,17 +22,13 @@ relations:
 
 ### Background
 
-USN Lt "Nutz" Underwood was a member of VFA-41, the Black Aces of Carrier Air Wing 11 aboard USS Nimitz, and served as Weapons and Systems Officer on the flight led by CDR David Fravor on November 14, 2004, the second of two F/A-18F intercept attempts on the Tic Tac anomalous aerial vehicle. He is named in the leaked unredacted copy of the BAASS "Summary Report on BAASS UAP Analysis Capabilities" (November 23, 2010), the 141-page contractor report released to the Defense Intelligence Agency under contract HHM402-08-C-0072 and later published as DOW-UAP-D175.[^1]
+USN Lt "Nutz" Underwood was a member of VFA-41, the Black Aces of Carrier Air Wing 11 aboard USS Nimitz, and served as Weapons and Systems Officer in the second F/A-18F section airborne on November 14, 2004 during the intercept attempts on the Tic Tac anomalous aerial vehicle. He is named in the leaked unredacted copy of the BAASS "Summary Report on BAASS UAP Analysis Capabilities" (November 23, 2010), the 141-page contractor report released to the Defense Intelligence Agency under contract HHM402-08-C-0072 and later published as DOW-UAP-D175.[^1]
 
 ### The November 14, 2004 intercept account
 
 Underwood controlled his aircraft's radar and FLIR during the intercept. The report records that the initial radar tracks appeared at approximately 30-40 nautical miles south of the aircraft; that he "attempted multiple times to transition the radar" but never obtained a stable lock; and that there were "no jamming cues (strobe, champagne bubbles, 'any normal EA indications')." When the AA V entered the FLIR field of view it displayed "an object at 0 AT A and approximately -5 deg elevation," best assessed as co-altitude or a few thousand feet below, with the only closure resulting from the aircraft's own movement.[^1]
 
 Underwood stated he made no attempt to slew the FLIR and subsequently lost situational awareness of the object as it moved out of field of view to the left. After recovery he met with CDR Fravor in the carrier intelligence center; both refused to surrender their cockpit tapes beyond the copies made for the intelligence section. Underwood stated he was not asked to sign any non-disclosure agreement and was uncertain how far up the chain the reporting went past his commanding officer, adding that he could not confirm any physiological or psychological effects out of the ordinary.[^1]
-
-- Corrects the existing page's flight assignment: the leaked D175 places Underwood in "the second F/A-18F section airborne that day from VFA-41," flying with LT Page Fellini, a flight that launched following the FASTEAGLE flight, not in Fravor's flight.
-- Confirms the Princeton event summary and Fravor's House testimony attribution that the second-section WSO recorded the FLIR video, and adds that Underwood coined the "Tic Tac" nickname.
-- Adds his full post-2004 career: promotion to CDR, active-duty retirement November 2021, Reserve service, aviation safety and mishap investigation work, and his media interview record.
 
 ### Aircraft and role, corrected
 

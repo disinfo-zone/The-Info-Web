@@ -11,15 +11,11 @@ Lieutenant Commander [[Alex Dietrich]] is a U.S. Navy pilot who was one of the k
 
 On November 14, 2004, Lieutenant Commander Dietrich, then a Lieutenant Junior Grade, was the pilot of the second F/A-18 Super Hornet that was diverted to investigate the anomalous radar contacts being tracked by the [[USS Princeton]]. Flying alongside Commander [[Dave Fravor]], she witnessed the white, oblong craft, later nicknamed the "Tic Tac," maneuvering erratically over a disturbance in the ocean.[^1]
 
-Dietrich and her WSO, "Noodle," observed the object as Fravor descended to engage it. She corroborated Fravor's account of the Tic Tac's impossible acceleration and disappearance. Her description of the object's behavior as "playful" has been noted by investigators as a recurring theme in some UAP encounters.[^1]
+Dietrich and her weapons systems officer, LCDR Jim "Clean" Slaight, observed the object as Fravor descended to engage it. She corroborated Fravor's account of the Tic Tac's impossible acceleration and disappearance. Her description of the object's behavior as "playful" has been noted by investigators as a recurring theme in some UAP encounters.[^1]
 
 ### Role in Disclosure
 
 Like Commander Fravor, Dietrich was initially hesitant to speak about the encounter due to the stigma surrounding the UAP topic. However, she was eventually debriefed by [[Luis Elizondo]] and [[Christopher Mellon]] and agreed to share her story. Her credible testimony as a highly skilled naval aviator has been a significant factor in the legitimization of the UAP issue. She has provided briefings to members of Congress and their staff, contributing to the growing momentum for UAP transparency and investigation within the U.S. government.[^1]
-
-- Corrects the existing page: her 2004 WSO was LCDR Jim "Clean" Slaight, not "Noodle" Appezzato (Appezzato was Fravor's WSO in FASTEAGLE 01); she was a lieutenant junior grade at the time, having completed flight training in March 2003.
-- Adds the precise flight role per the leaked D175, exec report, Princeton event summary, and SCU forensic paper: FASTEAGLE 02 wingman holding high cover while FASTEAGLE 01 conducted the close intercept.
-- Adds her post-Navy career: 20-year Navy career to 2014, combat deployments, MBA, Naval Academy and GWU academic posts, CU Boulder engineering faculty, Enigma Labs advisor.
 
 ### The November 14, 2004 flight role
 

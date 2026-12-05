@@ -37,7 +37,7 @@ The Department of Homeland Security Office of Inspector General investigated the
 
 ### Operation Paperclip, 2014
 
-*Operation Paperclip: The Secret Intelligence Program That Brought Nazi Scientists to America* (Little, Brown, 2014) follows more than a dozen German scientists through their postwar lives, drawing on interviews with Paperclip family members, colleagues and interrogators, German archival documents, Freedom of Information Act files and dossiers found at Harvard University. The book is covered on the page for [[Operation Paperclip]].[^8]
+*Operation Paperclip: The Secret Intelligence Program That Brought Nazi Scientists to America* (Little, Brown, 2014) follows more than a dozen German scientists through their postwar lives, drawing on interviews with Paperclip family members, colleagues and interrogators, German archival documents, Freedom of Information Act files and dossiers found at Harvard University. The book is covered on [[Operation Paperclip]].[^8]
 
 ### The Pentagon's Brain, 2015
 

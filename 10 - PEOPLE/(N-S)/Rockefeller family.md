@@ -59,13 +59,13 @@ The Foundation paid for the founding in 1943 of the [[Allan Memorial Institute]]
 [^1]: ExxonMobil, "Our History," corporate history timeline, entries for 1870, 1882 and the 1911 dissolution. https://corporate.exxonmobil.com/company/who-we-are/our-history
 [^2]: *Standard Oil Co. of New Jersey v. United States*, 221 U.S. 1 (decided May 15, 1911), opening paragraph and concluding part of the opinion of Chief Justice White. https://www.law.cornell.edu/supremecourt/text/221/1
 [^3]: Colby, Gerard, and Charlotte Dennett. *Thy Will Be Done: The Conquest of the Amazon.* HarperCollins, 1995, chs. 2-3.
-[^4]: Colby and Dennett, ch. 25, as cited on the Rockefeller Brothers Fund page.
-[^5]: Colby and Dennett, chs. 1, 5, 8, 13, as cited on the Nelson Rockefeller and David Rockefeller pages.
-[^6]: Colby and Dennett, ch. 13, as cited on the Chase Manhattan Bank page.
+[^4]: Colby and Dennett, ch. 25, as cited on [[Rockefeller Brothers Fund]].
+[^5]: Colby and Dennett, chs. 1, 5, 8, 13, as cited on [[Nelson Rockefeller]] and [[David Rockefeller]].
+[^6]: Colby and Dennett, ch. 13, as cited on [[Chase Manhattan Bank]].
 [^7]: Council of National Defense order establishing the Office for Coordination of Commercial and Cultural Relations Between the American Republics, August 16, 1940; Executive Order 8840, July 30, 1941.
 [^8]: Hughes, Rowland, memorandum to the President, March 3, 1955, *Foreign Relations of the United States, 1950-1955, The Intelligence Community,* doc. 210.
 [^9]: Foreign Relations of the United States, 1950-1955, Intelligence Community, doc. 210, Bureau of the Budget memorandum to President Eisenhower, with the annotation on the March 10, 1955 designation. https://history.state.gov/historicaldocuments/frus1950-55Intel/d210
-[^10]: Colby and Dennett, Introduction (2017) and ch. 23, as cited on the Henry A. Kissinger page.
+[^10]: Colby and Dennett, Introduction (2017) and ch. 23, as cited on [[Henry A. Kissinger]].
 [^11]: Executive Order 11828, January 4, 1975.
 [^12]: Marks, John. *The Search for the Manchurian Candidate: The CIA and Mind Control.* Times Books, 1979, ch. 8.
 [^13]: Antony C. Sutton, *America's Secret Establishment: An Introduction to the Order of Skull & Bones* (1983), index of members by class year, class of 1900 (Rockefeller, Percy Avery). https://archive.org/details/americas_secret_establishment-skull_and_bones

@@ -11,7 +11,7 @@ tags:
   - CryptoWars
   - Privacy
   - Cypherpunks
-summary: "Phil Zimmermann is the programmer and anti-nuclear activist who wrote Pretty Good Privacy and released it for free in 1991, became the target of a three-year US criminal investigation that treated strong encryption as an exported munition, and went on to build the encrypted-voice tools Zfone and Silent Circle."
+summary: "Phil Zimmermann wrote Pretty Good Privacy and released it free in 1991, became the target of a three-year US criminal investigation treating encryption as an exported munition, and built Zfone and Silent Circle."
 born: 1954-02-12
 location: "United States"
 created: 2026-06-20
@@ -24,7 +24,7 @@ Philip R. Zimmermann (born February 12, 1954, in Camden, [[New Jersey]]) is an A
 
 Zimmermann took a bachelor's degree in computer science from [[Florida Atlantic University]] in 1978 and worked for two decades as a software engineer in cryptography, data security, and embedded systems. His interest in the politics of cryptography grew out of his earlier involvement in the anti-nuclear movement and military-policy activism of the late Cold War, work in which he came to see communications privacy as a civil-liberties question rather than a purely technical one. He has said he built PGP as a human-rights tool, intended to give ordinary people and political dissidents access to encryption strong enough to resist a government.[^1][^3]
 
-He wrote that he was prompted to release the software by Senate Bill 266 of 1991, an anti-crime measure carrying a provision that would have pressed makers of secure communications equipment to build in government access. Zimmermann published PGP electronically without charge in June 1991, and within hours it spread across the internet and out of the country. He later summarized his motive in the essay "Why I Wrote PGP," arguing that "the only way to hold the line on privacy in the information age is strong cryptography," and in the slogan "If privacy is outlawed, only outlaws will have privacy." The technical design of the software is treated on the Pretty Good Privacy page.[^3][^4]
+He wrote that he was prompted to release the software by Senate Bill 266 of 1991, an anti-crime measure carrying a provision that would have pressed makers of secure communications equipment to build in government access. Zimmermann published PGP electronically without charge in June 1991, and within hours it spread across the internet and out of the country. He later summarized his motive in the essay "Why I Wrote PGP," arguing that "the only way to hold the line on privacy in the information age is strong cryptography," and in the slogan "If privacy is outlawed, only outlaws will have privacy." The technical design of the software is treated on [[Pretty Good Privacy]].[^3][^4]
 
 ### The Criminal Investigation
 

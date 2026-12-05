@@ -75,7 +75,7 @@ The Rolodex Investigation was a Dutch criminal inquiry run by a multidisciplinar
 
 ### The brothel probe, 1997 to 1998
 
-The government summary dates the underlying probe of the brothel to February 1997. It states that the probe was halted for tactical reasons, reopened in May 1998 after a pause of several months, and reopened because a suspect in another sex-offence case began describing the brothel's activities in detail, although that case had no apparent connection to the brothel. That suspect was charged with a sex offence against his partner's teenage daughter. The summary refers to him only as "C," and this page does the same.[^1]
+The government summary dates the underlying probe of the brothel to February 1997. It states that the probe was halted for tactical reasons, reopened in May 1998 after a pause of several months, and reopened because a suspect in another sex-offence case began describing the brothel's activities in detail, although that case had no apparent connection to the brothel. That suspect was charged with a sex offence against his partner's teenage daughter. The summary refers to him only as "C," and the same anonymization is used here.[^1]
 
 Former detective [[Leendert de Koter]] testified in 2014 that the suspicions against Demmink were part of the Rolodex probe from 1997.[^2] A ministerial letter of March 27, 2014 states that the Rolodex investigation started in August 1998 on a statement by a suspect in another sex-offence case, that the statement did not concern the former secretary-general of the ministry, and that his name did not appear in the start-up information.[^3] The summary dates the brothel probe to 1997 and the team and the Rolodex label to 1998.[^1][^4]
 

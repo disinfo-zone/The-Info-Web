@@ -89,7 +89,7 @@ On a Sunday afternoon in October 1970 [[Pat Boone]], [[Shirley Boone]], [[Harold
 
 ### The 1980 campaign and the October Surprise allegations
 
-[[William J. Casey]] managed Reagan's 1980 campaign. [[Gary Sick]], [[Barbara Honegger]], the Hashemi brothers, [[Ari Ben-Menashe]] and others alleged that Casey and other campaign figures met Iranian representatives in Madrid and Paris in 1980 to delay the release of the American hostages until after the election, in return for arms and the release of frozen assets; the hostages were released on January 20, 1981, the day of Reagan's inauguration. Those claims are set out on the [[October Surprise]] page.
+[[William J. Casey]] managed Reagan's 1980 campaign. [[Gary Sick]], [[Barbara Honegger]], the Hashemi brothers, [[Ari Ben-Menashe]] and others alleged that Casey and other campaign figures met Iranian representatives in Madrid and Paris in 1980 to delay the release of the American hostages until after the election, in return for arms and the release of frozen assets; the hostages were released on January 20, 1981, the day of Reagan's inauguration. Those claims are set out on [[October Surprise]].
 
 The House Task Force to Investigate Certain Allegations Concerning the Holding of American Hostages by Iran in 1980, chaired by [[Lee Hamilton]] with [[E. Lawrence Barcella, Jr.]] as chief counsel, reported on January 3, 1993. It stated that it had interviewed or deposed more than 230 people in the United States and ten other countries, reviewed tens of thousands of documents from the State Department, Defense Department, CIA, National Security Council and other agencies, and had the FBI's electronic surveillance of Cyrus Hashemi (more than 21,000 recorded conversations on 548 tapes, September 1980 to February 1981). Its findings included that there was "no credible evidence supporting any attempt or proposal to attempt, by the Reagan Presidential Campaign" to delay the hostages' release, and no credible evidence of a link between arms transfers to Iran and the hostages' release. The same report records that the campaign established formal and informal working groups on the hostage issue, spoke to executive branch counterparts to learn what they could, and kept "visual monitoring of certain military locations" for signs of a rescue mission, hostage staging or arms shipments; it found no credible evidence these activities were illegal, while the majority wrote that "legitimate questions can be raised" about the campaign's failure to notify the government of certain "over the transom" information and about passing information to selected media outlets.[^6]
 
@@ -135,7 +135,7 @@ On September 21, 1987, Reagan told the United Nations General Assembly: "I occas
 
 ### Astrology
 
-The May 1988 disclosures that the Reagans consulted the San Francisco astrologer [[Joan Quigley]] are recorded on the pages for Quigley, Donald T. Regan and [[Marlin Fitzwater]].
+The May 1988 disclosures that the Reagans consulted the San Francisco astrologer [[Joan Quigley]] are recorded on [[Joan Quigley]], [[Donald Regan]] and [[Marlin Fitzwater]].
 
 ### Footnotes
 

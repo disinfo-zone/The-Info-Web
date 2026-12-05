@@ -187,6 +187,40 @@ Elizondo credited [[Jay Stratton]] with coining the term "hitchhiker effect" for
 
 [[Sean Kirkpatrick]], then the director of AARO, wrote in a January 19, 2024 column in [[Scientific American]] that the DIA had concluded "that not only did no such material exist, but taxpayer money was being inappropriately spent on paranormal research at Skinwalker Ranch in Utah." He wrote that the narrative of a hidden program was "largely an outgrowth" of AATIP, "which was heavily influenced by a group of individuals associated with businessman and longtime ufologist Robert Bigelow," and, of the account of a transfer of such a program to private contractors, that "All of this is without substantiating evidence."[^40]
 
+### Sale price dispute
+
+Press accounts of the 2016 transfer disagree on price. The New York Times reported in January 2021 that Bigelow sold the ranch for about $500,000; separate accounts placed the figure at $4.5 million. Neither figure is confirmed by a recorded deed in the sources reviewed, and Utah county deed records would resolve the question but were not pulled in this run.[^41] Separately, the skinwalker-ranch.com terms of use specify Connecticut governing law and include a mandatory arbitration clause.[^42]
+
+### Adamantium corporate record
+
+Adamantium Real Estate, LLC was formed as a Delaware limited liability company on March 28, 2016, company number 6000709, with The Corporation Trust Company of Wilmington as registered agent, weeks before the ranch changed hands in April 2016.[^43] It registered as a foreign LLC in Utah under number 14689745-0161.[^44] The entity is associated with [[Brandon Fugal]], the Salt Lake City commercial real estate developer who announced his ownership publicly in March 2020.[^45][^46] Newsweek described Adamantium as managing the property on behalf of an anonymous owner, a characterization that predates Fugal's own 2020 disclosure.[^47]
+
+### SKINWALKER RANCH trademark
+
+Adamantium filed a United States service mark application for "Skinwalker Ranch" on February 15, 2017. The mark was registered on April 14, 2020 in International Class 41 for "providing recreation facilities; entertainment services, namely, creation, development, production, and distribution of multimedia content, internet content, motion pictures, and television shows." A second application filed June 21, 2021 covering cups and mugs, shirts, sports caps and hats was registered July 12, 2022.[^48] The registrations cover the name used by the History Channel series, which Fugal entered into agreement with the network in 2020.[^49]
+
+### Ranch infrastructure since 2016
+
+Fugal has described acquiring the property in April 2016 as a "healthy skeptic" after a 2015 approach from [[Robert Bigelow]]'s science advisers, traveling to the ranch by private helicopter for monthly inspections, and spending the first months working with ranch superintendent Thomas Winterton and Jim Morris on basic infrastructure.[^50][^51] At purchase the ranch had no fiber optic connectivity and reports were transmitted by fax; the septic system was not working.[^52]
+
+The ranch's scientific hub is the Command Center, a room designed by Erik Bard, a plasma physicist and partner in a company that designs components for x-ray analytical systems used in U.S. national laboratories, and built by Winterton after the 2016 purchase. The room holds five 55-inch monitors displaying live feeds from nearly a dozen cameras, workbenches, computer systems and microscopes; its first screen monitors air traffic over the ranch.[^53] The farmhouse is occupied by live-in caretakers Kandus Linde, a published anthropologist, and Tom Lewis, a freelance graphic artist.[^53] Fugal states that roughly six months into ownership, by October 2016, he had an experience he described as defying explanation.[^54]
+
+[[OmniTeq]] deployed sensor platforms on the ranch property beginning in the mid-2010s; [[Jim Royston]], OmniTeq's chief executive and a former [[NASA]] program director, and chief engineer Sam Deriso appeared with ranch personnel at the Command Center in later seasons of the History Channel series, and the company's Artificial Thought Engine Networked Architecture (AThENA) analytics platform was tested under what a 2024 industry panel called "the anomaly-rich conditions at [[Skinwalker Ranch]]."[^55][^56]
+
+### Uintah County public records
+
+Uintah County maintains a free public property-search portal covering parcel, owner and address data for the county, reachable without subscription at apps.uintah.utah.gov; recorder documents and plat maps require a paid subscription through the county recorder.[^57][^58] Utah building permits are obtainable through the state's data-request system at secure.utah.gov on a per-record fee basis, with a full-list option.[^59]
+
+In October 2025 the county's Community Development Office sent a letter dated October 14 to Adamantium Real Estate LLC notifying interested parties of a conditional use permit application by Uinta Wax for property owned by Don Hicken Farms LLC, an oil and gas location adjacent to the ranch. Winterton posted on Facebook on October 24 urging opponents to contact the county, asserting the well would sit less than 150 feet from "the anomaly in the mesa" and would "seriously jeopardize our ability to study many of the anomalies on the ENTIRE ranch." More than 200 pages of written comments were later obtained by Expanding Frontiers Research.[^60]
+
+### Satellite and remote observability
+
+The [[Bigelow Aerospace Advanced Space Studies|BAASS]] Utah Ranch Investigation Report of April 2010 plotted the ranch, Homestead 1 and 2, the East and West Gates and Bottle Hollow on a base map of Google Earth imagery dated March 5, 2006.[^61] Free satellite channels that cover the parcel include [[Copernicus Sentinel-2]] global imagery at 10-meter resolution available since January 2017 through the Copernicus Data Space Ecosystem and [[Sentinel Hub]], and the Landsat archive at 30 meters reaching back decades; construction-era changes at the ranch after 2016 fall inside Sentinel-2 coverage.[^62][^63] NASA's [[FIRMS]] active-fire API offers free MODIS, VIIRS and Landsat fire-detection queries with a self-issued map key, though it detects only thermal anomalies above instrument thresholds.[^64]
+
+### Regulated-waste and enforcement records
+
+EPA's RCRAInfo handler database contains no entries for Bigelow, Niels Fugal, Adamantium Real Estate, Sattva or any ranch-associated entity anywhere in Utah; the 24 Uintah County handlers are oil and gas producers, the Bureau of Indian Affairs Uintah and Ouray Agency at Fort Duchesne, and aggregate and industrial firms.[^65] The Department of Labor's OSHA IMIS bulk data records eight inspections of Niels Fugal Sons Company between 1987 and 2014 across its Utah aggregate operations (Moroni, Saratoga, Leeds, Cedar City, Salt Lake City, Lindon, Roy and St. George), mostly planned safety inspections under SIC codes for crushed stone, sand and gravel, with citations limited to construction and equipment standards and penalties in the low hundreds of dollars; the pattern is consistent with a working family quarry business rather than an anomaly.[^66] [[Brandon Fugal]] is a member of the same family whose aggregate firm holds this inspection record.[^67]
+
 ### Footnotes
 
 [^1]: Zack Van Eyck, "FREQUENT FLIERS?", *Deseret News* (Salt Lake City), June 30, 1996. https://www.deseret.com/1996/6/30/19251541/frequent-fliers
@@ -229,3 +263,30 @@ Elizondo credited [[Jay Stratton]] with coining the term "hitchhiker effect" for
 [^38]: Keith Basterfield, "More BAASS AAWSAP documents emerge," June 5, 2025. https://ufos-scientificresearch.blogspot.com/2025/06/more-baass-aawsap-documents-emerge.html
 [^39]: George Knapp and John Forest, "Jay Stratton to release new book on non-human intelligent life Oct. 13," KLAS-TV (8 News Now), 2026. https://www.8newsnow.com/mystery-wire/jay-stratton-uap-book-release/amp/
 [^40]: Sean Kirkpatrick, "Here's What I Learned as the U.S. Government's UFO Hunter," *Scientific American*, January 19, 2024. https://www.scientificamerican.com/article/heres-what-i-learned-as-the-u-s-governments-ufo-hunter/
+[^41]: New York Times, January 2021 (sale price account); conflicting $4.5 million figure in secondary reporting; Utah County recorder deed not yet retrieved.
+[^42]: skinwalker-ranch.com, Terms of Use (Connecticut governing law, arbitration clause).
+[^43]: Delaware Division of Corporations entity record 6000709, ADAMANTIUM REAL ESTATE, LLC, formed March 28, 2016, registered agent The Corporation Trust Company, 1209 Orange St, Wilmington, DE 19801; as republished at netstate.co/company/us-de/6000709. https://netstate.co/company/us-de/6000709
+[^44]: OpenCorporates record us_ut/14689745-0161, Adamantium Real Estate, LLC Utah foreign registration. https://opencorporates.com/companies/us_ut/14689745-0161
+[^45]: "Skinwalker Ranch's Owner Revealed as Utah Real Estate Mogul," Mystery Wire, March 2020. https://www.mysterywire.com/paranormal/skinwalker-ranchs-owner-revealed-as-utah-real-estate-mogul/
+[^46]: "Why Brandon Fugal bought Skinwalker Ranch," Utah Business, December 15, 2020. https://www.utahbusiness.com/building-development/2020/12/15/why-a-millionaire-real-estate-mogul-bought-skinwalker-ranch/
+[^47]: Andrew Whalen, "Skinwalker Ranch UFO Sightings: UAP, Robert Bigelow, Poltergeist," Newsweek, 2021. https://www.newsweek.com/skinwalker-ranch-ufo-sightings-uap-robert-bigelow-poltergeist-1491532
+[^48]: United States Patent and Trademark Office records for the SKINWALKER RANCH mark, application filed February 15, 2017, registered April 14, 2020 (Class 41); second application filed June 21, 2021, registered July 12, 2022. https://uspto.report/TM/90785789/APP20210624101850/
+[^49]: "Inside Skinwalker Ranch: A Paranormal Hotbed of UFO Research," Vice, January 30, 2020. https://www.vice.com/en/article/inside-skinwalker-ranch-a-paranormal-hotbed-of-ufo-research/
+[^50]: Brandon Fugal interview transcript describing the 2010-2013 physics project, the 2015 approach by Bigelow's science advisers, and the April 2016 acquisition. https://www.youtube.com/watch?v=31MakhS5OrE
+[^51]: "Why a Millionaire Real Estate Mogul Bought Skinwalker Ranch," Utah Business, December 15, 2020. https://www.utahbusiness.com/building-development/2020/12/15/why-a-millionaire-real-estate-mogul-bought-skinwalker-ranch/
+[^52]: Brandon Fugal on The Shawn Ryan Show, August 2023, recounting ranch condition at purchase. https://www.techbuzznews.com/brandon-fugal-and-the-secret-of-skinwalker-ranch-on-the-history-channel/
+[^53]: "Inside Skinwalker Ranch: A Paranormal Hotbed of UFO Research," Vice, January 30, 2020 (caretakers Kandus Linde and Tom Lewis; Command Center designed by Erik Bard, built by Thomas Winterton). https://www.vice.com/en/article/inside-skinwalker-ranch-a-paranormal-hotbed-of-ufo-research/
+[^54]: Brandon Fugal interview transcript (YouTube, watch?v=31MakhS5OrE), describing ownership from April 2016 to October 2016 and an unexplained experience. https://www.youtube.com/watch?v=31MakhS5OrE
+[^55]: SEOPS, "SEOPS Highlights at the 2024 Small-Satellite Conference," panel of August 6, 2024 naming Jim Royston, Tony Jamison, Erik Bard and Kendall Larsen; describes AThENA "thoroughly tested under the anomaly-rich conditions at Skinwalker Ranch." https://seops.space/news/seops-at-the-2024-small-sat-conference/
+[^56]: PhenomeCon speaker biography for Jim Royston, Engineer CEO, OmniTeq. https://www.phenomecon.net/copy-of-speakers
+[^57]: Uintah County Property Search, public portal. https://apps.uintah.utah.gov/ords/r/ucdev/public-searches/property-search
+[^58]: Uintah County Recorder, subscription document access. https://www.uintah.gov/206/Recorder
+[^59]: Utah Division of Professional Licensing data request, building permits. https://secure.utah.gov/datarequest/buildingpermits/index.html
+[^60]: "Skinwalker Ranch Fans' Emails to Uintah County Reflect Dubious UFO Culture," Expanding Frontiers Research, November 2025. https://www.expandingfrontiersresearch.org/post/skinwalker-ranch-fans-urged-to-email-county-to-oppose-permit
+[^61]: Bigelow Aerospace Advanced Space Studies, "Utah Ranch Investigation Report," April 2010 (DOW-UAP-D174), p. 6 map, base imagery Google Earth dated March 5, 2006. https://uapbrowser.com/en/cases/dow-uap-d174-utah-ranch-investigation-report-april-2010
+[^62]: Copernicus Data Space Ecosystem, Sentinel-2 mission data collections. https://dataspace.copernicus.eu/data-collections/copernicus-sentinel-missions/sentinel-2
+[^63]: European Space Agency, Sentinel-2 facts and figures. https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-2/facts-and-figures
+[^64]: NASA LANCE FIRMS API documentation and free MAP_KEY signup. https://firms.modaps.eosdis.nasa.gov/api/map_key/
+[^65]: U.S. Environmental Protection Agency, ECHO RCRAInfo facility search (echodata.epa.gov), statewide Utah dataset of 4,694 handlers including all 24 Uintah County records, queried December 2026.
+[^66]: U.S. Department of Labor, OSHA IMIS bulk datasets (data.dol.gov), inspection and violation tables, Niels Fugal Sons activity numbers 102098407, 105595565, 303608947, 303610547, 304412083, 309170777, 312405350 and 317412617, queried December 2026.
+[^67]: Utah corporate registry records for Niels Fugal Sons Company LLC; cross-reference with [[Brandon Fugal]] page.

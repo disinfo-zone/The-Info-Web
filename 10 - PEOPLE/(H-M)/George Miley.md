@@ -71,6 +71,16 @@ The DIA's FY2009 review in DOW-UAP-D188 assessed the report without extended com
 
 The DIRD is essentially Miley's own research program restated for a defense audience. Its central claims are that IEC devices are the simplest and cheapest route to fusion, that they can be scaled to energy breakeven and beyond, that the aneutronic p-11B fuel cycle eliminates neutron damage and activation for space use, and that the same devices have near-term non-fusion applications in security inspection and plasma propulsion. By framing IEC within a "threat support" document, the report treats mature IEC technology as a potential aerospace capability that a foreign or commercial actor could field without a large program.[^9]
 
+### 1997 Breakthrough Propulsion Physics workshop
+
+Miley attended the August 1997 NASA workshop at Marshall Space Flight Center, where his affiliation was listed as the University of Illinois, Urbana, and he presented a paper on possible anomalous energy effects in hydrogen/deuterium-loaded solids, the low-energy nuclear reaction (LENR) research for which he was known through his earlier work with James A. Patterson on nickel-film transmutation cells.[^14] The same workshop proceedings cite Miley and Hora's work on "SEL at thin film interfaces" and his RIFEX concept combining surface-electromagnetic-launch and Bose-Einstein condensate ideas.[^15]
+
+### STAIF 2006
+
+Miley presented "Space Propulsion Based on Dipole Assisted IEC System" at STAIF 2006, published in AIP Conference Proceedings volume 813, pages 1240-1247, DOI 10.1063/1.2169307. The paper proposed using the University of Illinois group's inertial electrostatic confinement fusion device as a space propulsion source.[^16] The STAIF breakthrough-propulsion session (AIP 813, pp. 1224-1415) also carried [[Eric Davis]] (two papers), [[James F. Woodward]], [[Paul March]], [[Franklin Felber]], [[Martin Tajmar]], [[Robert M. L. Baker]] (two papers), Nembo Buldrini, Glen A. Robertson, and [[David Froning]].[^17]
+
+Miley's IEC work connects to the [[Advanced Aerospace Threat Identification Program|AAWSAP]] orbit through [[Vincent Teofilo]], who coauthored inertial-electrostatic-confinement thruster papers with him and authored an AAWSAP DIRD on aneutronic fusion propulsion.[^18]
+
 ### Footnotes
 
 [^1]: "George H. Miley," University of Illinois NPRE faculty profile, npre.illinois.edu/people/profile/ghmiley.
@@ -86,3 +96,8 @@ The DIRD is essentially Miley's own research program restated for a defense audi
 [^11]: Miley, G. H., "Life at the Center of the Energy Crisis: A Technologist's Search for a Black Swan," World Scientific, 2013; listed on the University of Illinois NPRE profile, npre.illinois.edu/people/profile/ghmiley.
 [^12]: Miley, G. H., and H. Hora (eds.), "Edward Teller Medal Lectures," World Scientific; listed on the University of Illinois NPRE profile.
 [^13]: "George H. Miley," National Air and Space Museum Wall of Honor profile, airandspace.si.edu/support/wall-of-honor/george-h-miley (D-He3 fusion and space propulsion work; AIAA technical groups).
+[^14]: "NASA Breakthrough Propulsion Physics Workshop Proceedings," NASA Marshall Space Flight Center, August 12-14, 1997 (agenda and participant list). https://archive.org/details/NasaBreakthroughPropulsionPhysicsWorkshopProceedings
+[^15]: Ibid. (discussion of Miley-Patterson cells and cited references).
+[^16]: G. H. Miley, "Space Propulsion Based on Dipole Assisted IEC System," AIP Conference Proceedings 813, 1240 (2006), DOI 10.1063/1.2169307.
+[^17]: AIP Conference Proceedings vol. 813 (STAIF 2006) table of contents. https://pubs.aip.org/aip/acp/vol/813/1
+[^18]: V. Teofilo, "Aneutronic Fusion Propulsion," DIA-08-1011-003, released under PURSUE.

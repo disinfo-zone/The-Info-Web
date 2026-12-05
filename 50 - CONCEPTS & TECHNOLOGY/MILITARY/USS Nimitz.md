@@ -21,11 +21,7 @@ The encounter with the [[Tic Tac]] became a cornerstone case for the [[Advanced 
 
 ### Key Vessels and Personnel
 
-The key vessels involved in the incident were the [[USS Nimitz]] (CVN-68), the lead aircraft carrier of the strike group, and the [[USS Princeton]] (CG-59), the Aegis-class guided missile cruiser that initially tracked the UAP. The key personnel involved were Commander [[Dave Fravor]], the commanding officer of the Black Aces squadron and the lead pilot who engaged the Tic Tac; Lieutenant Commander [[Alex Dietrich]], the pilot of the second F/A-18 involved in the initial encounter; and Lieutenant Chad Underwood, the pilot who captured the ATFLIR video of the Tic Tac.[^1]
-
-- Corrects "Lieutenant Chad Underwood, the pilot who captured the ATFLIR video": Underwood was the weapons systems officer of the second VFA-41 section (with LT [[Page Felini]]), not a pilot, and the video was recorded on that second sortie.
-- Corrects the VFA-41 roster: FASTEAGLE 01 was CDR [[Dave Fravor]] with WSO LT [[Joshua Appezzato]]; FASTEAGLE 02 was [[Alex Dietrich]] with WSO LCDR Jim "Clean" Slaight; the second section was [[Page Felini]] with [[Chad Underwood]].
-- Adds the CVW-11 event summary chronology and the Princeton-side witnesses (Senior Chief Blila, [[Kevin Day]], [[Gary Voorhis]], [[Sean Cahill]], [[Karson Kammerzell]], CO [[James L.T. Smith]], [[Douglas Kurth]] of VMFA-232).
+The key vessels involved in the incident were the [[USS Nimitz]] (CVN-68), the lead aircraft carrier of the strike group, and the [[USS Princeton]] (CG-59), the Aegis-class guided missile cruiser that initially tracked the UAP. The key personnel involved were Commander [[Dave Fravor]], the commanding officer of the Black Aces squadron and the lead pilot who engaged the Tic Tac; Lieutenant Commander [[Alex Dietrich]], the pilot of the second F/A-18 involved in the initial encounter; and weapons systems officer [[Chad Underwood]] of the second VFA-41 section that recorded the ATFLIR video of the Tic Tac.[^1]
 
 ### Corrected witness roster for November 14, 2004
 

@@ -215,7 +215,7 @@ ProPublica's Nonprofit Explorer lists revenue of 9,205,020 dollars for 2010, 5,4
 
 ### Peter Thiel
 
-[[Peter Thiel]], asked by [[Bari Weiss]] in an episode of her *Honestly* podcast, reported by [[Mediaite]] on May 5, 2023, whether he is signed up to be cryonically preserved, answered: "Yes, but ... think of it more as an ideological statement. I don't necessarily expect it to work, but I think it's the sort of thing we're supposed to try to do." Mediaite added, without naming a source, that in 2016 he "was named as one of many tech investors behind the Alcor Life Extension Foundation."[^22] The Form 990 and financial statement text reviewed for this page, covering 2010 to 2022, does not name Thiel as a donor or officer, and the Form 990-PF of the [[Thiel Foundation]] for 2023, which lists 59 grants totaling 4,334,013 dollars, contains no reference to Alcor.[^19][^21][^23]
+[[Peter Thiel]], asked by [[Bari Weiss]] in an episode of her *Honestly* podcast, reported by [[Mediaite]] on May 5, 2023, whether he is signed up to be cryonically preserved, answered: "Yes, but ... think of it more as an ideological statement. I don't necessarily expect it to work, but I think it's the sort of thing we're supposed to try to do." Mediaite added, without naming a source, that in 2016 he "was named as one of many tech investors behind the Alcor Life Extension Foundation."[^22] The Form 990 and financial statement text covering 2010 to 2022 does not name Thiel as a donor or officer, and the Form 990-PF of the [[Thiel Foundation]] for 2023, which lists 59 grants totaling 4,334,013 dollars, contains no reference to Alcor.[^19][^21][^23]
 
 ### Epstein Library References
 

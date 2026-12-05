@@ -17,10 +17,6 @@ Marie Jenkins is a histotechnician whose career spans the [[Armed Forces Institu
 
 In the 2019 Military Medicine paper "The Joint Pathology Center/Vision Center of Excellence Approach to Analyzing Intra-Ocular 'Foreign Bodies'" (184(Supplement_1):565), "H. Marie Jenkins" is listed as a co-author affiliated with the Joint Pathology Center at 606 Stephen Sitter Avenue, Silver Spring, Maryland, placing her inside the JPC Environmental Laboratory Services program that analyzes excised ocular foreign bodies for compositional content.[^2]
 
-- Resolves the identity question flagged on the existing page: the CrossRef record for "Applications of vibrational microspectroscopy to pathology specimens," Vibrational Spectroscopy (February 2002), lists the authors as Victor F. Kalasinsky, "H. Marie Jenkins" and Frank B. Johnson, tying the 2019 "H. Marie Jenkins" JPC byline to the same Division of Chemical Pathology staff cluster documented on the AFIP page.
-- Adds the archived AFIP press photograph caption (October 31, 2002) showing "Marie Jenkins, HT, ASCP, histochemical technologist" working alongside Florabel G. Mullick, Frank Johnson and Victor Kalasinsky at the Hitachi S-3500N scanning electron microscope with ThermoNoran energy dispersive X-ray accessory, confirming her bench role in the environmental pathology laboratory.
-- Confirms continued JPC presence through the 2019 Military Medicine intra-ocular foreign body paper.
-
 ### Identity and Bench Role
 
 The archived AFIP Division of Chemical Pathology page (July 2002) lists "Marie Jenkins - B.S., Histotechnician" as the division's sole listed staff member under chief Frank B. Johnson.[^3] An October 31, 2002 AFIP release on the Department of Environmental and Toxicologic Pathology's assistance to Fort Detrick investigators on the anthrax-letter case carries a staff photograph captioned with "Marie Jenkins, HT, ASCP, histochemical technologist" beside department chair [[Florabel G. Mullick]], [[Frank B. Johnson|Frank Johnson]] and [[Victor F. Kalasinsky]].[^4]

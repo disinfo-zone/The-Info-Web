@@ -78,7 +78,7 @@ relations:
     role: "alleged by Ari Ben-Menashe to have ordered its creation in the fall of 1980"
     fn: 12
 ---
-Menachem Begin (born August 16, 1913 in Brest-Litovsk; died March 9, 1992 in Tel Aviv) led the [[Irgun]] underground before 1948, led the [[Herut]] party in opposition for the first twenty-nine years of the state, and was prime minister of [[Israel]] from the 1977 election until 1983. He shared the 1978 Nobel Peace Prize with [[Anwar Sadat]] "for jointly having negotiated peace between Egypt and Israel in 1978."[^1] The record of his government that bears on this vault consists of the American intelligence and diplomatic documents on the Osirak raid, the House task force's account of the 1980 Israeli arms offers to Iran, the report of the Kahan Commission, and passages in [[Seymour Hersh]]'s and [[Ari Ben-Menashe]]'s books on nuclear targeting, South Africa and Iran.[^2]
+Menachem Begin (born August 16, 1913 in Brest-Litovsk; died March 9, 1992 in Tel Aviv) led the [[Irgun]] underground before 1948, led the [[Herut]] party in opposition for the first twenty-nine years of the state, and was prime minister of [[Israel]] from the 1977 election until 1983. He shared the 1978 Nobel Peace Prize with [[Anwar Sadat]] "for jointly having negotiated peace between Egypt and Israel in 1978."[^1] The parts of his government's record bearing on intelligence and covert operations consist of the American intelligence and diplomatic documents on the Osirak raid, the House task force's account of the 1980 Israeli arms offers to Iran, the report of the Kahan Commission, and passages in [[Seymour Hersh]]'s and [[Ari Ben-Menashe]]'s books on nuclear targeting, South Africa and Iran.[^2]
 
 ### Irgun, Herut and the Labor establishment
 

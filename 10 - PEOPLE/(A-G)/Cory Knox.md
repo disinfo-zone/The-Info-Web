@@ -22,7 +22,7 @@ relations:
 
 ### Background
 
-Capt. Cory Knox served as Intelligence Officer of VMFA-232 aboard USS Princeton in November 2004. LT Col Douglas "Cheeks" Kurth, VMFA-232's commanding officer, was flying an F/A-18C Functional Check Flight when Princeton's radar detected the anomalous aerial vehicle during the Nimitz Carrier Strike Group workup. Knox is named in the leaked unredacted copy of the BAASS "Summary Report on BAASS UAP Analysis Capabilities" (November 23, 2010), published as DOW-UAP-D175.[^1]
+1st Lt. Cory Knox served as Intelligence Officer of VMFA-232 aboard USS Princeton in November 2004. LT Col Douglas "Cheeks" Kurth, VMFA-232's commanding officer, was flying an F/A-18C Functional Check Flight when Princeton's radar detected the anomalous aerial vehicle during the Nimitz Carrier Strike Group workup. Knox is named in the leaked unredacted copy of the BAASS "Summary Report on BAASS UAP Analysis Capabilities" (November 23, 2010), published as DOW-UAP-D175.[^1]
 
 ### The November 14, 2004 account
 
@@ -30,15 +30,11 @@ Kurth's section launched from USS Nimitz at approximately 1030L for the Function
 
 The Kurth/Princeton account is the report's second, independent witness stream alongside the Fravor/Underwood VFA-41 narrative, and it differs in detail on the object's shape and motion.[^1]
 
-- Corrects rank: the leaked D175 identifies him as "1stLt Cory Knox" at the time of the incident and "now Capt. Knox" when BAASS questioned him for the November 2010 report; the existing page presents him as a captain during the event.
-- Adds the report's note that, based on his position in CVIC, he "was not involved in any further discussions concerning the AA V."
-- Records that no public post-2004 record for Knox was found (dead end; see run _NOTES.md).
-
 ### Rank and the November 14, 2004 account
 
 The leaked unredacted BAASS report records that after [[Douglas Kurth|Lt. Col Douglas "Cheeks" Kurth]] recovered aboard USS Nimitz at approximately 1200L on November 14, 2004, he "reported to the Carrier Intelligence Center (CVIC) and was asked by his Intelligence Officer, 1stLt Cory Knox, if he saw the 'supersonic Tic Tac'?" The report adds that BAASS "questioned now Capt. Knox to determine if he had any further information but based on his position in CVIC at the time he was not involved in any further discussions concerning the AA V."[^2]
 
-Knox thus held a junior grade (first lieutenant) as the VMFA-232 intelligence officer embarked with the squadron's air wing on USS Princeton in November 2004, and had reached captain by the time of the 2010 report.[^2]
+Knox thus held a junior grade (first lieutenant) as the VMFA-232 intelligence officer embarked with the squadron's air wing on USS Princeton in November 2004, and had reached captain by the time of the 2010 report. No public post-2004 record for Knox has been found.[^2]
 
 ### Footnotes
 

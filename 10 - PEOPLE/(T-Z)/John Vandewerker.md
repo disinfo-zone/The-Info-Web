@@ -18,7 +18,7 @@ John Vandewerker was a former CIA officer who once employed [[Richard Wilker]] a
 
 Vandewerker said he knew Lister and Wilker were involved in some business activity in El Salvador. "It was kind of touchy... as far as getting out of the country and all that kind of stuff." He did not elaborate. Coincidentally, Vandewerker's name was found in the notebooks of investigative reporter [[Danny Casolaro]] after his death, in connection with the goings-on at the [[Cabazon Indian Reservation]].[^1]
 
-[[Peter Zokosky]] told FBI agents in 1992 that those present at the September 10, 1981 night-vision demonstration for the Cabazon venture included a "Mr. VANDERWORKER," and that [[Jimmy Hughes|Jim Hughes]] acted as interpreter for three Spanish-speaking males described as the customers. The records found do not establish whether he is John Vandewerker. The demonstration is described on the [[Cabazon Indian Casino]] page.[^2]
+[[Peter Zokosky]] told FBI agents in 1992 that those present at the September 10, 1981 night-vision demonstration for the Cabazon venture included a "Mr. VANDERWORKER," and that [[Jimmy Hughes|Jim Hughes]] acted as interpreter for three Spanish-speaking males described as the customers. The records found do not establish whether he is John Vandewerker. The demonstration is described on [[Cabazon Indian Casino]].[^2]
 
 Vandewerker also confirmed to journalist Nick Schou that Ronald Lister and [[William Nelson]] knew each other. When Lister was running to Fluor Corporation's headquarters in 1982 and 1983, it was Nelson - the CIA's former deputy director of operations - with whom he was meeting.[^3]
 

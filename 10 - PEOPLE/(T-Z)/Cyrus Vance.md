@@ -211,10 +211,6 @@ Among the witnesses was [[Edward Korry]], the former ambassador to [[Chile]]. Ko
 
 The Office of the Historian records that Carter appointed Vance on January 21, 1977, that he entered the office on January 23, and that his appointment terminated on April 28, 1980.[^1] He emphasized negotiation over military confrontation. Over the following two years Vance helped negotiate the [[Panama Canal Treaty]], an Israel-Egypt peace treaty, the restoration of full diplomatic relations with China and a settlement in [[Zimbabwe]].[^1] His resignation letter lists, among the administration's achievements, the Panama Canal Treaty, the Camp David Accords, the Egyptian-Israeli peace treaty, normalization with China, the [[SALT II]] negotiations and the Zimbabwe settlement.[^18]
 
-### Drill bit export, 1978" in chronological order. The live page does not mention Dresser. Footnote D1.
-
-Insert-ready section:
-
 ### Drill bit export, 1978
 
 On August 17, 1978 Cyrus Vance met representatives of the National Conference on Soviet Jewry at the Department of State. [[Eugene Gold]], the conference's chairman, questioned "whether enough spade work had been done before the Dresser (drill bit) plant decision had been taken," and Vance told him that the letter authorizing [[Dresser Industries]] to sell the equipment to the Soviets had already been transmitted. When [[Yehuda Hellman]] later asked whether trade might be a better carrot in dealings with the Soviets, Vance replied, according to the memorandum of conversation drafted the next day, that "the problem was that other countries had the same carrot. In the case of the Dresser license, for example, some thought that Dresser was the sole source of (drill bit) technology, but that was simply not true. Others could sell this (drill bit) technology to the Soviets as well."[^19]

@@ -94,7 +94,7 @@ Jones presented a talk on exopolitics in [[Hawaii]] in June 2006.[^14] He founde
 
 ### Series 4 and 6 container titles
 
-The finding aid lists Series 4 (Human Potential Foundation, with subseries for Pell, the Foundation Board, Grants and Funding, Projects and Events) and Series 6 ("Special Assistant to Senator Claiborne Pell," with Legislation, Symposium on Consciousness and Survival 1985, Soviet-American Relations, Paranormal Aide, Reports and organizations, Unidentified Flying Objects, Speeches and Subject Files subseries). Among the titles are "Uri Geller Scandal" files, "Soviet Psychotronics correspondence and memos," "National Science Foundation: [[Andrija Puharich]] reports and correspondence," "Howard J. Hoffman Government Liaison Project" and "A Model of Government Preparation for ET Contact and Cooperation" by Jones; the full title lists are on the pages for Human Potential Foundation and Claiborne Pell.[^16]
+The finding aid lists Series 4 (Human Potential Foundation, with subseries for Pell, the Foundation Board, Grants and Funding, Projects and Events) and Series 6 ("Special Assistant to Senator Claiborne Pell," with Legislation, Symposium on Consciousness and Survival 1985, Soviet-American Relations, Paranormal Aide, Reports and organizations, Unidentified Flying Objects, Speeches and Subject Files subseries). Among the titles are "Uri Geller Scandal" files, "Soviet Psychotronics correspondence and memos," "National Science Foundation: [[Andrija Puharich]] reports and correspondence," "Howard J. Hoffman Government Liaison Project" and "A Model of Government Preparation for ET Contact and Cooperation" by Jones; the full title lists are on [[Human Potential Foundation]] and [[Claiborne Pell]].[^16]
 
 ### Footnotes
 

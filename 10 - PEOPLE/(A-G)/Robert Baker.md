@@ -77,6 +77,12 @@ D140 surveys fourteen proposed laboratory HFGW generators and ten proposed detec
 
 In parallel with HFGW work, Baker and dermatologist Lawrence S. Moy developed Electrolift, a non-invasive electronic facelift device, presenting "Nano-mechanism HFGW delivery systems for dermatological applications" at the NanoBio 2006 congress and filing US provisional patent 61/688,663 ("Electrical Muscle and Skin Treatment Apparatus") with Moy in May 2012. Baker's publications after 2010 include a 2011 Journal of Modern Physics paper with Woods, Fangyu Li, Stephenson, Davis, and [[Andrew Beckwith]] on measuring high-frequency relic gravitational waves; keynote addresses on HFGW global communications (ICTA 2011, with Bonnie S. Baker); a 2016 Journal of Applied Mathematics and Physics paper on HFGWs and the first encounter with intelligent extraterrestrial beings; and muon lifetime-decay studies of "the speed of time" in the Journal of Space Science and Technology. His autobiography "In the Beginning" is dated September 25, 2022, and he continued to publish on his "Rollout Theory" of the universe and the cosmic gravitational-wave background.[^3][^30][^31]
 
+### STAIF 2006 gravitational wave papers
+
+Baker presented "Piezoelectric-Crystal-Resonator High-Frequency Gravitational Wave Generation and Synchronization" at STAIF 2006, published in AIP Conference Proceedings volume 813, pages 1280-1292, DOI 10.1063/1.2169312.[^32] In the same volume he presented "Ultra-High-Intensity Lasers for Gravitational Wave Generation and Detection" under the name "R. Baker," pages 1352-1361, DOI 10.1063/1.2169320.[^33]
+
+The two papers continue the high-frequency gravitational wave research program for which Baker authored the AAWSAP DIRD released under PURSUE. The STAIF 2006 session ran as a contiguous block of breakthrough-propulsion papers from pages 1224 to 1415, placing Baker's work alongside the [[Breakthrough Propulsion Physics Project]] orbit's vacuum-field, Woodward-effect, antigravity, and IEC-propulsion papers.[^34]
+
 ### Footnotes
 
 [^1]: Baker, Robert M. L. Jr., "Curriculum Vitae," drrobertbaker.com, June 2, 2021. http://www.drrobertbaker.com/cv.htm
@@ -107,6 +113,9 @@ In parallel with HFGW work, Baker and dermatologist Lawrence S. Moy developed El
 [^26]: Baker, "High-Frequency Gravitational Wave Communications Study (GravCom)," TSC-TR-09-1, Transportation Sciences Corporation, August 2009 and January 24, 2010 revisions. http://www.gravwave.com/docs/com%20study%20composite%20.pdf
 [^27]: Defense Intelligence Agency, "Review of Advanced Aerospace Contract Deliverables," INFO MEMO U-429-09/DWO, October 30, 2009, Enclosure 1 author table ("Gravity Wave Communication ... MP Person 77 Gravwave"), DOW-UAP-D188. https://www.war.gov/UFO/
 [^28]: George Knapp, published AAWSAP DIRD author list (via Parabunk reproduction, July 30, 2018): "Gravity Wave Communication ... Robert Baker ... GravWave," entry 9 of 37. http://parabunk.blogspot.com/2018/07/aawsap-dirds.html
-[^29]: Stephenson, Gary V., "Gary V. Stephenson" draft page, collaborators lane (acknowledgment analysis of D140). TEMP/RESEARCH draft.
+[^29]: Defense Intelligence Agency, "High-Frequency Gravitational Wave Communications," DIA-08-1004-005, April 6, 2010, acknowledgments (Gary V. Stephenson papers credited as crucial to the study). PURSUE release DOW-UAP-D140. https://www.war.gov/UFO/
 [^30]: Baker and Moy, US Provisional Patent Application 61/688,663, "Electrical Muscle and Skin Treatment Apparatus," filed May 19, 2012; Moy-Baker Electrolift NanoBio 2006 paper (bibliography). http://www.drrobertbaker.com/docs/Moy-Baker-Electrolift%20NanoBio%202006.pdf
 [^31]: Woods, R. C., Li, F., Stephenson, G. V., Davis, E. W., and Beckwith, A. W., "A new theoretical technique for the measurement of high frequency relic gravitational waves," Journal of Modern Physics 2, No. 6, pp. 498-518 (2011). http://www.gravwave.com/docs/Theoretical%20technique%20for%20the%20measurement%20of%20HFGWs%20V3.pdf ; Baker and Baker, "Application of High-Frequency Gravitational Waves to the Cataclysmic Event of Our First Encounter with Intelligent Extraterrestrial Beings," Journal of Applied Mathematics and Physics 4, No. 1 (2016).
+[^32]: R. M. L. Baker, "Piezoelectric-Crystal-Resonator High-Frequency Gravitational Wave Generation and Synchronization," AIP Conference Proceedings 813, 1280 (2006), DOI 10.1063/1.2169312.
+[^33]: R. Baker, "Ultra-High-Intensity Lasers for Gravitational Wave Generation and Detection," AIP Conference Proceedings 813, 1352 (2006), DOI 10.1063/1.2169320.
+[^34]: AIP Conference Proceedings vol. 813 (STAIF 2006) table of contents. https://pubs.aip.org/aip/acp/vol/813/1

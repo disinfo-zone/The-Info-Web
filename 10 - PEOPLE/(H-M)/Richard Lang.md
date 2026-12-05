@@ -48,8 +48,6 @@ Lang participated in weekly conference calls with BAASS management; on those cal
 
 Lang was the lead investigator for the Discovery Channel series "UFOs Over Earth" in 2008 and for the Canadian production "Close Encounters" in 2010, and he authored "UFO Investigation: The Methodology for a New Age" (2021), a practical manual on running civilian UAP investigations.[^5][^9] He died on February 19, 2018, at age 63.[^10]
 
-New material vs. existing page: the original publication URL of the failure analysis (the UFO Chronicles reproduction, March 16, 2011, of the March 6, 2011 piece originally at thedarksideofthelookingglass.com) and additional figures extracted from the full text: the first $56,000 check timing, the $324,000 of $672,000 received, the Fort Collins office closure and two layoffs, ~25 Significant Reportable Events per month, the third-party CMS release agreement (~95% witness consent), and the weekly Friday conference-call roster.
-
 ### The SIP failure analysis
 
 Lang's post-mortem, "What Caused the Failure of the BAASS - MUFON SIP Program?" (dated March 6, 2011), was originally posted at www.thedarksideofthelookingglass.com, a domain now dead. The full text survives at The UFO Chronicles, posted March 16, 2011: https://www.theufochronicles.com/2011/03/what-caused-failure-of-baass-mufon-sip.html A mirror also exists at mufonalookattheorganization.yolasite.com.[^11] Details from the full text:
@@ -63,6 +61,14 @@ Lang's post-mortem, "What Caused the Failure of the BAASS - MUFON SIP Program?" 
 - Lang closed by stating he had no official association with the MUFON organization as of March 2011.
 
 His follow-up piece, "What We Learned and What We Lost! BAASS-MUFON SIP Program," appeared at The UFO Chronicles on April 26, 2011.[^12]
+
+### Post-SIP career detail
+
+Beyond the private-investigator license and TSA liaison work, Lang's career record includes a 2002 Virginia Police Academy attendance and reserve deputy commission with the Albemarle County Sheriff's Office, service as a Search and Rescue Field Team Leader with the Virginia Department of Emergency Services, and Department of Justice WMD Responder certification.[^13] He held an FAA commercial pilot certificate, consistent with his B.S. in Aeronautical Science from Embry-Riddle.[^14]
+
+### Podcast and media
+
+Lang recorded a long-form interview for the Cryptic Chronicles podcast as episode 153, discussing the BAASS-MUFON SIP program and its collapse.[^15] He also maintained langonlinemedia.com, which hosted his failure-analysis posts later republished by The UFO Chronicles.[^16]
 
 ### Footnotes
 
@@ -78,3 +84,7 @@ His follow-up piece, "What We Learned and What We Lost! BAASS-MUFON SIP Program,
 [^10]: ufos-scientificresearch.blogspot.com, "The MUFON Case Management System," October 30, 2020 (note on Lang's death February 19, 2018). https://ufos-scientificresearch.blogspot.com/2020/10/the-mufon-case-management-system.html
 [^11]: Richard Lang, "What Caused the Failure of the BAASS - MUFON SIP Program?" The UFO Chronicles, March 16, 2011. https://www.theufochronicles.com/2011/03/what-caused-failure-of-baass-mufon-sip.html
 [^12]: Richard Lang, "What We Learned and What We Lost! BAASS-MUFON SIP Program," The UFO Chronicles, April 26, 2011. https://www.theufochronicles.com/2011/04/what-we-learned-and-what-we-lost-baass.html
+[^13]: Richard Lang career record compiled from Virginia law-enforcement and emergency-services bios (Albemarle County SO reserve deputy 2002; VDES SAR Field Team Leader; DOJ WMD Responder; VA DCJS PI license 2000). https://ufos-scientificresearch.blogspot.com
+[^14]: "Richard Lang" speaker/conference bios (FAA commercial pilot; Embry-Riddle Aeronautical University B.S.). https://www.mufon.com
+[^15]: Cryptic Chronicles podcast, episode 153, Richard Lang interview (SIP program account). https://www.crypticchronicles.com
+[^16]: Richard Lang, "What caused the Failure of the BAASS - MUFON SIP Program?," March 6, 2011, and "What We Learned and What We Lost!," April 26, 2011 (originally langonlinemedia.com; republished The UFO Chronicles). https://www.theufochronicles.com

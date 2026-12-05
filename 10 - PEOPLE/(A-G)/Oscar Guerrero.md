@@ -14,7 +14,7 @@ Guerrero saw the photographs and proposed publishing them for a fee. He first ap
 
 [[Nicholas Davies]], a London *[[Daily Mirror]]* foreign editor and Israeli agent, stalled Guerrero by telling him the newspaper needed an expert to check his claims. Guerrero had already struck a deal with *The [[The Sunday Times|Sunday Times]]* to publish Vanunu's story and photographs, with Vanunu receiving a £250,000 advance on a book and Guerrero receiving a 10% cut. Guerrero approached the *Mirror* because he believed he was being cut out of *The Sunday Times* deal.[^1]
 
-A hotel register at the [[Eccleston Hotel]] in London recorded a Cheryl Hanin as a guest just before Guerrero checked in. [[Peter Hounam]] of the Sunday Times found the entry while tracing the woman who had lured Mordecai Vanunu from London. The form gave a Florida family address and the nationality "USA."[^2] She is profiled on the page for [[Cindy Hanin Bentov]].
+A hotel register at the [[Eccleston Hotel]] in London recorded a Cheryl Hanin as a guest just before Guerrero checked in. [[Peter Hounam]] of the Sunday Times found the entry while tracing the woman who had lured Mordecai Vanunu from London. The form gave a Florida family address and the nationality "USA."[^2] She is profiled on [[Cindy Hanin Bentov]].
 
 ### Footnotes
 

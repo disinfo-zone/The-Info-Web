@@ -44,7 +44,7 @@ The Indio police arrested Nichols in January 1985 on charges of soliciting murde
 
 A Federal Bureau of Investigation memorandum from the Los Angeles office, dated November 5, 1986 and captioned "Crime on Indian Reservation - Gambling," states that "John Phillip Nichols, his wife and three sons, were hired as the management personnel by the Cabazon Band." It states that Nichols was arrested by the Indio Police Department in January 1985 "on a murder charge for which he was convicted," that his wife had since died, and that the bingo and gambling parlor continued to operate in Indio, managed by a person whose name is redacted in the released copy.[^9]
 
-A July 19, 1983 airtel from the Los Angeles office to the Director, captioned "PAN AMERICAN MANAGEMENT INC." and cross-referenced to Tampa file 183A-1010, is a synopsis of Los Angeles Division activity on bingo and card parlors on Indian reservations. It includes the Cabazon card parlor and the account of a loan repayment set out on the John Paul Nichols page.[^11]
+A July 19, 1983 airtel from the Los Angeles office to the Director, captioned "PAN AMERICAN MANAGEMENT INC." and cross-referenced to Tampa file 183A-1010, is a synopsis of Los Angeles Division activity on bingo and card parlors on Indian reservations. It includes the Cabazon card parlor and the account of a loan repayment set out on [[John Paul Nichols]].[^11]
 
 ### The Alvarez Murders
 

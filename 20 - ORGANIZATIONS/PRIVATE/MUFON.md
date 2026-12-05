@@ -147,8 +147,6 @@ Outside researchers quantified the data flow. Keith Basterfield's spreadsheet of
 
 John F. Schuessler (1933-2026) was a McDonnell Aircraft and Boeing aerospace engineer who worked on the Mercury, Gemini, Skylab, Apollo-Soyuz, Space Shuttle, and International Space Station programs and managed the [[NASA]] Neutral Buoyancy Laboratory project, receiving the NASA Public Service Medal in 1997. He co-founded MUFON in 1969, served as International Director from 2000 to 2006, administered the Medical Committee, and authored more than 100 technical papers and book chapters for MUFON publications. His self-published "The Cash-Landrum UFO Incident" (1998) documented the December 29, 1980 Texas encounter he investigated. He died at his home in Denver on July 11, 2026, aged 93; his obituary states that after retiring from Boeing he became MUFON's International Director and later served as a contractor for Bigelow Aerospace.[^14][^21]
 
-New versus the existing page: (1) the MUFON Journal archive gap - all public copies end at December 2008 (N488), and the SIP-period issues (April 2009-February 2010) are not publicly archived; (2) the Brazil director succession - [[Ademar Gevaerd]] (director from 1993, deceased December 9, 2022) succeeded by [[Thiago Luiz Ticchetti]] (announced January 2021, listed on mufon.com); (3) the ufos-scientificresearch.blogspot.com survey documenting Journal contents for the SIP period.
-
 ### Journal archive gap, 2009-2012
 
 The free public MUFON Journal archive ends at issue N488 (December 2008). The Black Vault/MUFON "MUFON Archive" release on archive.org covers Skylook and the MUFON UFO Journal for 1967-2008 only (485 issues, CC BY-NC-ND), and IAPSOP mirrors the same range. MUFON's Project Aquarius "Historical Journal Collection" advertises every issue since 1967 through the present "except 2011 & 2012 for now," but access requires a paid membership library card. The SIP-period Journal - the issues carrying Carrion's STAR Team Impact Project announcement (April 2009), the monthly SIP case summaries, and Lang's "Bonus SIP Report" (January 2010, pp. 10, 22) - is therefore not publicly available; the surviving public documentation is the ufos-scientificresearch.blogspot.com review, which compiled 69 STAR team reports from Journal issues April 2009-February 2010 cross-checked against the CMS.[^29][^30][^31]
@@ -156,6 +154,14 @@ The free public MUFON Journal archive ends at issue N488 (December 2008). The Bl
 ### Brazil director succession
 
 MUFON's Brazil directorship passed from [[Ademar Gevaerd]] - director from 1993 per Revista UFO, styled "National Director Emeritus" in MUFON's December 2022 obituary - to [[Thiago Luiz Ticchetti]]. Ticchetti was named national assistant director in September 2017, joined MUFON officially in 2018 as a STAR Team member, was announced National Director by MUFON France on January 30, 2021, and appears on the live mufon.com chapter directory as Brazil's National Director.[^32][^33][^34]
+
+### Trademark and corporate filings
+
+USPTO records show MUFON trademark activity under serial numbers 88309063, filed for the organization's online database, and 50115483, filed September 17, 2026; the 2026 filing lists a Cincinnati, Ohio address rather than the organization's long-standing Fort Collins, Colorado base, suggesting either a relocation or a new filing entity.[^35] Corporate filings reported for MUFON include a Texas nonprofit charter (charter number 379001, dated April 9, 1976) with registered agents Thomas P. Deuley (Texas) and John F. Schuessler (Colorado); the Texas charter date predates MUFON's commonly cited 1969 Colorado founding and likely reflects a later domestic registration or a related entity, unresolved.[^36]
+
+### Romanek threat
+
+In December 2009, shortly after the [[Advanced Aerospace Threat Identification Program|AATIP]]-era publicity around his claims, Stan Romanek threatened legal action against MUFON according to ufology-community reporting; no docketed case was found.[^37]
 
 ### Footnotes
 
@@ -193,3 +199,6 @@ MUFON's Brazil directorship passed from [[Ademar Gevaerd]] - director from 1993 
 [^32]: "Thiago Ticchetti nouveau directeur MUFON Brésil," MUFON France, January 30, 2021. https://www.mufonfrance.fr/post/thiago-ticchetti-nouveau-directeur-mufon-br%C3%A9sil
 [^33]: "Find a Chapter - MUFON," mufon.com (Thiago Luiz Ticchetti, National Director, Brazil). https://mufon.com/find-a-chapter/
 [^34]: "A.J. GEVAERD, FAMED BRAZILIAN UFO RESEARCHER, HAS PASSED," MUFON, December 9, 2022 (National Director Emeritus). https://mufon.com/2022/12/09/a-j-gevaerd-famed-brazilian-ufo-researcher-has-passed/
+[^35]: USPTO TESS trademark records, MUFON serials 88309063 and 50115483.
+[^36]: Texas Secretary of State nonprofit records and registered-agent filings, as reported in ufology-community compilations; primary SOS pull pending.
+[^37]: ghosttheory.com / Carrion blog reporting, December 2009 (unverified; no court filing located).

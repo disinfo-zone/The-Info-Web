@@ -161,6 +161,18 @@ The April 2010 Utah Ranch Investigation Report lists the four-person task force 
 
 The July 2009 Ten Month Report states that "the trip involved two BAASS Program Managers" for the South Team deployment to Brazil, which "established a high level rapport" with leaders of five Brazilian ufology circles.[^37] The November 2009 monthly report continues the Utah Ranch investigation line that the April 2010 report formalizes, including witness re-interviews and follow-up deployments at Fort Duchesne.[^38]
 
+### Bigelow Aerospace ECLSS
+
+After BAASS wound down, Kelleher moved to Bigelow Aerospace as Vice President and Chief Scientist for Environmental Control and Life Support Systems (ECLSS), serving from January 2013 to March 2020 per his LinkedIn record.[^39] The ECLSS portfolio covered closed-environment life-support technology for expandable space habitats, the same corporate family that ran BAASS and the [[National Institute for Discovery Science]] programs he had earlier administered.[^40]
+
+### Bigelow Podcast
+
+Kelleher appeared on the Bigelow Podcast, episode 6, aired September 8, 2026, alongside Robert Bigelow, [[Jacques Vallee]] and George Knapp.[^41] The episode returned to the BAASS-AAWSAP period and the Skinwalker Ranch research lineage.
+
+### UK MoD liaison
+
+During the 2009 BAASS-MUFON SIP window, ex-UK MoD official Nick Pope recorded that his two main BAASS contacts were Colm Kelleher "on policy" and Paul Jantzen on specific issues, with discussions centered on the MoD UFO files being declassified from May 2008.[^42] This places Kelleher, not just Bigelow or Puthoff, at the interface between BAASS and foreign-government UFO-file releases.
+
 ### Footnotes
 
 [^1]: To The Stars Academy of Arts & Science, Form 253G2 offering circular, September 29, 2017, biography of Dr. Colm Kelleher and advisory board list. EDGAR accession 0001144204-17-050693. https://www.sec.gov/Archives/edgar/data/1710274/000114420417050693/
@@ -201,3 +213,7 @@ The July 2009 Ten Month Report states that "the trip involved two BAASS Program 
 [^36]: Bigelow Aerospace Advanced Space Studies, "Utah Ranch Investigation Report," April 2010 (PURSUE release DOW-UAP-D174), task force roster and interview summary. https://www.war.gov/UFO/search/dird/
 [^37]: Bigelow Aerospace Advanced Space Studies, "Ten Month Report," July 30, 2009 (PURSUE release DOW-UAP-D172), section 2C.9 Project Colares/Brazil, South Team description. https://www.war.gov/UFO/search/dird/
 [^38]: Bigelow Aerospace Advanced Space Studies, "Monthly Report," November 2009 (PURSUE release DOW-UAP-D173), Utah Ranch investigation progress section. https://www.war.gov/UFO/search/dird/
+[^39]: Colm Kelleher LinkedIn profile (Bigelow Aerospace VP/Chief Scientist ECLSS Jan 2013-Mar 2020; BAASS deputy administrator 2008-2012). https://linkedin.com/in/colm-kelleher
+[^40]: "Skinwalkers at the Pentagon" author biography and Bigelow Podcast guest notes. https://www.penguinrandomhouse.com
+[^41]: Bigelow Podcast, episode 6, September 8, 2026 (Robert Bigelow, Jacques Vallee, George Knapp, Colm Kelleher). https://bigelowpodcast.com
+[^42]: Nick Pope comment, April 2020, quoted in "Continua a investigação sobre a ação do Pentágono junto a ufólogos sul americanos," ufo.com.br (BAASS 2009 contacts: Kelleher policy, Paul Jantzen specific issues; MoD UFO file declassification from May 2008). https://ufo.com.br/continua-a-investigacao-sobre-a-acao-do-pentagono-junto-a-ufologos-sul-americanos/

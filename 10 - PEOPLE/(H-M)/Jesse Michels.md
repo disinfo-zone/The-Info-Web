@@ -48,6 +48,6 @@ No channel sponsor list, production company, Form D, 501(c) return or lobbying f
 
 [^1]: Federal Election Commission, OpenFEC schedule A, contributor "Michels, Jesse," sub_id 4042520221472578192 (Blake Masters for Senate, Form 3, receipt type 15E) and 4011120231685948941 (WinRed, Form 3X, receipt type 24T), both March 30, 2022; ActBlue records 4010420212002882486, 4012120212128555907, 4012120212112481546 and 4020620251156252171. https://api.open.fec.gov/v1/schedules/schedule_a/?contributor_name=MICHELS%2C%20JESSE ; images https://docquery.fec.gov/cgi-bin/fecimg/?202204159496855525 and https://docquery.fec.gov/cgi-bin/fecimg/?202212159563803397 (retrieved October 3, 2026).
 [^2]: Infinite Loops podcast, "Jesse Michels, American Alchemy (EP.145)," February 2, 2023. https://www.infiniteloopspodcast.com/jesse-michels-american-alchemy-ep145/
-[^3]: Vault pages [[Blake Masters]] and [[Peter Thiel]] (positions and Thiel funding of the 2022 Arizona race, each citing its own sources).
+[^3]: [[Blake Masters]] and [[Peter Thiel]] (positions and Thiel funding of the 2022 Arizona race, each citing its own sources).
 [^4]: Skywatcher, "Media." https://skywatcher.ai/media (retrieved October 3, 2026).
 [^5]: SEC EDGAR full-text search "Jesse Michels," "American Alchemy," forms D, October 3, 2026; Senate Lobbying Disclosure Act database client search, October 3, 2026.

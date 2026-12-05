@@ -7,7 +7,7 @@ tags:
   - Gladio
   - Politics
   - Media
-summary: "Silvio Berlusconi was an Italian media magnate and politician who served as Prime Minister of Italy three times (1994-1995, 2001-2006, 2008-2011); he appears in this vault primarily as a member of the P2 masonic lodge exposed by Italian authorities in 1981, through which he was connected to the Gladio network and the strategy of tension, and as a figure whose political rise intersected with the Italian intelligence and organized crime dimensions of the broader vault topics."
+summary: "Silvio Berlusconi was an Italian media magnate and three-time Prime Minister (1994-1995, 2001-2006, 2008-2011) and a member of the P2 masonic lodge connected to Gladio and the strategy of tension."
 created: 2026-05-15
 updated: 2026-05-15
 born: 1936-09-29
@@ -18,7 +18,7 @@ Silvio Berlusconi was born September 29, 1936, in Milan, [[Italy]], and died Jun
 
 ### P2 Membership
 
-Berlusconi's most direct connection to this vault's subject matter is his membership in the [[P2]] (Propaganda Due) masonic lodge exposed by Italian police in 1981. The P2 membership list recovered from [[Licio Gelli]]'s villa in Arezzo contained Berlusconi's name, identifying him as member number 1816. P2 was not a conventional [[Freemason|masonic]] lodge but a secret society within Italian Freemasonry that Gelli used to build a shadow network encompassing military officers, intelligence officials, politicians, bankers, and media figures committed to preventing a communist electoral victory and, in the view of parliamentary investigators, to establishing an authoritarian "State within the State."
+Berlusconi's most direct connection to the documented subject matter is his membership in the [[P2]] (Propaganda Due) masonic lodge exposed by Italian police in 1981. The P2 membership list recovered from [[Licio Gelli]]'s villa in Arezzo contained Berlusconi's name, identifying him as member number 1816. P2 was not a conventional [[Freemason|masonic]] lodge but a secret society within Italian Freemasonry that Gelli used to build a shadow network encompassing military officers, intelligence officials, politicians, bankers, and media figures committed to preventing a communist electoral victory and, in the view of parliamentary investigators, to establishing an authoritarian "State within the State."
 
 The P2 membership's composition - including the heads of all three Italian intelligence services ([[SID]], [[Sismi]], [[Sisde]]), senior military figures, the chiefs of the financial police and Carabinieri, and prominent politicians and bankers - meant that Berlusconi was enrolled in the same organization as [[Gladio]]-connected figures, the bankers involved in the [[Banco Ambrosiano]] collapse, and the military figures implicated in the strategy of tension bombings of the 1970s-1980s.[^2]
 

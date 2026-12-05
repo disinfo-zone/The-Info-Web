@@ -113,7 +113,7 @@ The government and defense claims in *A Voice From Beyond* are Roller's own, sta
 
 ### Death
 
-The Psi Encyclopedia gives Roller's death as 2004, at age 89.[^3] The [[Parapsychological Association]] administers a Gilbert Roller Fund, established by a donation, which supports field investigation of macroscopic psychokinesis in sitter groups, séances and poltergeist activity; its first listed awards are for 2009, and its 2013 and 2014 grants went to the Felix Experimental Group and a sitter group in Argentina. The association's page does not name the donor, and the records found do not establish whether the fund's Gilbert Roller is the man of this page.[^19]
+The Psi Encyclopedia gives Roller's death as 2004, at age 89.[^3] The [[Parapsychological Association]] administers a Gilbert Roller Fund, established by a donation, which supports field investigation of macroscopic psychokinesis in sitter groups, séances and poltergeist activity; its first listed awards are for 2009, and its 2013 and 2014 grants went to the Felix Experimental Group and a sitter group in Argentina. The association's page does not name the donor, and the records found do not establish whether the fund's Gilbert Roller is the same man.[^19]
 
 ### Footnotes
 

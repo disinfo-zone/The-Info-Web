@@ -24,7 +24,7 @@ updated: 2026-10-15
 location: "Beirut, Lebanon"
 ---
 
-Beirut is the capital of [[Lebanon]].[^1] The events on this page run from 1954 to 1991. In that period the city housed the [[Central Intelligence Agency]] station that handled Lebanese affairs, served as the meeting ground of British, American, Israeli and Palestinian services, and was the place where Americans were seized and held and where bombs killed Americans in 1983 and 1984.
+Beirut is the capital of [[Lebanon]].[^1] The events covered here run from 1954 to 1991. In that period the city housed the [[Central Intelligence Agency]] station that handled Lebanese affairs, served as the meeting ground of British, American, Israeli and Palestinian services, and was the place where Americans were seized and held and where bombs killed Americans in 1983 and 1984.
 
 ### Philby and the 1963 Departure
 

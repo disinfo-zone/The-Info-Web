@@ -27,8 +27,6 @@ The [[Vision Center of Excellence]], a DoD-VA partnership for vision research, r
 
 WRNMMC's Public Health department encompasses the Preventive Medicine Service, Occupational Medicine, Radiation Safety, Environmental Health and Industrial Hygiene functions, and hosts the military's Tri-Service Occupational and Environmental Medicine residency program in partnership with the [[Uniformed Services University of the Health Sciences]].[^7] The center's environmental medicine chain connects to the Army preventive medicine lineage running from the World War II-era Army Industrial Hygiene Laboratory through the Armed Forces Environmental Health Agency (AEHA, 1960) and the U.S. Army Center for Health Promotion and Preventive Medicine (USACHPPM, 1994) to the U.S. Army Public Health Center (USAPHC, 2015), all at [[Aberdeen Proving Ground]], Maryland.[^8] During the [[Gulf War]] and post-9/11 conflicts, this chain coordinated depleted uranium surveillance and embedded-fragment programs whose tissue and fragment analysis was performed at AFIP and then the JPC.[^9]
 
-New material not on the live page: the Joint Task Force CapMed establishment chronology (September 14, 2007 through full operational capability September 30, 2008), the November 10, 2011 Panetta dedication, the 2013 transition from JTF CapMed to the DHA National Capital Region Medical Directorate, current command leadership (Capt. Lanny Littlejohn, September 2026; Capt. Melissa Austin before him), the National Intrepid Center of Excellence's pre-opening establishment as a WRNMMC directorate on June 24, 2010, the Vision Center of Excellence headquarters ribbon-cutting in February 2012, the Walter Reed Inpatient Operations Squadron of the Andrews Medical Group, the naming of USNS Bethesda (T-EMS-1), and two new spin-off pages for the predecessor institutions, [[Walter Reed Army Medical Center]] and [[National Naval Medical Center]]. Suggested insertion point: immediately after the opening paragraph, before "### Pathology and Specimen Functions."
-
 ### Formation: JTF CapMed and BRAC 2005
 
 The realignment that produced WRNMMC ran through Joint Task Force CapMed (JTF National Capital Region Medical). Deputy Secretary of Defense Gordon England approved establishment of the task force on September 14, 2007, charging RADM John M. Mateczun, MC, USN, as commander to execute the BRAC plans that would close [[Walter Reed Army Medical Center]] and transfer its tertiary-care functions to the [[National Naval Medical Center]] Bethesda campus. The task force reached initial operating capability October 1, 2007 and full operational capability September 30, 2008, executing BRAC business plans 169 and 173E and overseeing the stand-up of what became WRNMMC plus the [[Fort Belvoir Community Hospital]].[^D1][^D2]
@@ -47,11 +45,6 @@ Two major centers of excellence operate inside the WRNMMC enterprise. The [[Nati
 
 An Air Force squadron, the [[Walter Reed Inpatient Operations Squadron]] of the [[Andrews Medical Group]] at [[Joint Base Andrews]], provides inpatient care and combat casualty reception for WRNMMC under a memorandum of agreement; Col. Brenda Jones commanded the squadron in September 2026.[^D13][^D14] The Navy named USNS Bethesda (T-EMS-1), lead ship of the new Bethesda class of expeditionary medical ships, at a ceremony at the NICoE on January 8, 2024, honoring the Bethesda medical community; Secretary of the Navy Carlos Del Toro had announced the name on May 15, 2023.[^D15][^D16]
 
-- Adds the formal dedication ceremony date (November 10, 2011) alongside the September 15, 2011 opening already on the page.
-- Adds the commanding officer chronology: Rear Adm. Alton Stocks, USN (first commander, September 2011); Maj. Gen. Jeff Clark, USA (September 2013 to February 2016, the first Army officer to command the joint center); Rear Adm. David Lane, USN (February 2016 onward).
-- Adds the Malcolm Grow Medical Center annex history: originally USAF Hospital Andrews (1958), renamed Malcolm Grow USAF Medical Center in 1962 for Maj. Gen. [[Malcolm Grow]], the first Surgeon General of the Air Force (1949), and converted from inpatient to outpatient clinic status on September 15, 2011.
-- Adds the WRAMC founding detail: the campus dates to Walter Reed General Hospital (1909), named for Maj. Walter Reed, the Army Medical Corps officer who proved mosquito transmission of yellow fever.
-
 ### Ceremony and Command
 
 The center opened for patient care on September 15, 2011, and held its formal dedication ceremony on November 10, 2011.[^10] The command chronology runs: Rear Adm. Alton Stocks, USN, as first commanding officer (September 2011); Maj. Gen. Jeff Clark, USA, from September 2013 to February 2016, the first Army officer to command the joint Army-Navy center; and Rear Adm. David Lane, USN, from February 2016.[^11]
@@ -63,6 +56,14 @@ The Malcolm Grow Medical Center on the adjacent Joint Base Andrews campus began 
 ### Campus History
 
 The Bethesda campus traces to Walter Reed General Hospital, established in 1909 and named for Maj. Walter Reed, the Army Medical Corps officer whose 1900-1901 experiments proved mosquito transmission of yellow fever.[^13] The campus served as Walter Army Medical Center until the 2005 BRAC merger with the National Naval Medical Center produced WRNMMC in 2011.
+
+### OSHA inspections
+
+The Department of Labor's OSHA IMIS bulk data records four WRNMMC establishments at 8901 Wisconsin Ave. Activity 339531147 opened December 20, 2013 on a complaint (safety, partial scope, 500 employees) and closed March 31, 2014 with no violations recorded. Activity 340758945 opened July 6, 2015 on a complaint at 8935 East Palmer Road (health, partial, 12 employees) and closed August 5, 2015 with none. Activity 344492269 opened November 22, 2019 on a complaint (health, partial, 1735 employees) and closed May 19, 2020 with none. Activity 344737739 opened April 30, 2020 on inspection type M, fatality or catastrophe, health, partial scope, same 1735-employee establishment, closing October 29, 2020 with no violations recorded; type-M inspections are triggered by a workplace fatality or catastrophe and the underlying accident-summary linkage is not part of the public bulk extract.[^14]
+
+### RCRAInfo record
+
+EPA's RCRAInfo database lists NAVAL SUPPORT ACTIVITY BETHESDA at 8901 Wisconsin Ave, Bethesda MD 20889 (SourceID MD4170024687), covering the former National Naval Medical Center campus; its NAICS listing includes 621511 medical laboratories. The record shows RCRAQtrsWithNC=5 with violation types 262.A and 264.C across six inspections, the last dated September 12, 2026, the most noncompliance quarters of any handler in the Maryland military-medical corridor.[^15]
 
 ### Footnotes
 
@@ -79,3 +80,5 @@ The Bethesda campus traces to Walter Reed General Hospital, established in 1909 
 [^11]: WRNMMC command chronology: RADM Alton Stocks (Sept 2011); MG Jeff Clark (Sept 2013-Feb 2016, first Army commander); RADM David Lane (Feb 2016-), per center leadership histories.
 [^12]: Malcolm Grow Medical Center history: USAF Hospital Andrews (1958); renamed Malcolm Grow USAF Medical Center 1962 for Maj. Gen. Malcolm Grow, first USAF Surgeon General (1949); inpatient services ended September 15, 2011, converted to outpatient clinic. https://www.jba.af.mil/News/Article-Display/Article/196053/usaf-hospital-andrews-50-years-of-service/
 [^13]: Walter Reed General Hospital founding 1909, named for Maj. Walter Reed (yellow fever mosquito transmission, 1900-1901); campus history per Walter Reed Army Medical Center records.
+[^14]: U.S. Department of Labor, OSHA IMIS bulk datasets (data.dol.gov), inspection table, activity numbers 339531147, 340758945, 344492269 and 344737739, queried December 2026. Inspection type codes per the dataset documentation: M = Fatality/Catastrophe.
+[^15]: U.S. Environmental Protection Agency, ECHO RCRAInfo facility search (echodata.epa.gov), SourceID MD4170024687, queried December 2026.

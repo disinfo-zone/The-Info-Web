@@ -48,10 +48,6 @@ The [[Iran Hostage Crisis]] (1979-1981) was a major challenge during his preside
 
 During his presidency, Carter's human rights foreign policy in [[Latin America]] reportedly distanced the CIA under [[Stansfield Turner]] from any death-squad interdiction. His administration was also reportedly reluctant to pursue certain figures involved in the drug trade, such as General Torrijos of [[Panama]], due to ongoing negotiations for the [[Panama Canal]] treaty.[^8]
 
-### Dresser drill bit licence, 1978" placed before the page's last section. The live page does not mention Dresser. Footnotes D1 and D2.
-
-Insert-ready section:
-
 ### Dresser drill bit licence, 1978
 
 In June 1978 Soviet trade organizations awarded [[Dresser Industries]] two contracts totaling $180 million, one of them for equipment and technology to make drill bits for oil and gas wells.[^9] In August the Carter administration approved the export license, and [[Juanita Kreps]], the Secretary of Commerce, approved a $140 million drill bit deal.[^10] Carter initialed a memorandum from [[Zbigniew Brzezinski]] of August 29, 1978, and wrote "Jody [Powell] is preparing statement." Beside the report's first conclusion, that deep-well drilling technology was wholly concentrated in the United States, he wrote "We knew this."[^10]

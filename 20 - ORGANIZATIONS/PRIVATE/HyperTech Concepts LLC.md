@@ -48,6 +48,12 @@ The BAASS monthly reports released under [[Presidential Unsealing and Reporting 
 
 The DIRD surveys past and projected routes to space access and draws on Czysz's four decades in hypersonics, including a 1988 visit to Baikonur and personal discussions with Soviet designer [[A. Lozino-Lozinski]], founder of the Energia-Buran program; the report recounts the author's October 1958 job in the vertical wind tunnel at Wright-Patterson, his work with the McDonnell Douglas Astronautics team on the NASP program, and his possession of an original boost-glide vehicle model and two "Qu" tubes.[^13] Czysz also wrote a widely circulated study, "Former USSR High Technology Opportunities," cataloguing Russian aerospace advances including Buran space shuttle aerodynamics and the Baikonur Energiya launch-complex control system, which parallels the Soviet-technology reporting inside the DIRD.[^14]
 
+### Federal Award Records
+
+The SBIR.gov award database contains no rows for HyperTech Concepts LLC, HyperTech Concepts, or close variants in the company field. The firm's public funding trail is limited to the [[Advanced Aerospace Threat Identification Program|AAWSAP]] subcontract relationship and Czysz's own conference-paper and consulting record; no federal prime or subaward record for the entity appears in the public procurement layer.[^15]
+
+The SBIR database does contain a substantial portfolio under "HYPERTECH SYSTEMS" of Irvine, California, principal contact David Slater, covering hyperspectral imaging and related sensor topics. That entity is unrelated to HyperTech Concepts LLC of Creve Coeur, Missouri, and the two must not be merged in award aggregations or company profiles.[^15]
+
 ### Footnotes
 
 [^1]: Czysz, P. A., C. Bruno, and Y.-M. Lee, "Is the Most Versatile Earth-to-Orbit Launcher a TSTO and not a SSTO?", IAC-04-V.P.10, 55th International Astronautical Congress (byline: HyperTech Concepts LLC, St. Louis, Missouri 63141; Czysz listed as President, 142 Laduemont Drive, Creve Coeur, Missouri 63141). https://arc.aiaa.org/doi/10.2514/6.IAC-04-V.P.10
@@ -64,3 +70,4 @@ The DIRD surveys past and projected routes to space access and draws on Czysz's 
 [^12]: Bigelow Aerospace Advanced Space Studies, monthly reports for March 2009 and June 2009, PURSUE releases DOW-UAP-D169 and DOW-UAP-D171 (contributor table lists "HyperTech Concepts" for AAP Person 67). https://www.war.gov/UFO/
 [^13]: Czysz, P. A., "Space Access: Where Been, Where Go," DOW-UAP-D124, PURSUE release (Baikonur 1988 visit; discussions with A. Lozino-Lozinski; October 1958 Wright-Patterson vertical wind tunnel job; NASP McDonnell Douglas Astronautics team; boost-glide model and "Qu" tubes). https://www.war.gov/UFO/
 [^14]: Czysz, Paul A., "Former USSR High Technology Opportunities," Technology Detail report. https://www.astro.gla.ac.uk/users/hugh/techdetl/C_USSRopportunities.html
+[^15]: SBIR.gov award database CSV export (award_data_no_abstract.csv), company-name sweep for "HYPERTECH" variants, executed December 4-5, 2026; "HYPERTECH SYSTEMS" (Irvine CA) rows present, "HYPERTECH CONCEPTS" rows absent.

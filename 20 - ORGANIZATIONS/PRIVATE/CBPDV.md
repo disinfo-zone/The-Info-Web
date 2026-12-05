@@ -48,8 +48,6 @@ Through Gevaerd's personal archive the CBPDV became BAASS's most productive Braz
 
 After Gevaerd's death on December 9, 2022, his son Daniel Gevaerd assumed direction of the associated publications, and in February 2026 Revista UFO was integrated into "UFO Intermediações," a group company of Urandir Fernandes de Oliveira within the 23-company Grupo Dakila Pesquisas ecosystem; the site footer now reads DAKILA COMUNICACAO E SERVICOS LTDA, CNPJ 58.307.643/0001-62.[^9] The CBPDV's own institutional continuity post-2022 is not separately documented in the sources reviewed.
 
-New versus the existing page: the entity's own 1994 history dates the CPDV-to-CBPDV rename precisely to July 1, 1991, sharpening the founding-year conflict; it records roughly 2,000 associates in 1987 and a claimed 5,000 in July 1991 (versus about 3,000 for MUFON at the time); it names the internal departments (DEPIC, DECAB, DEPTE, DEPAS), the directorate structure, the automatic subscriber-to-associate rule, the international representative posts (CUFOS, ICUFON, SUFOI, CEFAI), the 1986 Medalha do Merito Alvorada, the 5th Simposio Brasileiro de Ufologia Avancada and first Pantanal field itinerary, and the 2.5-ton private archive with exchanges in more than 40 countries.
-
 ### Documented rename date
 
 The entity's own retrospective, "Como e quanto tudo comecou" (Revista UFO, May 1, 1994), states that the CPDV, founded in August 1981 inside a university foundation at the Universidade Estadual de Maringa and moved to Campo Grande in March 1982, "passou a se chamar CBPDV" effective July 1, 1991, the same date control of Revista UFO transferred from the Grupo Editorial Paracientifico to the entity.[^10] Under that documented lineage the "CBPDV" name is 34 years old in 2025, while the "1983" founding date used by Gevaerd's biography corresponds to no documented event in the sources reviewed; Gevaerd is already described as "presidente do CPDV" in 1986, when the entity received the Medalha do Merito Alvorada in Brasilia.[^10] The 1994 article also notes the CPDV counted nearly 2,000 associates in 1987, with a staffed office and registered employees described as unprecedented in world ufology.[^10]
@@ -74,6 +72,10 @@ By 1994 the entity claimed the largest private UFO archive in Brazil at more tha
 
 No evidence of formal CBPDV state chapters was found; the "representantes estaduais" in the 1994 structure appear to have been appointed officers rather than incorporated chapters. The roughly 40 state and regional directors named in the February 1996 "MUFON reestruturada no Brasil" article belonged to MUFON's Brazil structure under Gevaerd, a separate organization.[^12]
 
+### Boaventura litigation
+
+In the Boaventura v. Mythos Editora Ltda. et al. action (TJSP acórdão of September 29, 2017, Registro 2017.0000743562, voto 17.174), the appellant's claim records that the CBU was constituted by the CBPDV, the Entidade Brasileira de Estudos Extraterrestres, the INIFA, the Núcleo de Pesquisas Ufológicas, the Centro de Pesquisas Ufológicas, and Ademar José Gevaerd, among others.[^13] Revista UFO's account of the case describes the suit as brought against "A. J. Gevaerd, a Comissão Brasileira de Ufólogos (CBU), a Mythos Editora, o Centro Brasileiro de Pesquisas de Discos Voadores (CBPDV) etc," indicating the CBPDV was named among the defendants in the action even though the formal appellate caption lists the CBU rather than the CBPDV.[^14]
+
 ### Footnotes
 
 [^1]: Ademar José Gevaerd biography, Revista UFO (ufo.com.br). https://ufo.com.br/gevaerd/
@@ -88,3 +90,5 @@ No evidence of formal CBPDV state chapters was found; the "representantes estadu
 [^10]: "Como e quanto tudo comecou," Revista UFO (ufo.com.br), May 1, 1994 (CPDV founding August 1981 Maringa; March 1982 Campo Grande move; July 1, 1991 CBPDV rename; 1987 ~2,000 associates; July 1991 ~5,000 associates and world-largest claim; departments DEPIC/DECAB/DEPTE/DEPAS; CUFOS/ICUFON/SUFOI/CEFAI posts; Medalha do Merito Alvorada 1986; 5th Simposio 700+ participants; 1st Roteiro Ufologico do Pantanal; 2.5-ton archive; 40+ country exchanges). https://ufo.com.br/como-e-quanto-tudo-comecou/
 [^11]: Orlando de Souza Barbosa Junior, "O que e o Centro Brasileiro de Pesquisas de Discos Voadores (CBPDV) e como se filiar," Revista UFO (ufo.com.br), March 2, 2012 ("alguns milhares de associados"). https://ufo.com.br/o-que-e-o-centro-brasileiro-de-pesquisas-de-discos-voadores-cbpdv-e-como-se-filiar/
 [^12]: "MUFON reestruturada no Brasil," Revista UFO (ufo.com.br), February 1, 1996 (~40 state/regional directors across 18 states plus DF under Gevaerd's national directorship). https://ufo.com.br/mufon-reestruturada-no-brasil/
+[^13]: Acórdão, Apelação 1054852-60.2014.8.26.0100, 28ª Câmara Extraordinária de Direito Privado, TJSP, September 29, 2017, Registro 2017.0000743562, voto 17.174. Esaj.
+[^14]: "Édison Boaventura Júnior perde outra ação judicial para A. J. Gevaerd," UFO.com.br, October 3, 2017. https://ufo.com.br/dison-boaventura-junior-perde-outra-acao-judicial-para-a-j-gevaerd/

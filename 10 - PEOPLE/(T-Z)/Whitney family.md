@@ -139,7 +139,7 @@ Frances Stonor Saunders wrote in *Who Paid the Piper?* that "as a trustee, Corne
 
 ### Dorothy Payne Whitney and the Straight line
 
-The 1927 Yale record for Payne Whitney lists a sister, the wife of Leonard K. Elmhirst, and that sister is [[Dorothy Payne Whitney]].[^2] She had married [[Willard Straight]] in 1911, and the couple founded [[The New Republic]] in 1914 with [[Herbert Croly]].[^34] Sutton wrote that [[The Nation]] and the New Republic on the left "were financed by Willard Straight, using Payne Whitney (The Order) funds."[^35] An [[Federal Bureau of Investigation|FBI]] summary of a 1969 interview with the magazine's publisher, as cited on the Dorothy Payne Whitney page, records that her family's fund had founded the magazine and had been used for its operation until 1954.[^36]
+The 1927 Yale record for Payne Whitney lists a sister, the wife of Leonard K. Elmhirst, and that sister is [[Dorothy Payne Whitney]].[^2] She had married [[Willard Straight]] in 1911, and the couple founded [[The New Republic]] in 1914 with [[Herbert Croly]].[^34] Sutton wrote that [[The Nation]] and the New Republic on the left "were financed by Willard Straight, using Payne Whitney (The Order) funds."[^35] An [[Federal Bureau of Investigation|FBI]] summary of a 1969 interview with the magazine's publisher, as cited on [[Dorothy Payne Whitney]], records that her family's fund had founded the magazine and had been used for its operation until 1954.[^36]
 
 The [[William C. Whitney Foundation]] appears in the FBI file on Michael Straight. Milton C. Rose, senior partner of [[Mudge, Rose, Guthrie and Alexander]], told the FBI that the foundation was "created by Mr. Straight's parents in memory of his grandfather" and that Michael Whitney Straight had been its president "since its inception in 1937." The same summary records that Straight was questioned before a special House committee investigating tax-exempt foundations, as reported by the [[Washington Times-Herald]] on December 6, 1952, about $19,000 in grants the foundation had made to organizations "cited as subversive or communist fronts."[^37]
 
@@ -259,11 +259,11 @@ Saunders wrote that Forum World Features "was a classic CIA undercover operation
 
 [^33]: Frances Stonor Saunders, *Who Paid the Piper?* (1999), pp. 134 to 135 (conduits) and p. 285 (Cornelius Vanderbilt Whitney).
 
-[^34]: Tara Mastrelli, "Dorothy Payne Whitney Straight Elmhirst," Histories of The New School, May 25, 2018 (founding of The New Republic with Willard Straight and Herbert Croly; the 1911 marriage), as cited on the Dorothy Payne Whitney page. https://histories.newschool.edu/people/dorothy-payne-whitney-straight-elmhirst.
+[^34]: Tara Mastrelli, "Dorothy Payne Whitney Straight Elmhirst," Histories of The New School, May 25, 2018 (founding of The New Republic with Willard Straight and Herbert Croly; the 1911 marriage), as cited on [[Dorothy Payne Whitney]]. https://histories.newschool.edu/people/dorothy-payne-whitney-straight-elmhirst.
 
 [^35]: Sutton (1983), the section on the press (the Nation and New Republic passage). https://archive.org/details/americas_secret_establishment-skull_and_bones.
 
-[^36]: FBI, "Straight, Michael W., HQ-1" (FOI/PA 1179375-1), special inquiry report of September 1969, interview with the publisher of *The New Republic*, as cited on the Dorothy Payne Whitney page. https://archive.org/details/StraightMichaelW.HQ1.
+[^36]: FBI, "Straight, Michael W., HQ-1" (FOI/PA 1179375-1), special inquiry report of September 1969, interview with the publisher of *The New Republic*, as cited on [[Dorothy Payne Whitney]]. https://archive.org/details/StraightMichaelW.HQ1.
 
 [^37]: FBI, "Straight, Michael W., HQ-1," summary memorandum of September 10, 1969, interviews with Milton C. Rose and Harriett K. Evison, the William C. Whitney Foundation passage, the summary of the Washington Times-Herald article of December 6, 1952, and the statement that Straight was president of the foundation, as cited on the Michael Whitney Straight page. https://archive.org/details/StraightMichaelW.HQ1.
 

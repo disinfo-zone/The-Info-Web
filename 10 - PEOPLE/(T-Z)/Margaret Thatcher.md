@@ -20,7 +20,7 @@ aliases:
   - Baroness Thatcher
   - Lady Thatcher
   - Mrs. Thatcher
-summary: "Margaret Thatcher was Prime Minister of the United Kingdom from 1979 to 1990; the vault records her governments' Cold War, Al-Yamamah and Iraq arms-export, intelligence, Falklands and Libya decisions."
+summary: "Margaret Thatcher was Prime Minister of the United Kingdom from 1979 to 1990; records her governments' Cold War, Al-Yamamah and Iraq arms-export, intelligence, Falklands and Libya decisions."
 created: 2026-05-14
 updated: 2026-10-15
 born: 1925-10-13
@@ -62,7 +62,7 @@ relations:
     end: 2013-04-08
     fn: 1
 ---
-Margaret Hilda Thatcher was born on October 13, 1925, in [[Grantham]], [[Lincolnshire]], the daughter of a grocer and local alderman, and died on April 8, 2013.[^1] She was Prime Minister of the [[United Kingdom]] from May 1979 to November 1990 and the first woman to hold the office. Her governments coordinated intelligence and military policy with the administration of [[Ronald Reagan]]. Her name recurs in the vault's records of the [[Iraq]] arms trade, the 1986 bombing of [[Libya]], the [[GCHQ]] trade union ban, the [[Spycatcher]] injunction, the [[Al-Yamamah]] arms contracts with [[Saudi Arabia]] and the child abuse allegations that involve figures in her circle.
+Margaret Hilda Thatcher was born on October 13, 1925, in [[Grantham]], [[Lincolnshire]], the daughter of a grocer and local alderman, and died on April 8, 2013.[^1] She was Prime Minister of the [[United Kingdom]] from May 1979 to November 1990 and the first woman to hold the office. Her governments coordinated intelligence and military policy with the administration of [[Ronald Reagan]]. Her name recurs in the records of the [[Iraq]] arms trade, the 1986 bombing of [[Libya]], the [[GCHQ]] trade union ban, the [[Spycatcher]] injunction, the [[Al-Yamamah]] arms contracts with [[Saudi Arabia]] and the child abuse allegations that involve figures in her circle.
 
 ### Early career and election
 

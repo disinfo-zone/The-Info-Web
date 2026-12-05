@@ -88,7 +88,7 @@ Per Bender (2021): in 2016 [[Tom DeLonge]] "called me up out of the blue," Mello
 
 ### Money and affiliations as recorded
 
-TTSA: paid adviser (Bender); listed as "National Security Affairs Advisor" ([[Keith Kloor|Kloor]], 2019); the company's annual report for 2020 states he resigned from the advisory board in November 2020 (vault page for To The Stars Academy of Arts & Science).[^5][^23] The offering circular dated September 29, 2017 lists "Chris Mellon" first among six Advisory Board members and states that in June 2017 the company granted "employees and advisors" 9,000,000 options and 2,500,000 restricted shares under its stock incentive plan; the text read does not itemize grants by person.[^3]
+TTSA: paid adviser (Bender); listed as "National Security Affairs Advisor" ([[Keith Kloor|Kloor]], 2019); the company's annual report for 2020 states he resigned from the advisory board in November 2020 (see [[To The Stars Academy of Arts & Science]]).[^5][^23] The offering circular dated September 29, 2017 lists "Chris Mellon" first among six Advisory Board members and states that in June 2017 the company granted "employees and advisors" 9,000,000 options and 2,500,000 restricted shares under its stock incentive plan; the text read does not itemize grants by person.[^3]
 
 [[Galileo Project]]: research affiliate from October 30, 2021, with Elizondo ([[Harvard University|Harvard]] release). On April 26, 2024 the Galileo Project announced a 575,000 dollar grant from the [[Richard King Mellon Foundation]] for a third observatory station in [[Allegheny County, Pennsylvania|Allegheny]] or [[Westmoreland County, Pennsylvania|Westmoreland County]], Pennsylvania, stating that Mellon "was instrumental in stewarding this grant."[^24][^25]
 

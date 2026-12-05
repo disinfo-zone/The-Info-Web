@@ -43,6 +43,28 @@ The *[[Deseret News]]* reporter [[Zack Van Eyck]] wrote in April 1997 (reprinted
 
 The work of NIDS was a precursor to the research conducted by the [[Advanced Aerospace Threat Identification Program]] (AATIP). When Robert Bigelow's company, [[Bigelow Aerospace Advanced Space Studies]] (BAASS), was awarded the contract for the AATIP program, the research that had been started by NIDS was continued and expanded upon under the auspices of the government program.[^1]
 
+### Dissolution, 2004
+
+NIDS announced on October 20, 2004 that it was placing the institute in inactive status, ending nine years of operation. The decision followed a year of departures: investigator Roger Pinson resigned in January 2004 and Deputy Administrator Bruce Cornet was laid off in May 2004, after which no investigative staff remained, according to a former staff member's account.[^11] The same account described the institute's final years as marked by poor management, lack of direction and funding, low morale, and annual layoffs, and quoted an internal culture in which employees were advised to "stay below the radar."[^11] NIDS's scientific advisory board was subsequently restructured under [[Bigelow Aerospace]].[^10] Searches of federal and state court records located no litigation by or against NIDS or its principals in connection with the dissolution, and employee separations in 2004 produced no reported suits.[^12] Colm Kelleher's departure for the DIA's AAWSAP program and the fate of NIDS research files remain open threads; no bankruptcy or dissolution filing was located in the searches performed.
+
+### Nevada corporate record
+
+The Nevada Secretary of State record for NATIONAL INSTITUTE FOR DISCOVERY SCIENCE, INC., company number C16341-1995, business ID NV19951132880, shows a domestic corporation first registered on September 20, 1995, with registered agent RICKIE L. GOLIGHTLY at 4640 South Eastern Ave, Las Vegas, licensed as a commercial registered agent.[^13] The listed managing persons are ROBERT T BIGELOW in the roles of president, treasurer and director, and RICKIE L GOLIGHTLY as secretary, all at the same Eastern Ave address.[^13] Republished registers still list the company's status as Active, a registration state that persists independently of the organization's operational shutdown in October 2004.[^13][^14]
+
+NIDS maintained a public personnel page, archived by the Wayback Machine on February 4, 2004, which listed staff and science advisers during the organization's final year.[^14] [[Colm Kelleher]] described the institute's subject as "anomalies" rather than "aliens."[^15]
+
+### Case corpus to BAASS
+
+The PURSUE-released BAASS subcontractor records identify Documatica Research contract 090109-1 as including delivery of the approximately 668-case NIDS database to BAASS, alongside the Project Capella data-warehouse proposal (report DOW-UAP-D167) whose lineage traces through UFOCAT and the Magonia catalogue.[^16][^17] The handoff placed the NIDS encounter corpus inside the AAWSAP contractor's analytical pipeline during the program's 2008-2010 run.[^16]
+
+### FAA reporting handoff
+
+The [[Bigelow Aerospace Advanced Space Studies]] Ten Month Report records that BAASS sent the [[Federal Aviation Administration]] a request dated January 28, 2009 to change the UAP reporting reference from the National Institute for Discovery Science to BAASS, and that the FAA agreed to coordinate the change. The handoff placed BAASS, not NIDS, in the FAA's UAP reporting pipeline during the AAWSAP contract window, consistent with the institute's functions folding into the contractor.[^18]
+
+### Regulated-waste and permit records
+
+EPA's RCRAInfo handler database, queried for all Utah facilities (4,694 records) including the complete Uintah County list of 24 handlers, contains no entry for Bigelow, NIDS, Adamantium Real Estate, Fugal or Sattva at any ranch-area address; the Uintah County handlers are oil and gas producers, the BIA Uintah and Ouray Agency at Fort Duchesne, and aggregate and industrial firms unrelated to the ranch corridor.[^19] Uintah County's free public property-search portal (Oracle APEX at apps.uintah.utah.gov) supports parcel, owner and address lookups without subscription; recorder documents require paid access. The August 2022 rocket-launch experiments on the ranch were accompanied by a NOTAM warning pilots to steer clear; a life-flight helicopter (N431HC) overflew during the episode per contemporaneous reporting.[^20]
+
 ### Footnotes
 
 [^1]: Elizondo, Luis. *Imminent*. William Morrow, 2024.
@@ -54,3 +76,14 @@ The work of NIDS was a precursor to the research conducted by the [[Advanced Aer
 [^7]: To The Stars Academy of Arts & Science, Form 253G2 offering circular, September 29, 2017, EDGAR accession 0001144204-17-050693. https://www.sec.gov/Archives/edgar/data/1710274/000114420417050693/
 [^8]: Colm A. Kelleher, author biography, Goodreads, https://www.goodreads.com/author/show/162220 ; Micah Hanks, "Colm Kelleher: AAWSAP and the Skinwalker Enigma," The Debrief, May 25, 2023, https://thedebrief.org/colm-kelleher-aawsap-and-the-skinwalker-enigma/
 [^9]: Zack Van Eyck, "No UFOs or ETs have dropped in at spooky ranch," *The Uintah Basin Standard* (Roosevelt, Utah; reprinted from the *Deseret News*), April 29, 1997, p. 2, https://www.newspapers.com/image/725294178/.
+[^10]: Obscurantist.org, "National Institute for Discovery Science." https://obscurantist.com/oma/national-institute-for-discovery-science/ ; Kelleher interview, "Hunting the Paranormal," Daily Grail, April 21, 2006. https://www.dailygrail.com/2006/04/hunting-the-paranormal-an-interview-with-colm-kelleher/
+[^11]: "The End of the National Institute for Discovery Science (NIDS)," Rampart (geocities.ws archive). http://www.geocities.ws/area51/rampart/2271/
+[^12]: Court-record search, this run (see `_NOTES.md` dead ends); no PACER or state-court hits for NIDS as party.
+[^13]: Nevada Secretary of State entity record for NATIONAL INSTITUTE FOR DISCOVERY SCIENCE, INC., C16341-1995 / NV19951132880, incorporated September 20, 1995, as republished at nevada-register.com. https://www.nevada-register.com/246880-national-institute-for-discovery-science-inc
+[^14]: NIDS public personnel page, archived February 4, 2004. https://web.archive.org/web/20040204181441/http://www.nidsci.org/personnel.html
+[^15]: Obscurantist.org, "National Institute for Discovery Science." https://obscurantist.com/oma/national-institute-for-discovery-science/ ; Kelleher interview, "Hunting the Paranormal," Daily Grail, April 21, 2006 (the "anomalies" rather than "aliens" formulation). https://www.dailygrail.com/2006/04/hunting-the-paranormal-an-interview-with-colm-kelleher/
+[^16]: pursueindex.com, "BAASS/AAWSAP contractor reports 2008-2010," Documatica Research contract entries. https://pursueindex.com/finds/baass-aawsap-contractor-reports-2008-2010/
+[^17]: Documatica Research, LLC, "Project CAPELLA," Report no. 001 to BAASS, December 10, 2008 (DOW-UAP-D167), released by PURSUE. https://www.war.gov/UFO/
+[^18]: Bigelow Aerospace Advanced Space Studies, "Ten Month Report," July 30, 2009 (DOW-UAP-D172), facility-clearance and FAA correspondence passages.
+[^19]: U.S. Environmental Protection Agency, ECHO RCRAInfo facility search (echodata.epa.gov), statewide Utah dataset of 4,694 handlers, queried December 2026.
+[^20]: Metabunk analysis of the Skinwalker Ranch rocket episode timestamps; Uintah County property search portal, apps.uintah.utah.gov.

@@ -25,10 +25,6 @@ relations:
 
 Brzezinski dismissed suggestions from [[Menachem Begin|Prime Minister Begin]] that the U.S. should support [[Mehdi Bazargan|Mehdi Bazargan's]] government in [[Iran]] against the growing [[Iraq|Iraqi]] threat. Instead, Brzezinski and the Carter administration believed Iran should be allowed to disintegrate until a U.S.-supported leader emerged.[^1]
 
-### Dresser drill bit memorandum, 1978" placed in chronological order among the page's 1978 material. The live page does not mention Dresser. Footnotes D1 and D2.
-
-Insert-ready section:
-
 ### Dresser drill bit memorandum, 1978
 
 On August 29, 1978 Brzezinski sent Jimmy Carter a memorandum on the [[Dresser Industries]] export licenses. It summarized a [[Defense Science Board]] assessment, which found deep-well drilling technology a critical technology wholly concentrated in the United States, rock drill bit manufacture critical, and tungsten carbide of military significance because it was easily diverted and not foreign-sourced at that scale of manufacture. The memorandum recommended a suspension of the licenses on national security and foreign policy grounds rather than revocation, and it described the State and Commerce decision as "clearly hasty." It warned that ignoring the report "would be to play into Senator [[Henry M. Jackson]]'s hands."[^2] Brzezinski wrote in *Power and Principle* that he learned of Commerce's August approval from the newspaper, and that [[James R. Schlesinger]] had opposed the deal.[^3]

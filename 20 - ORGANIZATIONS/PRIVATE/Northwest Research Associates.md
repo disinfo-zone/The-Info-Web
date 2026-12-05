@@ -63,6 +63,12 @@ Dr. L. J. Nickisch is a senior research scientist and vice president at NWRA who
 
 Nickisch also appears in the quantum-vacuum literature shared with the AAWSAP author pool: he co-authored "An Electromagnetic Basis for Inertia" (arXiv:gr-qc/0209016) with [[Bernard Haisch]], [[Amador Rueda]], and P. Mollere, extending the stochastic-electrodynamics account of inertial mass, and he is a co-author of "Review of Experimental Concepts for Studying the Quantum Vacuum Field," AIP Conference Proceedings 813 (STAIF-2006), pp. 1390-1401, alongside Davis, Teofila, Haisch, Puthoff, Rueda, and Cole, with NWRA listed at a Bellevue, Washington address (14508 NE 20th Street) on the STAIF-2006 papers.[^14][^15][^16]
 
+### SBIR Portfolio
+
+The SBIR.gov award database contains roughly 65 rows for Northwest Research Associates of Seattle, Washington. The dominant themes are ionospheric and space-weather research: HF propagation, sporadic-E modeling, over-the-horizon radar backscatter, assimilative ionospheric modeling and related sensor work for the Air Force, [[DARPA]], the [[Office of Naval Research]] and [[NASA]]. Smaller clusters cover [[Defense Threat Reduction Agency|DTRA]] nuclear-scintillation mitigation, [[NOAA]] solar-terrestrial physics and [[National Institutes of Health|NIH]] medical topics.[^17]
+
+NWA's federal revenue runs primarily through prime contracts rather than SBIR: GovChime's FPDS-derived compilation attributes cumulative obligations since fiscal 2008 of about $56.8 million to the [[Department of Defense]], $25.7 million to NASA, $5.4 million to the Department of the Interior, $2.3 million to the Department of Transportation and about $1 million to the Department of Commerce.[^18] The SBIR portfolio is consistent with that profile: a diversified scientific-services firm whose AAWSAP adjacency comes through staff affiliations (Nickisch's acknowledgments in AAWSAP-adjacent papers) rather than through a dedicated exotic-physics line.[^17]
+
 ### Footnotes
 
 [^1]: NorthWest Research Associates, "About NWRA" (mission, PI ownership, roughly 70 employees, Seattle/Boulder/Monterey offices). https://www.nwra.com/about/
@@ -81,3 +87,5 @@ Nickisch also appears in the quantum-vacuum literature shared with the AAWSAP au
 [^14]: Haisch, B., Rueda, A., Nickisch, L. J., and Mollere, P., "An Electromagnetic Basis for Inertia," arXiv:gr-qc/0209016 (2002). https://arxiv.org/abs/gr-qc/0209016
 [^15]: Davis, E. W., Teofilo, V. L., Haisch, B., Puthoff, H. E., Nickisch, L. J., Rueda, A., and Cole, D. C., "Review of Experimental Concepts for Studying the Quantum Vacuum Field," AIP Conference Proceedings 813 (STAIF-2006), pp. 1390-1401, DOI 10.1063/1.2169324. https://pubs.aip.org/aip/acp/article/813/1/1390/960596
 [^16]: EarthTech publications page listing STAIF-2006 papers with NWRA, Bellevue WA affiliation (14508 NE 20th Street). https://earthtech.org/pubs/davis/
+[^17]: SBIR.gov award database CSV export (award_data_no_abstract.csv), company-name sweep for "NORTHWEST RESEARCH ASSOCIATES," approximately 65 rows, executed December 4-5, 2026.
+[^18]: GovChime federal award compilation for NWRA (UEI CBP3W28RNZB3; obligations since FY2008 by agency). https://www.govchime.com/vendors/CBP3W28RNZB3

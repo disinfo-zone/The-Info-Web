@@ -13,7 +13,7 @@ tags:
 location: "Horsham, West Sussex, England"
 created: 2026-05-22
 updated: 2026-05-22
-summary: "Cameron Finnigan was a 19-year-old from Horsham convicted in January 2025 at the Old Bailey of possessing a terrorism manual and encouraging a young woman to livestream her suicide, sentenced to six years as a member of the 764 network, which Counter Terrorism Policing described as posing an immense threat."
+summary: "Cameron Finnigan was a 19-year-old from Horsham convicted at the Old Bailey in January 2025 of possessing a terrorism manual and encouraging a suicide livestream; sentenced to six years."
 ---
 
 Cameron Finnigan, 19, of Horsham, West Sussex, joined the [[764 Network|764]] online extremist network in late 2023. [[Counter Terrorism Policing]] became aware of him in March 2024 following intelligence about his online activity. He pleaded guilty on 4 October 2024 to five counts. He was sentenced at the [[Central Criminal Court]] ([[Old Bailey]]) on 16 January 2025 by Mr Justice Jay to six years' imprisonment followed by three years' extended licence.[^1]
@@ -38,7 +38,7 @@ Counter Terrorism Policing issued a public statement in connection with the sent
 
 ### 764 and O9A
 
-764 is a decentralised online network documented extensively in the [[764 Network]] vault entry. Its connection to [[Order of Nine Angles]] (O9A) is ideological and aesthetic rather than organisational: 764 adopted O9A visual symbolism and the structural logic of O9A's [[Insight Roles]] concept, in which committing crimes functions as a form of spiritual initiation. The [[ISD]] characterised O9A materials as having "directly influenced the operational practices of 764." Finnigan's case is the first publicly named 764-specific UK terrorism conviction where the defendant was prosecuted under section 58 for possession of attack-planning material rather than for content relating to a proscribed organisation.
+764 is a decentralised online network documented extensively on [[764 Network]]. Its connection to [[Order of Nine Angles]] (O9A) is ideological and aesthetic rather than organisational: 764 adopted O9A visual symbolism and the structural logic of O9A's [[Insight Roles]] concept, in which committing crimes functions as a form of spiritual initiation. The [[ISD]] characterised O9A materials as having "directly influenced the operational practices of 764." Finnigan's case is the first publicly named 764-specific UK terrorism conviction where the defendant was prosecuted under section 58 for possession of attack-planning material rather than for content relating to a proscribed organisation.
 
 ### Footnotes
 

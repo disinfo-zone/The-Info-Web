@@ -45,7 +45,7 @@ A graduate of the prestigious Top Gun naval flight school, Commander Fravor was 
 
 ### The Tic Tac Encounter
 
-On November 14, 2004, while on a routine training mission off the coast of [[San Diego]], Commander Fravor and his WSO, Commander Jim Slaight, were diverted to investigate a series of anomalous radar contacts that had been tracked by the [[USS Princeton]]. Fravor, along with a second F/A-18 piloted by Lieutenant Commander [[Alex Dietrich]], witnessed a white, oblong craft, later nicknamed the "Tic Tac," maneuvering erratically over a disturbance in the ocean.[^1]
+On November 14, 2004, while on a routine training mission off the coast of [[San Diego]], Commander Fravor and his weapons systems officer, Lieutenant Joshua "Noodle" [[Joshua Appezzato]], were diverted to investigate a series of anomalous radar contacts that had been tracked by the [[USS Princeton]]. Fravor, along with a second F/A-18 piloted by Lieutenant Commander [[Alex Dietrich]], witnessed a white, oblong craft, later nicknamed the "Tic Tac," maneuvering erratically over a disturbance in the ocean.[^1]
 
 Fravor descended to engage the object, which responded by mirroring his movements before accelerating at a speed he described as "like nothing I've ever seen." The object vanished in an instant, only to reappear on radar sixty miles away at the squadron's pre-arranged rendezvous point. Fravor's detailed and unwavering account of the incident, corroborated by the other pilots and the radar data, provided a solid foundation for the subsequent investigation by the [[Advanced Aerospace Threat Identification Program]] (AATIP).[^1]
 
@@ -75,19 +75,13 @@ He has provided briefings to members of Congress and their staff, and he testifi
 
 The website of [[Americans for Safe Aerospace]] lists "David Fravor (retired Navy commander)" among its advisors; [[Ryan Graves]], its founder, testified at the same hearing.[^6]
 
-New material versus the existing page: the leaked unredacted copy of the BAASS "Summary Report on BAASS UAP Analysis Capabilities" (November 23, 2010, 141 pages; released counterpart DOW-UAP-D175, PURSUE Release 07) names Fravor throughout its reconstruction of the November 14, 2004 intercept. The released PURSUE version redacts every personal name in the witness narrative under "1843(a)(2)" and "AAP Person" markers; the leaked copy carries the names.
-
 ### Naming detail from the leaked BAASS report
 
-The report identifies the lead F/A-18 pilot as "CDR David 'Sex' Fravor, Commanding Officer VFA-41," flying FASTEAGLE 01. His wingman was "LT Joshua 'Noodle' Appezzato" of FASTEAGLE 02, and the flight's radar/FLIR operator was "USN Lt 'Nutz' Underwood," Weapons and Systems Officer of VFA-41. Fravor's account in the report covers the AA V's descent, the failed "helmet lock," the object's realignment "to recognize us," and the post-flight debrief where he refused to surrender his cockpit tapes beyond the copies made for the intelligence section.[^7]
+The report identifies the lead F/A-18 pilot as "CDR David 'Sex' Fravor, Commanding Officer VFA-41," flying FASTEAGLE 01 with weapons systems officer "LT Joshua 'Noodle' Appezzato." It also names "USN Lt 'Nutz' Underwood," Weapons and Systems Officer of VFA-41, who flew the separate second section and worked its radar and FLIR.[^7] Fravor's account in the report covers the AA V's descent, the failed "helmet lock," the object's realignment "to recognize us," and the post-flight debrief where he refused to surrender his cockpit tapes beyond the copies made for the intelligence section.[^7]
 
 The same leaked document names "LT Col Douglas 'Cheeks' Kurth, Commanding Officer VMFA-232," the F/A-18C pilot from USS Princeton on the Functional Check Flight, and his Intelligence Officer "Capt. Cory Knox."[^7]
 
 A companion 13-page executive summary of the intercept (circulating alongside the report, titled "TIC_TAC_UFO_EXECUTIVE_REPORT") recounts that the intercept was reported up the chain to "Rear Admiral D.C. Curtis," then commander of Carrier Strike Group 11 and later Vice Admiral commanding Naval Surface Forces and the Pacific Fleet's Naval Surface Force, and that "Admiral Peter Daly assumed command of the CSG in January 2005 after the intercept and had no knowledge or involvement."[^8]
-
-- Corrects the crew assignments in the page's appended D175 section and in the "Tic Tac Encounter" section: Fravor's WSO was LT [[Joshua Appezzato]] ("Noodle"), not "Commander Jim Slaight"; FASTEAGLE 02 was piloted by [[Alex Dietrich]] with WSO LCDR Jim "Clean" Slaight; and [[Chad Underwood]] flew in a separate second VFA-41 section with LT [[Page Felini]], not on Fravor's flight.
-- Adds the timing detail from Fravor's own House testimony that the video was obtained by "one of my crews, who was getting ready to launch" after his flight recovered, consistent with the Princeton event summary's attribution of the FLIR recording to the second-section WSO.
-- Adds the CVW-11 event summary's precise chronology (1410L vector, 1430L water-object sighting, capsule performance estimates).
 
 ### Crew assignments, corrected
 
@@ -98,7 +92,7 @@ The leaked unredacted BAASS report and its companion executive summary, together
 - Second F/A-18F section, launched following the FASTEAGLE flight at approximately 1500L: LT [[Page Felini]] (pilot) with USN Lt [[Chad Underwood]] as weapons systems officer, which conducted the radar/FLIR tracking and recorded the infrared video.
 - Separately, LTCOL [[Douglas Kurth|Douglas "Cheeks" Kurth]] of VMFA-232 flew a single-seat F/A-18C Functional Check Flight vectored by Princeton-side control and overflew the water disturbance.
 
-The earlier statement on this page that Fravor flew with "his WSO, Commander Jim Slaight" conflates two aircraft: Slaight was the FASTEAGLE 02 weapons systems officer, while Fravor's own WSO was Appezzato. Fravor's July 26, 2023 testimony that [[Alex Dietrich]] was "the other pilot" is consistent with Dietrich as the FASTEAGLE 02 pilot.[^11]
+Fravor's July 26, 2023 testimony that [[Alex Dietrich]] was "the other pilot" is consistent with Dietrich as the FASTEAGLE 02 pilot.[^11]
 
 ### Chronology additions
 

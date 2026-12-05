@@ -40,10 +40,6 @@ relations:
     fn: 5
 ---
 
-### Delta
-
-This draft upgrades the existing stub page for [[Friedwardt Winterberg]] with a full career timeline, the complete DIRD D126 analysis, his publication record, and his heterodox work. All content is new relative to the stub; nothing in the stub is contradicted.
-
 Friedwardt Winterberg is a German-American theoretical physicist, professor of physics at the University of Nevada, Reno, and the author of the Defense Intelligence Agency's "Acquisition Threat Support" volume "Advanced Nuclear Propulsion for Manned Deep Space Missions" (DOW-UAP-D126, coded December 1, 2009, released March 11, 2010 under [[Presidential Unsealing and Reporting System for UAP Encounters|PURSUE]] Release 06) under the pseudonym "AAP Person 72."[^5] His research spans general relativity, Planck-scale physics, plasma physics, and thermonuclear ignition, and his 1950s work on inertial confinement fusion and relativistic beam ignition anticipated concepts that weapons laboratories would pursue decades later.
 
 ### Berlin, Gottingen and Geesthacht (1929-1959)

@@ -15,10 +15,10 @@ tags:
   - TerroristDesignation
 created: 2026-05-22
 updated: 2026-05-22
-summary: "U.S. government formal actions identifying the Russian state-adjacent accelerationist nexus span 2020-2025 and include the State Department's first-ever white supremacist SDGT designation (Russian Imperial Movement, April 2020), ODNI's 2021 DVE assessment acknowledging transnational white supremacist connections, and the 2025 FTO debate over The Base."
+summary: "U.S. government actions identifying the Russian accelerationist nexus span 2020-2025: the first white-supremacist SDGT designation (Russian Imperial Movement, 2020), ODNI's 2021 DVE assessment, and the 2025 FTO debate over The Base."
 ---
 
-This page catalogs the U.S. government's official formal actions documenting the nexus between Russian-based or Russian-adjacent actors and the accelerationist network. It draws on publicly released primary documents. It excludes analytical assertions from non-governmental researchers, which are documented elsewhere (e.g., the [[Rinaldo Nazzaro]] and [[Russian Imperial Movement]] pages).
+This article catalogs the U.S. government's official formal actions documenting the nexus between Russian-based or Russian-adjacent actors and the accelerationist network. It draws on publicly released primary documents. It excludes analytical assertions from non-governmental researchers, which are documented elsewhere (e.g., the [[Rinaldo Nazzaro]] and [[Russian Imperial Movement]] pages).
 
 ### State Department: Russian Imperial Movement SDGT Designation (April 7, 2020)
 

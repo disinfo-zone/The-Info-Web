@@ -8,20 +8,14 @@ tags:
   - EmbeddedFragments
   - DepletedUranium
 summary: \"Dutch clinical toxicologist, co-PI on the AFIP Registry on Embedded Metal Fragments.\"
-location: "Groningen, Netherlands"
+location: "Leiden, Netherlands"
 created: 2026-12-04
 updated: 2026-12-04
 ---
 
-Gijsbert B. van der Voet is a clinical toxicologist affiliated with the University of Groningen, Netherlands (his published e-mail address on the 2014 fragment-analysis paper is a gr.nl address), who collaborated with the [[Armed Forces Institute of Pathology]] (AFIP) on military embedded-fragment toxicology.[^1] The archived AFIP page for the Registry on Embedded Metal Fragments lists him as co-principal investigator alongside [[Jose A. Centeno]] and [[Florabel G. Mullick]], in a registry created in response to Health Affairs Policy 07-029 under which AFIP was one of three Department of Defense sites for analysis and archival of fragments removed from DoD personnel.[^2]
+Gijsbert B. van der Voet is a clinical toxicologist of the Toxicology Laboratory at Leiden University Medical Center, Leiden, Netherlands, who has served the Dutch Health Council of the Netherlands since 2009 (his gr.nl address on the 2014 fragment-analysis paper is his Health Council address), and who collaborated with the [[Armed Forces Institute of Pathology]] (AFIP) on military embedded-fragment toxicology.[^1] The archived AFIP page for the Registry on Embedded Metal Fragments lists him as co-principal investigator alongside [[Jose A. Centeno]] and [[Florabel G. Mullick]], in a registry created in response to Health Affairs Policy 07-029 under which AFIP was one of three Department of Defense sites for analysis and archival of fragments removed from DoD personnel.[^2]
 
 He is a co-author of Centeno et al., "Embedded Fragments from U.S. Military Personnel - Chemical Analysis and Potential Health Implications," International Journal of Environmental Research and Public Health 11(2):1261-1278 (2014), which reported analysis of over 800 fragments in the Joint Pathology Center Embedded Fragment Registry using SEM-EDXA, ICP-MS, LA-ICP-MS and confocal laser Raman microspectroscopy, and confirmed depleted uranium by isotopic ratio analysis in a fragment from a 1991 Kuwait-conflict casualty.[^3] Earlier AFIP publications list him in related metal-toxicity work, including "Metal toxicology in clinical, forensic and chemical pathology" book chapters with Centeno and Mullick.[^4]
-
-- Corrects the location field: van der Voet's publications place him at the Toxicology Laboratory / Department of Clinical Pharmacy and Toxicology of Leiden University Medical Center (LUMC), Leiden, Netherlands, not Groningen; the gr.nl e-mail address on the 2014 fragment paper is his Health Council of the Netherlands address (b.v.d.voet@gr.nl appears on his official Gezondheidsraad letterhead), not a stale domain.
-- Adds his Health Council of the Netherlands service: a professional profile dates his toxicologist role there from April 2009, and an official November 17, 2015 Gezondheidsraad letter to NIOSH is signed "G.B. van der Voet, PhD, ERT, Scientific secretary" of the Dutch Expert Committee on Occupational Safety (DECOS), confirming both the council role and his European Register of Toxicologists membership.
-- Adds his publication record: 80-plus works spanning 1979 to 2023 (h-index 24 per aggregation), beginning with infectious-disease and antibiotic studies in the late 1970s, pivoting to aluminum toxicology in the 1980s-1990s (intestinal absorption, neurotoxicity, dialysis patients), then arsenic neurotoxicity, bismuth nephrotoxicity and tungsten reviews during the AFIP collaboration period.
-- Adds the identified research thread with AFIP: his PhD student Ali Vahidnia's arsenic neurotoxicity series (2006-2008) published with Centeno and Todorov; his co-authorship of the 2007 Military Medicine tungsten toxicology review and 2008 Biological Trace Element Research dietary-supplement case study with Centeno, Todorov, Jonas and Mullick; and a 2007 "Medical Geology Research Case" paper on global impacts of geogenic arsenic with AFIP co-authors.
-- Notes a 2023 CRC Press book chapter on human exposure to lithium, thallium, antimony, gold and platinum.
 
 ### Career at Leiden and the Health Council
 
