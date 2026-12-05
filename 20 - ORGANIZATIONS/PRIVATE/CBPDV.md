@@ -48,6 +48,32 @@ Through Gevaerd's personal archive the CBPDV became BAASS's most productive Braz
 
 After Gevaerd's death on December 9, 2022, his son Daniel Gevaerd assumed direction of the associated publications, and in February 2026 Revista UFO was integrated into "UFO Intermediações," a group company of Urandir Fernandes de Oliveira within the 23-company Grupo Dakila Pesquisas ecosystem; the site footer now reads DAKILA COMUNICACAO E SERVICOS LTDA, CNPJ 58.307.643/0001-62.[^9] The CBPDV's own institutional continuity post-2022 is not separately documented in the sources reviewed.
 
+New versus the existing page: the entity's own 1994 history dates the CPDV-to-CBPDV rename precisely to July 1, 1991, sharpening the founding-year conflict; it records roughly 2,000 associates in 1987 and a claimed 5,000 in July 1991 (versus about 3,000 for MUFON at the time); it names the internal departments (DEPIC, DECAB, DEPTE, DEPAS), the directorate structure, the automatic subscriber-to-associate rule, the international representative posts (CUFOS, ICUFON, SUFOI, CEFAI), the 1986 Medalha do Merito Alvorada, the 5th Simposio Brasileiro de Ufologia Avancada and first Pantanal field itinerary, and the 2.5-ton private archive with exchanges in more than 40 countries.
+
+### Documented rename date
+
+The entity's own retrospective, "Como e quanto tudo comecou" (Revista UFO, May 1, 1994), states that the CPDV, founded in August 1981 inside a university foundation at the Universidade Estadual de Maringa and moved to Campo Grande in March 1982, "passou a se chamar CBPDV" effective July 1, 1991, the same date control of Revista UFO transferred from the Grupo Editorial Paracientifico to the entity.[^10] Under that documented lineage the "CBPDV" name is 34 years old in 2025, while the "1983" founding date used by Gevaerd's biography corresponds to no documented event in the sources reviewed; Gevaerd is already described as "presidente do CPDV" in 1986, when the entity received the Medalha do Merito Alvorada in Brasilia.[^10] The 1994 article also notes the CPDV counted nearly 2,000 associates in 1987, with a staffed office and registered employees described as unprecedented in world ufology.[^10]
+
+### Membership scale claims
+
+With the July 1, 1991 takeover of Revista UFO, all current and future magazine subscribers automatically became CBPDV associates, and the entity claimed roughly 5,000 associates (about 3,000 prior associates plus 2,000 subscribers) across all Brazilian states and 32 other countries, briefly asserting it had surpassed MUFON's roughly 3,000 members to become "a maior organizacao de pesquisas ufológicas em todo o planeta."[^10] By 2012 the CBPDV described itself more modestly as having "alguns milhares de associados."[^11]
+
+### Internal structure
+
+The 1994 article describes the CBPDV directorate as a president (the legal representative, simultaneously editor of Revista UFO, i.e., A. J. Gevaerd), a secretary, and an administrative assistant, plus technical-scientific consultants, state representatives, and international representatives.[^10] Four departments handled operations: DEPIC (Departamento de Pesquisas e Investigacoes de Campo) for field research, DECAB (Departamento de Catalogacao Bibliografica) for the archive, DEPTE (Departamento de Publicacoes Especializadas) for editorial and print production, and DEPAS (Departamento de Atendimento e Servicos) for correspondence and member services.[^10] Magazine subscribers automatically became associates for the duration of their subscription.[^10]
+
+### International posts and events
+
+The CPDV/CBPDV held representative posts for the Center for UFO Studies (CUFOS, directed by J. Allen Hynek, who sent personal correspondence praising the Brazilian work), the Intercontinental UFO Research Network (ICUFON, New York), the Skandinavisk UFO Information (SUFOI, Denmark), and the Centro de Estudios de Fenomenos Aereos Inusuales (CEFAI, Argentina).[^10] In 1983 the entity organized the 5th Simposio Brasileiro de Ufologia Avancada with more than 700 participants and 6 national lecturers, held more than 10 events in two years, ran weekly study meetings, and later staged the first national field research event, the 1st Roteiro Ufologico do Pantanal (five days and nights of vigils in the Pantanal).[^10]
+
+The CPDV president and editorial members received the Medalha do Merito Alvorada in 1986 in Brasilia, awarded by the governor of the Distrito Federal alongside scientific and para-scientific authorities.[^10]
+
+### Archive and exchanges
+
+By 1994 the entity claimed the largest private UFO archive in Brazil at more than 2.5 tons of material, built through the concentration of Brazil's main researchers, with monthly receipt of hundreds of periodicals and thousands of books from exchanges with organizations in more than 40 countries, plus films, photographs, and documentary material; it also operated an AT 386/486-based reproduction service selling copies of archive items to researchers.[^10]
+
+No evidence of formal CBPDV state chapters was found; the "representantes estaduais" in the 1994 structure appear to have been appointed officers rather than incorporated chapters. The roughly 40 state and regional directors named in the February 1996 "MUFON reestruturada no Brasil" article belonged to MUFON's Brazil structure under Gevaerd, a separate organization.[^12]
+
 ### Footnotes
 
 [^1]: Ademar José Gevaerd biography, Revista UFO (ufo.com.br). https://ufo.com.br/gevaerd/
@@ -59,3 +85,6 @@ After Gevaerd's death on December 9, 2022, his son Daniel Gevaerd assumed direct
 [^7]: Fernando A. Ramalho, "O fim do segredo," Revista UFO (ufo.com.br), July 1, 2009 (CBU campaign, Dossiê UFO Brasil, ofício nº 33). https://ufo.com.br/o-fim-do-segredo/
 [^8]: Bigelow Aerospace Advanced Space Studies, "Ten Month Report," July 30, 2009 (PURSUE release DOW-UAP-D172), "Brazil Trip - South Team" section. https://www.war.gov/UFO/search/dird/
 [^9]: Daniel Gevaerd, "Nota oficial da Revista UFO" and "Comunicado oficial de Daniel Gevaerd," ufo.com.br and dakila.com.br, February 2026 (UFO Intermediações / Grupo Dakila Pesquisas transition). https://ufo.com.br/nota-oficial-revista-ufo/ ; https://www.dakila.com.br/noticias/comunicado-oficial-de-daniel-gevaerd/
+[^10]: "Como e quanto tudo comecou," Revista UFO (ufo.com.br), May 1, 1994 (CPDV founding August 1981 Maringa; March 1982 Campo Grande move; July 1, 1991 CBPDV rename; 1987 ~2,000 associates; July 1991 ~5,000 associates and world-largest claim; departments DEPIC/DECAB/DEPTE/DEPAS; CUFOS/ICUFON/SUFOI/CEFAI posts; Medalha do Merito Alvorada 1986; 5th Simposio 700+ participants; 1st Roteiro Ufologico do Pantanal; 2.5-ton archive; 40+ country exchanges). https://ufo.com.br/como-e-quanto-tudo-comecou/
+[^11]: Orlando de Souza Barbosa Junior, "O que e o Centro Brasileiro de Pesquisas de Discos Voadores (CBPDV) e como se filiar," Revista UFO (ufo.com.br), March 2, 2012 ("alguns milhares de associados"). https://ufo.com.br/o-que-e-o-centro-brasileiro-de-pesquisas-de-discos-voadores-cbpdv-e-como-se-filiar/
+[^12]: "MUFON reestruturada no Brasil," Revista UFO (ufo.com.br), February 1, 1996 (~40 state/regional directors across 18 states plus DF under Gevaerd's national directorship). https://ufo.com.br/mufon-reestruturada-no-brasil/

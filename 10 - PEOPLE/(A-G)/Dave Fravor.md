@@ -85,6 +85,27 @@ The same leaked document names "LT Col Douglas 'Cheeks' Kurth, Commanding Office
 
 A companion 13-page executive summary of the intercept (circulating alongside the report, titled "TIC_TAC_UFO_EXECUTIVE_REPORT") recounts that the intercept was reported up the chain to "Rear Admiral D.C. Curtis," then commander of Carrier Strike Group 11 and later Vice Admiral commanding Naval Surface Forces and the Pacific Fleet's Naval Surface Force, and that "Admiral Peter Daly assumed command of the CSG in January 2005 after the intercept and had no knowledge or involvement."[^8]
 
+- Corrects the crew assignments in the page's appended D175 section and in the "Tic Tac Encounter" section: Fravor's WSO was LT [[Joshua Appezzato]] ("Noodle"), not "Commander Jim Slaight"; FASTEAGLE 02 was piloted by [[Alex Dietrich]] with WSO LCDR Jim "Clean" Slaight; and [[Chad Underwood]] flew in a separate second VFA-41 section with LT [[Page Felini]], not on Fravor's flight.
+- Adds the timing detail from Fravor's own House testimony that the video was obtained by "one of my crews, who was getting ready to launch" after his flight recovered, consistent with the Princeton event summary's attribution of the FLIR recording to the second-section WSO.
+- Adds the CVW-11 event summary's precise chronology (1410L vector, 1430L water-object sighting, capsule performance estimates).
+
+### Crew assignments, corrected
+
+The leaked unredacted BAASS report and its companion executive summary, together with the Princeton command's event summary and the Scientific Coalition for Ufology forensic analysis, establish the following flight structure for November 14, 2004:[^12][^13][^14][^15]
+
+- FASTEAGLE 01: CDR David "Sex" Fravor (pilot) with LT Joshua "Noodle" [[Joshua Appezzato]] as weapons systems officer, in the lead aircraft.
+- FASTEAGLE 02: LTJG/LT [[Alex Dietrich]] (pilot) with LCDR Jim "Clean" Slaight as weapons systems officer, flying high cover near 20,000 feet while FASTEAGLE 01 conducted the close intercept.
+- Second F/A-18F section, launched following the FASTEAGLE flight at approximately 1500L: LT [[Page Felini]] (pilot) with USN Lt [[Chad Underwood]] as weapons systems officer, which conducted the radar/FLIR tracking and recorded the infrared video.
+- Separately, LTCOL [[Douglas Kurth|Douglas "Cheeks" Kurth]] of VMFA-232 flew a single-seat F/A-18C Functional Check Flight vectored by Princeton-side control and overflew the water disturbance.
+
+The earlier statement on this page that Fravor flew with "his WSO, Commander Jim Slaight" conflates two aircraft: Slaight was the FASTEAGLE 02 weapons systems officer, while Fravor's own WSO was Appezzato. Fravor's July 26, 2023 testimony that [[Alex Dietrich]] was "the other pilot" is consistent with Dietrich as the FASTEAGLE 02 pilot.[^11]
+
+### Chronology additions
+
+The CVW-11 event summary for November 14, 2004 records that FAST EAGLES (aircraft side numbers 110 and 100) were "UPON TAKE OFF... VECTORED BY PRINCETON AND BANGER (1410L) TO INTERCEPT UNID CONTACT AT 160@40NM (N3050.8 W11746.9)," with Princeton reporting the contact moving at 100 knots at 25,000 feet.[^14] At 1430L the flight "SPOTTED LARGE UNID OBJECT IN WATER" with "STEAM/SMOKE/CHURNING AROUND OBJECT," initially described as resembling a downed airliner and "MUCH LARGER THAN A SUBMARINE." FAST EAGLE 110 then sighted the airborne capsule-shaped contact 5 nm west of the water object's position; the capsule passed under the jet at 4,000 feet, climbed, and turned inside the jet's turn radius at an estimated 600 to 700 knots before the flight lost visual contact in haze at 14,000 feet heading due east, with a closest point of approach of 4,000 to 5,000 feet.[^14]
+
+Fravor's testimony that the video was obtained by a crew "getting ready to launch" after his recovery, combined with the Princeton event summary's statement that the second-section WSO "recorded the following sequence to the on-board recorder," attributes the widely circulated FLIR video to the Fellini/Underwood sortie rather than to FASTEAGLE 02.[^10][^11]
+
 ### Footnotes
 
 [^1]: Elizondo, Luis. *Imminent*. William Morrow, 2024.
@@ -95,3 +116,10 @@ A companion 13-page executive summary of the intercept (circulating alongside th
 [^6]: Americans for Safe Aerospace, website advisor list. https://www.safeaerospace.org
 [^7]: BAASS, "Summary Report on BAASS UAP Analysis Capabilities," November 23, 2010, 141 pp. Leaked unredacted copy hosted at documents2.theblackvault.com/documents/baass/Tic_Tac_Full_Report1.pdf. Released counterpart: DOW-UAP-D175 (PURSUE Release 07).
 [^8]: "TIC_TAC_UFO_EXECUTIVE_REPORT" executive summary of the November 2004 Nimitz Tic Tac intercept, leaked copy at documents2.theblackvault.com/documents/baass/TIC_TAC_UFO_EXECUTIVE_REPORT_1526682843046_42960218_ver1.0.pdf, 13 pp.
+[^9]: Elizondo, Luis. *Imminent*. William Morrow, 2024.
+[^10]: USS Princeton (CG-59), "Overview of Event of 14 November 2004," Navy document, NICAP mirror. http://www.nicap.org/reports2/2004_Summary%20of%20USS%20Princeton%20event%20Nov%2014%202004.pdf
+[^11]: House Committee on Oversight and Accountability, Subcommittee on National Security, the Border, and Foreign Affairs, "Unidentified Anomalous Phenomena," July 26, 2023, Serial No. 118-53, statement of Commander David Fravor. https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm
+[^12]: BAASS, "Summary Report on BAASS UAP Analysis Capabilities," November 23, 2010, 141 pp. Leaked unredacted copy at documents2.theblackvault.com/documents/baass/Tic_Tac_Full_Report1.pdf. Released counterpart: DOW-UAP-D175 (PURSUE Release 07).
+[^13]: "TIC_TAC_UFO_EXECUTIVE_REPORT," 13 pp., leaked copy at documents2.theblackvault.com/documents/baass/TIC_TAC_UFO_EXECUTIVE_REPORT_1526682843046_42960218_ver1.0.pdf.
+[^14]: Carrier Air Wing 11, "Event Summary, 14 November 04," Navy document, NICAP mirror. https://nicap.org/reports2/2004_Navy%20event%20document%202004%20Nov%2014.pdf
+[^15]: Powell, Robert, et al., "A Forensic Analysis of Navy Carrier Strike Group Eleven's Encounter with an Anomalous Aerial Vehicle," Scientific Coalition for Ufology, March 2019. https://www.nicap.org/match/1-correlations-early/20041114/Nimitx-report.pdf

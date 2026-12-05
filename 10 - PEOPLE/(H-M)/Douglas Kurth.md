@@ -80,6 +80,20 @@ Kurth launched from USS Nimitz at approximately 1030L on November 14, 2004, for 
 
 The Kurth/Princeton narrative is the report's second, independent witness stream alongside the Fravor/Underwood VFA-41 account, and the two differ in their descriptions of the object's shape, altitude, and motion.[^15]
 
+- Corrects "his Intelligence Officer Capt. Cory Knox": the leaked D175 identifies Knox as "1stLt Cory Knox" at the time, "now Capt. Knox" when questioned for the 2010 report.
+- Refines the VFA-41 roster in the page's framing: the "second section's sensor narrative" belongs to a separate second F/A-18F section (LT Page Felini with WSO [[Chad Underwood]], launched ~1500L), not to FASTEAGLE 02 (which was [[Alex Dietrich]] with WSO LCDR Jim "Clean" Slaight, holding high cover). The FASTEAGLE section was [[Dave Fravor]] with WSO LT [[Joshua Appezzato]] in FASTEAGLE 01.
+- Adds the CVW-11 event summary chronology for the FASTEAGLE intercept and the Princeton event summary's attribution of the FLIR recording to the second-section WSO.
+
+### Corrections to the witness roster
+
+The leaked unredacted BAASS report and its companion executive summary, read together with the Princeton command's event summary, establish three VFA-41 aircraft on November 14, 2004: FASTEAGLE 01 (Fravor/Appezzato, lead), FASTEAGLE 02 (Dietrich/Slaight, high cover), and the second section launched after FASTEAGLE (Fellini/Underwood), which conducted the radar/FLIR tracking and recorded the infrared video.[^17][^18][^19] Kurth's own F/A-18C FCF was a separate Princeton-directed intercept of the water disturbance.[^17]
+
+The page's description of "the Fravor/Underwood VFA-41 narrative" should read as the FASTEAGLE (Fravor/Appezzato) visual account versus the second-section (Underwood) sensor account; Underwood was not on Fravor's flight.[^17][^19]
+
+### Chronology additions
+
+The CVW-11 event summary records FAST EAGLES 110/100 vectored by Princeton and BANGER at 1410L to the contact at 160@40NM, the 1430L "LARGE UNID OBJECT IN WATER" sighting with steam and churning, the capsule's estimated 600 to 700 knots and loss in haze at 14,000 feet heading east, and closest point of approach of 4,000 to 5,000 feet.[^20] Kurth's recovery and CVIC debrief at approximately 1200L precedes the FASTEAGLE launch cycle (reported as 1332L in the SCU forensic analysis) and the second-section engagement at approximately 1500L.[^17][^20][^21]
+
 ### Footnotes
 
 [^1]: Bigelow Aerospace Advanced Space Studies, "Ten Month Report," July 30, 2009 (PURSUE release DOW-UAP-D172), section 2C "BAASS Investigation Tic-Tac," pp. 7-9 of the section. https://www.war.gov/UFO/search/dird/
@@ -98,3 +112,8 @@ The Kurth/Princeton narrative is the report's second, independent witness stream
 [^14]: Knapp, George, "USS Nimitz UAP Executive Summary Report" (13-page document released May 18, 2018; Kurth's name redacted). https://thenimitzencounters.com/uss-nimitz-uap-executive-summary-report/
 [^15]: BAASS, "Summary Report on BAASS UAP Analysis Capabilities," November 23, 2010, 141 pp., Tic Tac incident sections (report pages ~25-31). Leaked unredacted copy at documents2.theblackvault.com/documents/baass/Tic_Tac_Full_Report1.pdf. Released counterpart: DOW-UAP-D175 (PURSUE Release 07).
 [^16]: Keith Basterfield, "More documents leak from the BAASS AAWSAP CAPELLA data warehouse," Unidentified Anomalous Phenomena - scientific research (blog), October 10, 2025. https://ufos-scientificresearch.blogspot.com/2025/10/more-documents-leak-from-baass-aawsap.html
+[^17]: BAASS, "Summary Report on BAASS UAP Analysis Capabilities," November 23, 2010, 141 pp. Leaked unredacted copy at documents2.theblackvault.com/documents/baass/Tic_Tac_Full_Report1.pdf. Released counterpart: DOW-UAP-D175 (PURSUE Release 07).
+[^18]: "TIC_TAC_UFO_EXECUTIVE_REPORT," 13 pp., leaked copy at documents2.theblackvault.com/documents/baass/TIC_TAC_UFO_EXECUTIVE_REPORT_1526682843046_42960218_ver1.0.pdf.
+[^19]: USS Princeton (CG-59), "Overview of Event of 14 November 2004," Navy document, NICAP mirror. http://www.nicap.org/reports2/2004_Summary%20of%20USS%20Princeton%20event%20Nov%2014%202004.pdf
+[^20]: Carrier Air Wing 11, "Event Summary, 14 November 04," Navy document, NICAP mirror. https://nicap.org/reports2/2004_Navy%20event%20document%202004%20Nov%2014.pdf
+[^21]: Powell, Robert, et al., "A Forensic Analysis of Navy Carrier Strike Group Eleven's Encounter with an Anomalous Aerial Vehicle," Scientific Coalition for Ufology, March 2019. https://www.nicap.org/match/1-correlations-early/20041114/Nimitx-report.pdf

@@ -112,6 +112,24 @@ Gevaerd founded the Instituto Brasileiro de Exopolítica (IBEXO) in Curitiba in 
 
 Gevaerd's personal research site ufologie.net remains live; the Colares summary page (htm/colaresgevaerd01.htm) is preserved in the Wayback Machine (April 27, 2025 snapshot). A full Wayback crawl of ufologie.net would capture his article corpus; this was not done in this run. Brazilian succession records are not public; organizational records presumably remain with CBPDV/UFO Intermediações/Grupo Dakila.
 
+Corrections and additions versus the existing page: (1) the lojadaufo.com.br seller address uses CEP 79009-380, which is Planalto, Campo Grande, Mato Grosso do Sul, not Cuiaba, Mato Grosso as the existing text states; (2) the September 16, 2025 Chamber hearing proceeded under Requerimento 66/2025 (presented July 2, approved July 9), not Requerimento 154/2024, which had been archived March 31, 2025; (3) new Hollanda-related details - Gevaerd co-conducted the June 1997 Cabo Frio interview (48 hours) with Marco Antonio Petit, attended the September 7, 1997 IBAM conference with Petit, Mário Rangel, and Renato Travassos, and the consultancy invitation he extended to Hollanda never materialized; (4) the 1985 Ufologia Nacional e Internacional publication of secret FAB photographs drew a military-command reprimand of the editor, which Gevaerd later covered in the July 2004 issue-101 reprint; (5) Gevaerd is already described as "presidente do CPDV" in 1986 (Medalha do Merito Alvorada), placing his leadership of the entity before the July 1, 1991 CPDV-to-CBPDV rename and complicating the "founded CBPDV in 1983" claim; (6) his "perfumaria" characterization of the 10,000+ Arquivo Nacional pages, quoted by Ramalho at the hearing; (7) in February 2026 the Grupo Dakila Pesquisas, which absorbed Revista UFO via UFO Intermediacoes, announced new lawsuits including one against a journalist and the newspaper Jornal Correio do Estado.
+
+### Hollanda interview and consultancy
+
+The July 2004 issue-101 reprint records that Gevaerd and co-editor Marco Antonio Petit spent 48 hours at Hollanda's Cabo Frio apartment in June 1997 gathering the interview material, and that Gevaerd placed Hollanda in contact with Fantastico journalists after the June 1997 broadcast that broke the story.[^34] Gevaerd attended the September 7, 1997 IBAM conference alongside Petit, Mario Rangel, and Renato Travassos.[^35] The magazine also records that Hollanda was offered a consultancy role with Revista UFO that never materialized, and that Gevaerd and Petit were the only people to interview Hollanda before his death.[^34][^36]
+
+### 1985 publication reprimand
+
+Ufologia Nacional e Internacional's 1985 publication of secret Operation Plate photographs from a confidential Aeronautics source resulted in a reprimand of the magazine's editor by a military command; no military was punished because the source was never identified, and Hollanda later affirmed the publication had been correct.[^34]
+
+### Entity leadership chronology
+
+The entity's own 1994 history describes Gevaerd as "presidente do CPDV" in 1986 when the Medalha do Merito Alvorada was awarded in Brasilia, and the CPDV did not become the CBPDV until July 1, 1991; the "founded CBPDV in 1983" formulation on Gevaerd's biography page therefore compresses a lineage (CPDV August 1981, Maringa; Campo Grande March 1982; CBPDV rename July 1991) in which Gevaerd led the entity before the rename.[^37]
+
+### Post-death litigation context
+
+On February 6, 2026, the Ecossistema Dakila - the Grupo Dakila Pesquisas umbrella that absorbed Revista UFO through UFO Intermediacoes in February 2026 - announced new judicial actions including a lawsuit against a journalist and the newspaper Jornal Correio do Estado; Daniel Gevaerd's February 10, 2026 comunicado described six months of transition negotiations, roughly one million reais of pandemic debt, retention of Thiago Ticchetti, and departure of some collaborators.[^38]
+
 ### Footnotes
 
 [^1]: MUFON, "A.J. GEVAERD, FAMED BRAZILIAN UFO RESEARCHER, HAS PASSED," December 9, 2022. https://mufon.com/2022/12/09/a-j-gevaerd-famed-brazilian-ufo-researcher-has-passed/
@@ -147,3 +165,8 @@ Gevaerd's personal research site ufologie.net remains live; the Colares summary 
 [^31]: ufo.com.br, "Audiência pública reúne Ufólogos em Brasília," September 18, 2025. https://ufo.com.br/audiencia-ufologos-brasilia/
 [^32]: Câmara dos Deputados, evento 79033, CLP public hearing September 16, 2025. https://www.camara.leg.br/evento-legislativo/79033
 [^33]: Daniel Gevaerd, "Conheça um pouco sobre Daniel Gevaerd," ufo.com.br, updated February 2, 2026. https://ufo.com.br/daniel/
+[^34]: "Aliens rondam a Amazonia," Revista UFO (ufo.com.br), July 1, 2004 (issue 101 reprint; June 1997 interview; 1985 reprimand; consultancy offer; sole-interviewer claim). https://ufo.com.br/aliens-rondam-a-amazonia/
+[^35]: "Dossie Amazonia" series, Revista UFO (ufo.com.br), 2005 (IBAM September 7, 1997 attendees: Petit, Gevaerd, Mario Rangel, Renato Travassos). https://ufo.com.br/
+[^36]: MUFON obituary for A. J. Gevaerd, December 9, 2022 (Gevaerd and Petit credited with bringing Hollanda and Operation Plate to the public). https://mufon.com/2022/12/09/a-j-gevaerd-famed-brazilian-ufo-researcher-has-passed/
+[^37]: "Como e quanto tudo comecou," Revista UFO (ufo.com.br), May 1, 1994 (Gevaerd as CPDV president 1986; July 1, 1991 CBPDV rename). https://ufo.com.br/como-e-quanto-tudo-comecou/
+[^38]: "Ecossistema Dakila protocola novas acoes judiciais e inclui processo contra jornalista e jornal Correio do Estado," dakila.com.br, February 6, 2026; "Comunicado oficial de Daniel Gevaerd," dakila.com.br, February 10, 2026. https://www.dakila.com.br/noticias/

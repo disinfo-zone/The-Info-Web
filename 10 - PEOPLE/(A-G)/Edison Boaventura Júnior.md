@@ -40,7 +40,33 @@ At the request of the [[CBU]] during the III Fórum Mundial de Ufologia in Curit
 
 The donor asked that his name be forgotten ("esqueça meu nome para sempre") and whether he still lives is unknown; Boaventura said he intended to publish a historical book on the military's UFO research program.[^2]
 
+New versus the existing page: birth date and place (December 12, 1966, Santos); roughly three decades on the São Paulo coast and UFO research since 1981; founding of the [[Grupo Ufológico do Guarujá]] on August 4, 1985; his YouTube program "Enigmas e Mistérios" and role as field-research director at the Portal Burn / Brazilian Ufo Research Network; his published books; the June 2016 interview in which he questioned [[Jorge Bessa]], the ex-SNI counterintelligence official who accompanied part of [[Operation Plate]]; his "ponta do iceberg" characterization of the Arquivo Nacional release to BBC in 2021; and the fact that his own Revista UFO articles describe the SIOANI donor variously as the sociologist Acassil José de Oliveira Camargo and as an unnamed "empresário," conflicting with the "retired FAB officer" account carried by [[Ademar Gevaerd]]'s reporting.
+
+### Biography
+
+Edison Boaventura Júnior was born December 12, 1966 in Santos, on the São Paulo coast, where he lived for roughly thirty years while conducting ufological field investigations beginning in 1981. He founded the Grupo Ufológico do Guarujá (GUG) on August 4, 1985 and remains its president; he hosts the YouTube program "Enigmas e Mistérios" and serves as field-research director for the Portal Burn (Brazilian Ufo Research Network). A 2016 Portal Burn headline described him as "Ex-agente da Inteligência" launching a book on Operation Plate; the same article series features his interview with ex-SNI official Jorge Bessa, and the attribution of an intelligence-service background to Boaventura himself is ambiguous in the source.[^3][^4][^5]
+
+### Publications
+
+His books include "OVNI - Arquivos Militares: Caso Ibiúna - SP" (2016, 140 pp., ISBN 978-85-920460-5-7, Clube de Autores), the first volume of a series presenting military UFO case files with official documentation, and "Alienígenas no Passado do Brasil" (2015, 77 pp., published in Portuguese and English editions). He also writes periodic articles for Portal Burn.[^6]
+
+### Operation Plate coverage
+
+Boaventura interviewed Jorge Bessa for the Brazilian Ufo Research Network in June 2016, drawing on Bessa's account of accompanying part of the 1977-1978 investigation as an SNI counterintelligence officer at Baía do Sol, Belém. In BBC's July 2021 survey of Operation Plate, Boaventura - identified there as GUG president - stated that the material available for public consultation "é apenas a ponta do iceberg" (is only the tip of the iceberg), and noted that the daughter of Brigadier Protásio Lopes de Oliveira, a retired pedagogue, was among the few people who had seen the operation's secret films, describing among other things a mothership hovering over the Amazon River.[^7][^8]
+
+### Provenance discrepancy
+
+The existing page records the SIOANI archive arriving from a retired FAB officer in 2001. In his own November 2009 article for Revista UFO, Boaventura wrote that the documents were obtained from "um colaborador civil do SIOANI, o sociólogo Acassil José de Oliveira Camargo," indicated by Major Zani de Mello as the depositary of material received from Brigadier Vaz da Silva; in a companion article the donor is "o empresário" of the interior of São Paulo state who had held the material since the system's 1972 closure and released only part of it. Whether these are the same person under different descriptions or distinct custodians is unresolved.[^9][^10]
+
 ### Footnotes
 
 [^1]: Fernando A. Ramalho, "O que revelam os novos documentos do Sioani," Revista UFO (ufo.com.br), October 1, 2009 (GUG presidency, donation to CBU and Arquivo Nacional, 1,310 pp package). https://ufo.com.br/o-que-revelam-os-novos-documentos-do-sioani/
 [^2]: Ademar José Gevaerd, "Segredos Militares," Revista UFO (ufo.com.br), October 1, 2009 (provenance via Zani de Mello and Vaz da Silva; ~60% share; unidentified Paraná ufologist; May 2008 sale attempt; Maria Cintra case; gugonline.com.br mirror). https://ufo.com.br/segredos-militares/
+[^3]: "Ex-agente da inteligência lança livro sobre a Operação Prato," Portal Burn (portalburn.com.br), 2016, as cataloged at operacaoprato.com (attribution ambiguous between Bessa and Boaventura).
+[^4]: "Edison Boaventura Júnior conversa com o autor paraense Jorge Bessa," ufos-wilson.blogspot.com archive of the Brazilian Ufo Research Network interview, June 4, 2016. http://ufos-wilson.blogspot.com/2016_05_29_archive.html
+[^5]: boaventuragug.wixsite.com/livros, "EDISON BOAVENTURA JR - OS LIVROS" (GUG presidency, "Enigmas e Mistérios" program, Portal Burn field-research role). https://boaventuragug.wixsite.com/livros/books
+[^6]: "OVNI - Arquivos Militares: Caso Ibiúna - SP," Clube de Autores listing (ISBN 978-85-920460-5-7, 140 pp., 2016); "Alienígenas no Passado do Brasil" (2015, pt/en editions), as cataloged at clubedeautores.com.br and boaventuragug.wixsite.com.
+[^7]: "Edison Boaventura Júnior conversa com o autor paraense Jorge Bessa," ufos-wilson.blogspot.com, June 4, 2016 (Bessa career: chefe da Seção de Contra-Espionagem contra o Leste Europeu, chefe da Divisão de Contra-Espionagem, Coordenador-Geral de Contra-Inteligência; Operation Plate vigils at Baía do Sol).
+[^8]: "Óvnis no Brasil: o que foi a Operação Prato," BBC News Brasil / G1, July 7, 2021 ("ponta do iceberg" quote; Protásio's daughter and the withheld films). https://g1.globo.com/ciencia-e-saude/noticia/2021/07/07/ovnis-no-brasil-o-que-foi-a-operacao-prato-investigacao-da-ditadura-sobre-fenomenos-ufologicos.ghtml
+[^9]: Edison Boaventura Júnior, "A Aeronáutica pesquisou casos ufológicos no interior de São Paulo," Revista UFO (ufo.com.br) (Acassil José de Oliveira Camargo as civil collaborator/depositary, indicated by Zani de Mello). https://ufo.com.br/a-aeronautica-pesquisou-casos-ufologicos-no-interior-de-sao-paulo/
+[^10]: Fernando A. Ramalho, "O que revelam os novos documentos do Sioani," Revista UFO (ufo.com.br), October 1, 2009 ("empresário" donor, material held since 1972 closure). https://ufo.com.br/o-que-revelam-os-novos-documentos-do-sioani/
