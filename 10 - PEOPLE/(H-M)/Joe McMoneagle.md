@@ -69,6 +69,20 @@ His wife [[Nancy McMoneagle]] was director of the Monroe Institute from 1983 to 
 
 He published two books describing his work and his theoretical framework: *Mind Trek: Exploring Consciousness, Time, and Space Through Remote Viewing* (Hampton Roads, 1993) and *Remote Viewing Secrets: A Handbook* (Hampton Roads, 2000). He has continued to participate in publicly available remote viewing demonstrations and research.
 
+### Skinwalker Ranch taskings
+
+McMoneagle is associated with three separate remote-viewing engagements at [[Skinwalker Ranch]]:
+
+The first is the NIDS-era session described by [[Robert Bigelow]]: Bigelow provided a sealed envelope containing only the ranch's latitude and longitude, and McMoneagle produced two blind sessions that accurately described the ranch's mesa, trees, buildings, and "a lot of activity underground... in meadow areas." Bigelow has stated the viewers "nailed the ranch both times." The sessions are not in the released PURSUE corpus and are documented only through Bigelow's retelling.[^8]
+
+The second is described in chapter 26 of *Hunt for the Skinwalker*: "government-trained and experienced remote viewers were tasked with viewing the ranch under strict conditions. The first viewer was thought to be Joseph McMoneagle but the other two are unknown," and through remote viewing "they described a robotic drone and that the drone had some connection to the military" (IRVA newsletter review, November 2026). This tasking is generally dated to the NIDS era and is distinct from the later BAASS session.[^9]
+
+The third is the BAASS-era session documented in *Skinwalkers at the Pentagon*: during the [[Bigelow Aerospace Advanced Space Studies|BAASS]] AAWSAP contract, DIA approved "a limited feasibility test" of remote viewing. In March 2010 McMoneagle was tasked blind with target "22610," which was Skinwalker Ranch. The deliverable "Remote Viewing of Utah Ranch by Joe McMoneagle, BAASS" is dated February 27, 2010, runs eight pages, and is listed in the book's Appendix I among documents lodged with DIA. McMoneagle produced an accurate sketch of the ranch's buildings and topography, correctly described the two ranch managers and two security guards, and perceived a fifth individual - male, 60-70 pounds, 4'3" tall, hairless, invisible to ranch personnel - who attempted communication perceived "to come from above and behind their heads." Some retellings give the target code as "26610"; the book text says "22610."[^10]
+
+### BAASS recruitment
+
+The BAASS Ten Month Report (DOW-UAP-D172, July 30, 2009) documents the recruitment behind the 2010 session: [[Hal Puthoff]]'s [[EarthTech International|EarthTech]] "contacted two leaders of now-private remote viewing groups, both of whom were RV participants in the Army INSCOM program [redacted] and one of the original developers of the SRI/DIA RV Training Program [redacted]" - names masked as 1843(a)(2) in the PURSUE release but identified in the book as McMoneagle, [[Paul H. Smith]], and [[Ingo Swann]] - and asked whether they would participate "under non-public-disclosure conditions"; all agreed. The report also records BAASS's proposed in-house RV program structure, blind-targeting protocols, and a "Psychics and Sensitives" plan to deploy calibrated psychics on the ranch property.[^11]
+
 ### Footnotes
 
 [^1]: Grill Flame volunteer security agreements, consent statements, and counseling statements for Joseph W. McMoneagle (February 8, 1979; October 26, 1979; February 19, 1980), Melvin C. Riley (February 8, 1979), and Robert C. Cowart (June 3 and October 2, 1981), and "Requirement for Access to DIA Sun Streak Project (Brian Buzby)," May 10, 1985, CIA-RDP96-00789R0021001500 series.
@@ -78,3 +92,7 @@ He published two books describing his work and his theoretical framework: *Mind 
 [^5]: Security Support Detachment, USAINSCOM, memorandum for record "Continuation of MIAS Advanced Training (U)," March 29, 1984. CIA-RDP96-00788R001700210002-0, CIA reading room, STARGATE collection.
 [^6]: US Army Intelligence and Security Command, *Center Lane Information Papers for Director, Defense Intelligence Agency*, March 7, 1985. CIA-RDP96-00788R000400060001-2, CIA reading room, STARGATE collection.
 [^7]: Internal Revenue Service, Forms 990 of The Monroe Institute, tax years 2016, 2017 and 2018, Part VII, object IDs 201721239349301212, 201832569349300913 and 201920829349300002.
+[^8]: Bigelow Podcast, episode 4 (Robert Bigelow interview); corroborated in UFO-journalism retellings of the NIDS-era sessions.
+[^9]: Colm A. Kelleher and George Knapp, *Hunt for the Skinwalker* (Paraview Pocket Books, 2005), ch. 26; IRVA newsletter review, November 2026.
+[^10]: Lacatski, Kelleher, and Knapp, *Skinwalkers at the Pentagon* (2021), remote-viewing chapter and Appendix I; deliverable "Remote Viewing of Utah Ranch by Joe McMoneagle, BAASS, 27 February 2010 (8 pages)."
+[^11]: BAASS, "Ten Month Report," DOW-UAP-D172, July 30, 2009, Appendix 2 "Remote Viewing Program," "BAASS RV Program Structure," and "Psychics and Sensitives" sections. https://uapbrowser.com (PURSUE release)

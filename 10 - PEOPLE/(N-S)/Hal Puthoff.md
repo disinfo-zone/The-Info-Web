@@ -125,6 +125,18 @@ In the acknowledgments of his "Teleportation Physics Study" (AFRL-PR-ED-TR-2003-
 
 This places a documented channel by which the remote-viewing program's classified-era knowledge, reached a separate Air Force contract effort on speculative physics run through Davis's company Warp Drive Metrics at Las Vegas.[^28][^29]
 
+### NIDS Science Advisory Board
+
+A listing preserved on the skinwalkerranch.org players page reproduces the National Institute for Discovery Science Science Advisory Board roster with "Harold E. Puthoff, Ph.D., Chairman of the Board," alongside [[Edgar Mitchell]], [[Jacques Vallee]], [[Jessica Utts]], and other parapsychology figures, with NIDS staff including [[Colm Kelleher]]. The same page states Puthoff "posted a NIDS mission statement on USENET in March, 1996" and that he "is working with Robert Bigelow and his National Institute for Discovery Science." [[Robert Bigelow]] formed NIDS in October 1995 and bought [[Skinwalker Ranch]] in September 1996.[^30][^31]
+
+### BAASS remote-viewing program
+
+The BAASS Ten Month Report (DOW-UAP-D172, July 30, 2009) documents that [[EarthTech International|EarthTech]], the consulting firm Puthoff founded and chairs through the [[Institute for Advanced Studies at Austin]], proposed to provide "expertise/oversight" for a BAASS in-house remote-viewing program. EarthTech "contacted two leaders of now-private remote viewing groups, both of whom were RV participants in the Army INSCOM program [redacted] and one of the original developers of the SRI/DIA RV Training Program [redacted]" - names masked in the PURSUE release but identified in *Skinwalkers at the Pentagon* as [[Joe McMoneagle]], [[Paul H. Smith]], and [[Ingo Swann]] - and asked whether they would participate "under non-public-disclosure conditions"; all agreed. The report notes the effort "appears that such an initiative is quite feasible" pending sponsor discussion of structure and budget.[^32]
+
+*Skinwalkers at the Pentagon* states that BAASS "counted among its ranks of senior advisors none other than Hal Puthoff, the father of the CIA's Remote Viewing Program," and that Puthoff's "enormous experience in the STAR GATE and other remote viewing programs, together with an international cadre of collaborators, meant that BAASS could 'jump start' a remote viewing program with only minimal set up time." The proposal's "Eighth Approach - Remote Sensing" called for "the implementation of a high-quality remote sensing ('remote viewing') program" using "pre-calibrated world class practitioners who were trained in the DIA program." The AAWSAP contract ultimately excluded a remote-viewing development program "primarily due to cost," but DIA granted "a limited feasibility test" - the March 2010 blind session by McMoneagle on target "22610," Skinwalker Ranch.[^33]
+
+The resulting session is the only executed BAASS remote-viewing tasking publicly documented: the eight-page deliverable "Remote Viewing of Utah Ranch by Joe McMoneagle, BAASS" dated February 27, 2010, listed in the book's Appendix I among documents lodged with DIA.[^34]
+
 ### Footnotes
 
 [^1]: Jim Schnabel, *Remote Viewers: The Secret History of America's Psychic Spies* (Dell, 1997), passage on Scientology following the Nature publication and Time cover story; chapter notes "Puthoff and Swann resign: Puthoff; Swann" and "Scientologists everywhere: Swann; Wilhelm 1976." https://archive.org/details/jim-schnabel-remote-viewers-the-secret-history-of-americas-psychic-spies_2
@@ -156,3 +168,8 @@ This places a documented channel by which the remote-viewing program's classifie
 [^27]: H. E. Puthoff, "Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering," Journal of the British Interplanetary Society 63 (2010), arXiv:1204.2184.
 [^28]: Eric W. Davis, "Teleportation Physics Study," Final Report AFRL-PR-ED-TR-2003-0034, Air Force Research Laboratory, under contract F04611-99-C-0025, 2003 (acknowledgments). https://archive.org/details/DTIC_ADA425545
 [^29]: Eric W. Davis, "Advanced Propulsion Study," Final Report AFRL-PR-ED-TR-2004-0024, Air Force Research Laboratory, under contract F04611-99-C-0025, September 2004 (acknowledgments). https://documents.theblackvault.com/documents/aviation/ADA426465.pdf
+[^30]: skinwalkerranch.org, "Players and Organizations Involved" page, NIDS Science Advisory Board roster and Puthoff entry. https://www.skinwalkerranch.org/players/
+[^31]: Ibid.; NIDS formation date per Las Vegas Review-Journal, October 24, 1996.
+[^32]: BAASS, "Ten Month Report," DOW-UAP-D172, July 30, 2009, Appendix 2 "BAASS RV Program Structure." https://uapbrowser.com (PURSUE release)
+[^33]: Lacatski, Kelleher, and Knapp, *Skinwalkers at the Pentagon* (2021), "BAASS Program on Utilizing Scientific Remote Viewing" and proposal reproduction.
+[^34]: Ibid., Appendix I.

@@ -62,6 +62,10 @@ Lang's post-mortem, "What Caused the Failure of the BAASS - MUFON SIP Program?" 
 
 His follow-up piece, "What We Learned and What We Lost! BAASS-MUFON SIP Program," appeared at The UFO Chronicles on April 26, 2011.[^12]
 
+### The three STAR Team incarnations
+
+Lang's own account divides the unit's history into three distinct programs sharing one name: the original MUFON STAR Team (2007 to February 2009, unfunded, decentralized with a team coordinator, no CMS monitoring, no reporting protocol, individually owned equipment, restrictive confidentiality agreement, ten members); the BAASS SIP Project STAR Team (February 2009 to January 2010, totally funded, paid management and dispatch, 24/7 CMS monitoring and case vetting, verified witness contact, paid investigators and travel, virtual standby scheduling by geography, overnight-shipped high-tech equipment, formal SOP and report format, engraved ID badges, state coordinators, publishable case reports); and MUFON's current STAR Team (April 2010 to present, unfunded, back to the coordinator model with no monitoring, protocol, or equipment).[^17] His 2021 book "UFO Investigation: The Methodology for a New Age" (ISBN 0988360683) codifies the methodology he developed running SIP, including chapter 13, "An SOP for investigation methodology."[^5]
+
 ### Post-SIP career detail
 
 Beyond the private-investigator license and TSA liaison work, Lang's career record includes a 2002 Virginia Police Academy attendance and reserve deputy commission with the Albemarle County Sheriff's Office, service as a Search and Rescue Field Team Leader with the Virginia Department of Emergency Services, and Department of Justice WMD Responder certification.[^13] He held an FAA commercial pilot certificate, consistent with his B.S. in Aeronautical Science from Embry-Riddle.[^14]
@@ -88,3 +92,4 @@ Lang recorded a long-form interview for the Cryptic Chronicles podcast as episod
 [^14]: "Richard Lang" speaker/conference bios (FAA commercial pilot; Embry-Riddle Aeronautical University B.S.). https://www.mufon.com
 [^15]: Cryptic Chronicles podcast, episode 153, Richard Lang interview (SIP program account). https://www.crypticchronicles.com
 [^16]: Richard Lang, "What caused the Failure of the BAASS - MUFON SIP Program?," March 6, 2011, and "What We Learned and What We Lost!," April 26, 2011 (originally langonlinemedia.com; republished The UFO Chronicles). https://www.theufochronicles.com
+[^17]: Richard Lang, STAR Team program descriptions and SIP logistics posts, ufos-scientificresearch.blogspot.com (three incarnations; pay rates; dispatch operation; job descriptions). https://ufos-scientificresearch.blogspot.com/

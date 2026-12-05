@@ -22,6 +22,20 @@ Adamantium Real Estate, LLC is the title-holding entity for [[Skinwalker Ranch]]
 
 The Delaware filing predates the ranch purchase by roughly a month, and the Utah foreign registration followed. Newsweek described Adamantium as managing the property on behalf of an anonymous owner, a characterization published before Fugal's 2020 disclosure.[^5] The entity's Utah address of record places it in the Salt Lake City area, consistent with Fugal's business seat.[^6]
 
+The OpenCorporates Delaware record for company 6000709 lists the company address as 6550 S Millrock Dr Ste 200, Salt Lake City, UT 84121, and the Utah foreign registration lists agent CT Corporation System of Midvale, Utah.[^10] UBMedia's September 24, 2016 report has Thomas Winterton, the ranch superintendent, representing Adamantium before the [[Uintah County Commission]] in the [[Hicken Ranch Road]] vacation petition, with the beneficial owner kept anonymous "for business purposes."[^11]
+
+### Parcel holdings
+
+Uintah County parcel services show Adamantium Real Estate LLC as owner of record on all seven ranch parcels, address-dated April 11, 2016, 480.19 acres total, all zoned A-4 Agricultural: serials 14:033:0003, 15:004:0001, 15:004:0002, 15:004:0003, 15:005:0001, 15:005:0002, and 15:005:0004 across Secs 33 T2S R1E and Secs 4-5 T3S R1E. The identical geometry appears on the December 19, 2015 assessor snapshot under BIGELOW UTAH LIMITED LIABILITY CO, establishing the seller-side entity name not previously in the vault record.[^12][^13]
+
+### Naming variants
+
+Contemporary coverage alternated between "Adamantium Real Estate" and "Adamantium Holdings." UBMedia's related-story copy and a Paracast forum thread preserve Winterton's reported statement that the buyer was "associated with BIGELOW"; UBMedia corrected the record that no proof of Bigelow ownership had been produced. A separate Utah domestic entity, ADAMANTIUM HOLDINGS, LLC (domestic number 6858805-0160, Wichita Falls, Texas address, agent in Highland, Utah, trading names CORE HEALTH WORKS and NEIGHBORWOODWORKS), surfaced in OpenCorporates searches and is almost certainly unrelated, but the name collision has confused secondary coverage.[^14][^15]
+
+### Sale price
+
+The purchase price is unresolved in public record: about $500,000 per the New York Times-derived figure used in 2021 coverage, $4.5 million in promotional material, and undisclosed per Fugal's own statements to Vice and Utah Business. Participants in the transaction were reportedly bound by non-disclosure agreements.[^16][^17]
+
 ### SKINWALKER RANCH trademark
 
 Adamantium filed a United States service mark application for "Skinwalker Ranch" on February 15, 2017. Registration issued April 14, 2020 in International Class 41 covering "providing recreation facilities; entertainment services, namely, creation, development, production, and distribution of multimedia content, internet content, motion pictures, and television shows." A second application filed June 21, 2021 covering cups and mugs, shirts, shorts and hats was registered July 12, 2022.[^7] The Class 41 registration covers the mark used by the History Channel series produced under Fugal's agreement with the network.[^8]
@@ -41,3 +55,11 @@ On October 14, 2025 the Uintah County Community Development Office addressed a l
 [^7]: USPTO records for the SKINWALKER RANCH mark: application filed February 15, 2017, registered April 14, 2020 (Class 41); second application filed June 21, 2021, registered July 12, 2022. https://uspto.report/TM/90785789/APP20210624101850/
 [^8]: "Inside Skinwalker Ranch: A Paranormal Hotbed of UFO Research," Vice, January 30, 2020. https://www.vice.com/en/article/inside-skinwalker-ranch-a-paranormal-hotbed-of-ufo-research/
 [^9]: "Skinwalker Ranch Fans' Emails to Uintah County Reflect Dubious UFO Culture," Expanding Frontiers Research, November 2025. https://www.expandingfrontiersresearch.org/post/skinwalker-ranch-fans-urged-to-email-county-to-oppose-permit
+[^10]: OpenCorporates, Adamantium Real Estate, LLC records us_de/6000709 and us_ut/14689745-0161. https://opencorporates.com/companies/us_de/6000709
+[^11]: UBMedia, "Skinwalker Ranch activity shifts from paranormal to prosecutable," September 24, 2016 (Wayback capture).
+[^12]: Uintah County ArcGIS services, Parcel_Dissolve_Feature and Uintah_County_Parcels FeatureServers (services2.arcgis.com/hXpEabPCti3ndOBX); serial-level attributes.
+[^13]: Uintah County Zoning MapServer layer 0, A4 Agricultural at all seven parcel centroids.
+[^14]: The Paracast Community Forums, "Skinwalker Ranch no longer owed by Bigelow?" thread, September 2016. https://www.theparacast.com/forum/threads/skinwalker-ranch-no-longer-owed-by-bigelow.17798/
+[^15]: OpenCorporates Utah search results for ADAMANTIUM HOLDINGS, LLC, domestic number 6858805-0160.
+[^16]: David Howard, Popular Mechanics, October 1, 2024; "Brandon Fugal owner of Skinwalker Ranch," Vice, March 10, 2020.
+[^17]: "Why Brandon Fugal bought Skinwalker Ranch," Utah Business, December 15, 2020. https://www.utahbusiness.com/building-development/2020/12/15/why-a-millionaire-real-estate-mogul-bought-skinwalker-ranch/

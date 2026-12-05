@@ -67,6 +67,12 @@ Swann published several books articulating his theoretical and experiential fram
 
 Swann maintained an active painting career throughout his life, exhibiting abstract works that incorporated imagery from his remote viewing sessions. He died January 31, 2013, in New York City.
 
+### BAASS recruitment approach
+
+The BAASS Ten Month Report (DOW-UAP-D172, July 30, 2009) states that [[Hal Puthoff]]'s [[EarthTech International|EarthTech]], providing proposed "expertise/oversight" for a [[Bigelow Aerospace Advanced Space Studies|BAASS]] in-house remote-viewing program, "contacted two leaders of now-private remote viewing groups, both of whom were RV participants in the Army INSCOM program [redacted] and one of the original developers of the SRI/DIA RV Training Program [redacted]" and asked whether they would consider "participating in further work in this area under non-public-disclosure conditions"; all said yes. Names are masked as 1843(a)(2) in the PURSUE release.[^12]
+
+*Skinwalkers at the Pentagon* identifies the three contacted figures as [[Joe McMoneagle]], [[Paul H. Smith]], and Swann. Swann fits the third descriptor - "one of the original developers of the SRI/DIA RV Training Program" - as the developer of [[Coordinate Remote Viewing]], the method that became the Army program's standard. He was alive throughout the relevant window, dying January 31, 2013, but no executed Swann remote-viewing session for BAASS or on [[Skinwalker Ranch]] is documented in the released record; the only executed session publicly documented is McMoneagle's March 2010 tasking on target "22610."[^13]
+
 ### Footnotes
 
 [^1]: Jim Schnabel, *Remote Viewers: The Secret History of America's Psychic Spies* (Dell, 1997), passage on Scientology following the Time cover story; chapter note "Puthoff and Swann resign: Puthoff; Swann." https://archive.org/details/jim-schnabel-remote-viewers-the-secret-history-of-americas-psychic-spies_2
@@ -80,3 +86,5 @@ Swann maintained an active painting career throughout his life, exhibiting abstr
 [^9]: *Report by the Grill Flame Scientific Evaluation Committee,* December 1979, Manfred Gale, chairman, CIA-RDP96-00788R001300120001-5.
 [^10]: "List of Events from September 1977 to January 1986," Army chronology, undated, CIA-RDP96-00788R001100020001-8. cia.gov/readingroom/docs/CIA-RDP96-00788R001100020001-8.pdf. Entry "JULY 82": "Grill Flame personnel begin training at SRI-International in the new Coordinate Remote Viewing (CRV) method."
 [^11]: Jim Schnabel, "Tinker, Tailor, Soldier, Psi," *Independent on Sunday*, August 27, 1995, CIA-RDP96-00791R000100030073-5. cia.gov/readingroom/docs/CIA-RDP96-00791R000100030073-5.pdf.
+[^12]: BAASS, "Ten Month Report," DOW-UAP-D172, July 30, 2009, Appendix 2 "BAASS RV Program Structure." https://uapbrowser.com (PURSUE release)
+[^13]: Lacatski, Kelleher, and Knapp, *Skinwalkers at the Pentagon* (2021), "BAASS Program on Utilizing Scientific Remote Viewing" and Appendix I.
