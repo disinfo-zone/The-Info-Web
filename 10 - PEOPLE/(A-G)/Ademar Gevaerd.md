@@ -64,6 +64,54 @@ The BAASS Ten Month Report describes its South Team meeting with Gevaerd under r
 
 Gevaerd founded the Instituto Brasileiro de Exopolítica (IBEXO) in Curitiba in December 2017 and was a co-founder of the International Coalition for Extraterrestrial Research (ICER) in Moscow in 2018, serving as its director for South and Central America; he also claimed more than 700 field investigations of UFO cases in Brazilian territory, including work on the 1996 Varginha incident.[^2][^4] He died on December 9, 2022, at age 60, in Curitiba after a domestic accident that left him hospitalized at the Hospital Pilar.[^1][^2][^4]
 
+New versus the existing page: precise death circumstances; the post-2022 succession chain for Revista UFO (Daniel Gevaerd -> Thiago Ticchetti -> UFO Intermediações/Dakila, February 2026); correction that "Revista UFO" proper began March 1988 while Gevaerd's first magazine was Ufologia Nacional e Internacional (1985); the 2017 full-archive digital release; MUFON Brazil director chronology (van Putten ~1991, Gevaerd from 1993, Emeritus); CUFOS and AIUCO roles; and the CBU/CBPDV organizational structure around him.
+
+### Death
+
+Gevaerd fell at home on November 30, 2022, and died on December 9, 2022, at the Hospital Pilar in Curitiba; he was 60.[^9] MUFON's obituary describes him as "National Director Emeritus of MUFON in Brazil" and credits him, together with [[Marco Antônio Petit]], with bringing Captain [[Uyrangê Hollanda]] and the [[Operation Plate]] events to the public.[^10]
+
+### Publication career and Revista UFO succession
+
+Gevaerd abandoned chemistry teaching in the mid-1980s to work exclusively in ufology. His first magazine was Ufologia Nacional e Internacional (1985), followed by Parapsicologia Hoje, PSI-UFO, Temas Avançados, and Biblioteca UFO; the magazine that bears his name, [[Revista UFO]], published issue 1 in March 1988 in Campo Grande and is the CBPDV's statutory organ.[^11][^12] Gevaerd's own biography page states "Em 1985, fundou a Revista UFO," conflating the predecessor titles with the 1988 magazine.[^13]
+
+After his death his son Daniel Gevaerd - who had worked in the magazine since age 14 - assumed direction, and [[Thiago Luiz Ticchetti]] served as editor for roughly three years before becoming co-editor with Daniel from 2024. In February 2026 the magazine completed a transition into "UFO Intermediações" under Urandir Fernandes de Oliveira, part of the 23-company Grupo Dakila Pesquisas ecosystem; the publisher of record is now DAKILA COMUNICACAO E SERVICOS LTDA, CNPJ 58.307.643/0001-62.[^14][^15]
+
+In June 2017 the magazine had released its entire archive - roughly 400 editions through December 2016, including all predecessor titles - in digital format.[^16]
+
+### MUFON Brazil chronology
+
+The first MUFON national director in Brazil was Philippe Piet van Putten, appointed around 1991, who failed to build a state structure. Gevaerd was named director and presented his program at a Congresso Brasileiro de Ufologia, with the 1996 restructuring article describing roughly 40 state and regional directors named across 18 states plus the Federal District; Revista UFO dates his directorship from 1993. In September 2017 Ticchetti was named national assistant director. Gevaerd also represented the [[CBPDV]]'s parent network internationally: invited by J. Allen Hynek in the 1980s to represent the Center for UFO Studies (CUFOS) in Brazil, and director for Latin America of the Annual International UFO Congress; he claimed more than 700 field investigations of UFO cases in Brazil and appearances in dozens of countries.[^17][^18][^19]
+
+New material vs. existing page: Revista UFO's founding details and predecessor publications; the state of the digital back-issue archive (130-edition CD collection, commercial 300-issue PDF sale, no public digitized index); CBPDV and CBU succession (Marco Antonio Petit as CBU president, Thiago Ticchetti's CBU presidency, Fernando de Aragao Ramalho as vice-president); the Grupo Dakila / UFO Intermediações corporate transition; the issue-by-issue map of the Dossie Amazonia and Hollanda interview series; and the September 16, 2025 public hearing at the Chamber of Deputies.
+
+### Revista UFO publication record
+
+Revista UFO's first edition was March 1988, founded by Gevaerd in Campo Grande, Mato Grosso do Sul.[^20] His predecessor publications ran 1985-1987: Ufologia Nacional & Internacional (1985-1986), Parapsicologia Hoje (1985-1986), PSI-UFO (1986-1987), and Temas Avançados (1987); he also created UFO Especial (1988-1998), UFO Documento (1989-1991), the Biblioteca UFO book series (1991-1993), Esotera (2001-2002), and Contato.[^21] Issue 100 was June 2004; Gevaerd's own centennial editorial records over 5,000 pages, nearly 1,000 articles, about 4,000 photos, more than 300 contributing ufologists, and seven times as many reader correspondents.[^22]
+
+In June 2010 ufo.com.br offered a 130-edition CD collection covering Ufologia Nacional & Internacional (10 issues), UFO Especial (25), UFO Documento (2), and Revista UFO issues 1-93 (1988-2003), plus bonus runs of the predecessor titles.[^21] As of 2025-2026, lojadaufo.com.br sells a complete "UFO 001-300" collection (March 1988 through December 2025) as PDFs at roughly R$2 per issue, under the entity "A.J. Gevaerd Ufologia ME," CNPJ 22.328.431/0001-14, Rua Antonio Maria Coelho 423, Planalto, CEP 79009-380, Cuiaba, Mato Grosso (area code 67).[^23] The ufo.com.br site itself has no public digitized back-issue index; full issues appear member-gated behind assinatura.ufo.com.br, though many old articles are republished on the site with their original publication dates.
+
+### Dossie Amazonia issue map
+
+The historic Uyrangê Hollanda interview was conducted by Gevaerd and co-editor Marco Antonio Petit at Hollanda's Cabo Frio apartment over 48 hours in early August 1997, and published across Revista UFO issues 54 and 55 (October and November 1997); a reedited version appeared as issue 101 (July 2004).[^24][^25] The broader "Dossie Amazonia" series ran issues 114-117, covering interviews with Wellaide Cecim and journalist Carlos Mendes; issue 118 ("Ponto de Encontro") retrospectively covered Hollanda's October 2, 1997 death, which ufo.com.br describes as suicide shortly after the interview.[^26][^27] Hollanda's only public conference was September 7, 1997, at the IBAM auditorium in Rio de Janeiro.[^25]
+
+### CBPDV and CBU succession
+
+CBPDV was founded in 1983 in Curitiba and had more than 2,000 associates at Gevaerd's death.[^28] The Comissão Brasileira de Ufólogos (CBU) was constituted in 1997 after the First World UFO Forum in Brasilia. After Gevaerd's death the named succession was: Thiago Luiz Ticchetti served as CBU president for seven years and as Revista UFO editor for about three years after December 2022; Marco Antonio Petit de Castro is current CBU president and Revista UFO co-editor; Fernando de Aragao Ramalho is CBU vice-president; Carlos Odone is secretary; Lallá Barreto and Vitório Pacaccini are members/consultants.[^29][^30]
+
+On September 16, 2025, the CBU secured a public hearing at the Câmara dos Deputados, Comissão de Legislação Participativa, under Requerimento de Audiência Pública no. 154/2024 introduced by deputy Chico Alencar (PSOL-RJ); Ticchetti, Petit, Pacaccini, and Ramalho spoke, with CBU members Odone and Barreto present. The CBU campaign has been reactivated in a "Varginha, Chega de Acobertamento" phase since 2023.[^31][^32] The full hearing video and transcript are on camara.leg.br (evento 79033).
+
+### Corporate transition of Revista UFO
+
+Daniel Fernandes Gevaerd, Gevaerd's son, assumed direction of Revista UFO after his father's death. In an announcement dated February 2, 2026, he disclosed a debt approaching one million reais accumulated during the COVID-19 period and stated that after six months of negotiations Revista UFO was integrated into "UFO Intermediações," a group chaired by Urandir Fernandes de Oliveira, part of the Grupo Dakila Pesquisas ecosystem of 23 companies. He stated no staff were removed and that Ticchetti participated in the transition talks.[^33] The corporate entity of record remains "A.J. Gevaerd Ufologia ME" (CNPJ 22.328.431/0001-14).[^23]
+
+### Other organizations
+
+Gevaerd founded the Instituto Brasileiro de Exopolítica (IBEXO) in Curitiba in December 2017, and co-founded the International Coalition for Extraterrestrial Research (ICER) in Moscow in 2018, serving as its director for South and Central America. No archives for either organization were located.[^28]
+
+### Archives
+
+Gevaerd's personal research site ufologie.net remains live; the Colares summary page (htm/colaresgevaerd01.htm) is preserved in the Wayback Machine (April 27, 2025 snapshot). A full Wayback crawl of ufologie.net would capture his article corpus; this was not done in this run. Brazilian succession records are not public; organizational records presumably remain with CBPDV/UFO Intermediações/Grupo Dakila.
+
 ### Footnotes
 
 [^1]: MUFON, "A.J. GEVAERD, FAMED BRAZILIAN UFO RESEARCHER, HAS PASSED," December 9, 2022. https://mufon.com/2022/12/09/a-j-gevaerd-famed-brazilian-ufo-researcher-has-passed/
@@ -74,3 +122,28 @@ Gevaerd founded the Instituto Brasileiro de Exopolítica (IBEXO) in Curitiba in 
 [^6]: Bigelow Aerospace Advanced Space Studies, "Anomalous Acute and Subacute Field Effects on Human Biological Tissues" DIRD, March 11, 2010 (PURSUE release DOW-UAP-D128), reference [9] citing http://www.ufologie.net/htm/colaresgevaerd01.htm . https://www.war.gov/UFO/search/dird/
 [^7]: Bob Pratt, "About This Site," The Bob Pratt Files (Perigo Alienígena no Brasil published 2003 by A.J. Gevaerd). http://www.jerrypippin.com/Bob%20Pratt/aboutthissite.htm
 [^8]: UFO magazine (ufo.com.br), "Manifesto da Ufologia Brasileira" (CBU constituted 1997; "UFOs, Liberdade de Informação Já" campaign launched April 15, 2004; named CBU members) and "Revista UFO e Comissão Brasileira de Ufólogos (CBU) retomam a campanha 'UFOs, Liberdade de Informação Já'" (2005 CBU visit to VI COMAR and COMDABRA). https://ufo.com.br/manifesto-da-ufologia-brasileira/ ; https://ufo.com.br/revista-ufo-cbu-liberdade-informacao/
+[^9]: Revista UFO byline biography (ufo.com.br) - fall at home November 30, 2022; died December 9, 2022, Hospital Pilar, Curitiba. https://ufo.com.br/segredos-militares/
+[^10]: "A.J. GEVAERD, FAMED BRAZILIAN UFO RESEARCHER, HAS PASSED," MUFON, December 9, 2022. https://mufon.com/2022/12/09/a-j-gevaerd-famed-brazilian-ufo-researcher-has-passed/
+[^11]: "Revista UFO Digital," Revista UFO (ufo.com.br), June 6, 2010 (Ufologia Nacional e Internacional 1985-86, Parapsicologia Hoje 1985-86, PSI-UFO 1986-87, Temas Avançados 1987, Esotera 2001-02, Biblioteca UFO 1991-93). https://ufo.com.br/revista-ufo-digital-todas-as-edicoes-da-revista-ufo-e-ufo-especial-agora-podem-ser-vistas-em-dvd/
+[^12]: Revista UFO site footer and subscription page (issue 1 = March 1988, Campo Grande; ISSN 1414-1833). https://assinaturas.ufo.com.br/
+[^13]: Ademar José Gevaerd biography, Revista UFO (ufo.com.br). https://ufo.com.br/gevaerd/
+[^14]: Daniel Gevaerd, "Conheça um pouco sobre Daniel Gevaerd, o herdeiro da Revista UFO," ufo.com.br (updated February 2, 2026). https://ufo.com.br/daniel/
+[^15]: "Comunicado oficial de Daniel Gevaerd," dakila.com.br, February 10, 2026. https://www.dakila.com.br/noticias/comunicado-oficial-de-daniel-gevaerd/
+[^16]: "No Dia Mundial dos Discos Voadores, a Revista UFO dá um presente para a Ufologia Brasileira," Revista UFO (ufo.com.br), June 23, 2017. https://ufo.com.br/no-dia-mundial-dos-discos-voadores-a-revista-ufo-da-um-presente-para-a-ufologia-brasileira/
+[^17]: "MUFON reestruturada no Brasil," Revista UFO (ufo.com.br), February 1, 1996 (van Putten first director ~1991; ~40 state directors; Gevaerd's naming). https://ufo.com.br/mufon-reestruturada-no-brasil/
+[^18]: "A Revista UFO anuncia uma parceria internacional com a MUFON," Revista UFO (ufo.com.br), September 19, 2017 (director since 1993; Ticchetti assistant; Kurowski research coordinator). https://ufo.com.br/a-revista-ufo-anuncia-uma-parceria-internacional-com-a-mufon/
+[^19]: Ademar José Gevaerd biography, Revista UFO (ufo.com.br) (CUFOS invitation via Hynek; AIUCO Latin America director; 700+ investigations). https://ufo.com.br/gevaerd/
+[^20]: ufo.com.br, "Edições." https://ufo.com.br/edicoes/
+[^21]: ufo.com.br, "20 Anos da Revista UFO em CDs," June 6, 2010. https://ufo.com.br/20_anos_da_revista_ufo_em_cd_s/
+[^22]: A. J. Gevaerd, "Enfim, eis a centésima edição da Revista UFO," June 2004. https://ufo.com.br/enfim-eis-a-centesima-edicao-da-revista-ufo/
+[^23]: lojadaufo.com.br, "UFO 001 - 300," product listing. https://lojadaufo.com.br/baixe-colecao-revistas-ufo
+[^24]: ufo.com.br, "Coronel rompe silêncio sobre UFOs," October 1, 1997. https://ufo.com.br/coronel-rompe-silencio-sobre-ufos/
+[^25]: Marco Antonio Petit, "Dossiê Amazônia - O último depoimento de Uyrangê Hollanda," December 1, 2005. https://ufo.com.br/dossie-amazonia-o-ultimo-depoimento-de-uyrange-hollanda-fornece-inspiracao-para-reflexoes/
+[^26]: ufo.com.br, "Apresentados fatos até agora desconhecidos sobre a Operação Prato." https://ufo.com.br/apresentados-fatos-ate-agora-desconhecidos-sobre-a-operacao-prato/
+[^27]: ufo.com.br, "Edição 118 - PONTO DE ENCONTRO." https://ufo.com.br/edicao-118-ponto-de-encontro/
+[^28]: ufo.com.br, "LUTO: Falece A. J. Gevaerd," December 2022. https://ufo.com.br/falece-a-j-gevaerd-um-dos-maiores-contribuidores-da-ufologia-de-todos-os-tempos/
+[^29]: esquadraoufo.com.br, "Conheça os membros do Esquadrão UFO." https://esquadraoufo.com.br/conheca-os-membros-do-esquadrao-ufo/
+[^30]: ufo.com.br, "CBU em Audiência no Congresso Nacional," September 25, 2024. https://ufo.com.br/cbu-em-audiencia-no-congresso-nacional/
+[^31]: ufo.com.br, "Audiência pública reúne Ufólogos em Brasília," September 18, 2025. https://ufo.com.br/audiencia-ufologos-brasilia/
+[^32]: Câmara dos Deputados, evento 79033, CLP public hearing September 16, 2025. https://www.camara.leg.br/evento-legislativo/79033
+[^33]: Daniel Gevaerd, "Conheça um pouco sobre Daniel Gevaerd," ufo.com.br, updated February 2, 2026. https://ufo.com.br/daniel/

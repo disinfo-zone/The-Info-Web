@@ -49,6 +49,14 @@ On September 7, 1997, Petit arranged the only public conference Hollanda ever ga
 
 Hollanda is the central figure of the BAASS "Project Colares" effort. The December 2008 BAASS Project Management Plan directs researchers to obtain the Operation Plate files from Brazilian sources, secure the medical records of the 1977 victims, interview the physician who ran the Colares health unit, and leverage the Brazilian files that portions of which had been posted on the internet at the Revista UFO document page; the plan lists Hollanda by role as the operation's lead investigator and notes the team was identified as nine military members.[^6] The March 2009 report cites Operation Plate military statistics drawn from the same record: 179 Colares events in the CAPELLA database, of which 151 were reported by and 94 observed by the military team, and about 300 photographs taken.[^7] [[Bob Pratt]] had interviewed Hollanda in 1981, while Hollanda was still a major, and again in 1997, roughly two months before his death.[^8]
 
+New versus the existing page: the March 2001 MUFON UFO Journal article by Daniel Rebisso Giese, Cynthia Luce, and [[Bob Pratt]] reporting Hollanda's early-1997 statements to Gevaerd of larger media counts (500+ photos, 3+ hours of film in October-December 1977 alone, more than 1,000 photos believed to exist, more than 1,000 witnesses/victims interviewed, final report over 500 pages) - figures that conflict with the vault's ~300 photographs and ~15 hours of film.
+
+### MUFON Journal account
+
+The March 2001 MUFON UFO Journal (No. 395) carried a Brazil feature, "Brazilian military reportedly films crafts entering water," by Giese, Luce, and Pratt. It reports that when Hollanda first went public in early 1997 he told [[Ademar Gevaerd]], "MUFON's director for Brazil and publisher of a UFO magazine," that his team took more than 500 photos and more than three hours of motion picture films of UFOs in October, November, and December 1977 alone, that he believed more than a thousand photos existed, that the team spoke to more than a thousand victims or witnesses, and that the final report exceeded 500 pages; the report, photos, and films were sent to Air Force Intelligence headquarters in Brasília.[^9]
+
+The vault page's figures (~300 photographs, ~15 hours of film) come from the Hollanda/BAASS record; the Journal's numbers likely reflect Hollanda's own inclusive claims rather than the cataloged archive, but the discrepancy is unresolved in the sources reviewed.
+
 ### Footnotes
 
 [^1]: "Operação Prato," Portuguese-language ufology documentation via Arquivo UFO/Eurisko and Revista UFO dossiers (ufo.com.br). https://ufo.com.br/
@@ -59,3 +67,4 @@ Hollanda is the central figure of the BAASS "Project Colares" effort. The Decemb
 [^6]: Bigelow Aerospace Advanced Space Studies, "Project Management Plan," December 2008 (PURSUE release DOW-UAP-D168), Project Colares section. https://www.war.gov/UFO/
 [^7]: Bigelow Aerospace Advanced Space Studies, "Monthly Report," March 2009 (PURSUE release DOW-UAP-D169), Project Colares/Brazil section. https://www.war.gov/UFO/
 [^8]: Bob Pratt, "UFO Danger Zone: Terror and Death in Brazil - What Next?" (Horus House Press, 1996) and BAASS Ten Month Report (DOW-UAP-D172) Pratt archive catalog. https://www.war.gov/UFO/
+[^9]: Daniel Rebisso Giese, Cynthia Luce, and Bob Pratt, "Brazilian military reportedly films crafts entering water," MUFON UFO Journal, March 2001, No. 395, pp. 10-11 (IAPSOP scan). https://iapsop.com/archive/materials/mufon_ufo_journal/mufon_ufo_journal_n395_mar_2001.pdf

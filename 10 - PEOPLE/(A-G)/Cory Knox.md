@@ -1,0 +1,35 @@
+---
+category: "Key Figures"
+tags:
+  - Person
+  - UFO
+  - NimitzEncounter
+  - BAASS
+  - AAWSAP
+summary: \"US Navy captain \"Cory\" Knox, VMFA-232 intelligence officer in the 2004 Nimitz Tic Tac intercept.\"
+relations:
+  - type: member_of
+    with: "[[VMFA-232]]"
+    role: "Intelligence Officer, USS Princeton air wing, November 2004"
+    start: 2004-11-14
+    fn: 1
+  - type: participant_in
+    with: "[[Tic Tac]]"
+    role: "Intelligence Officer who debriefed Kurth at the Carrier Intelligence Center, November 14, 2004"
+    start: 2004-11-14
+    fn: 1
+---
+
+### Background
+
+Capt. Cory Knox served as Intelligence Officer of VMFA-232 aboard USS Princeton in November 2004. LT Col Douglas "Cheeks" Kurth, VMFA-232's commanding officer, was flying an F/A-18C Functional Check Flight when Princeton's radar detected the anomalous aerial vehicle during the Nimitz Carrier Strike Group workup. Knox is named in the leaked unredacted copy of the BAASS "Summary Report on BAASS UAP Analysis Capabilities" (November 23, 2010), published as DOW-UAP-D175.[^1]
+
+### The November 14, 2004 account
+
+Kurth's section launched from USS Nimitz at approximately 1030L for the Functional Check Flight, then received Princeton's vectors to the contact. The report records that Kurth recovered aboard Nimitz at approximately 1200L and reported to the Carrier Intelligence Center, where Knox asked him whether he had seen the "supersonic Tic Tac." Kurth described a disturbance on the water below the object resembling frothy waves or boiling water, an attempt at a "helmet lock" that was unsuccessful, and radio dialogue in which the object was described as "holding like a Harrier" (the AV-8B hover-capable jet). The Princeton-side flights never made visual contact with Kurth's aircraft or the object, and Kurth assessed the event possibly involved an object "cloaked" or invisible to the human eye.[^1]
+
+The Kurth/Princeton account is the report's second, independent witness stream alongside the Fravor/Underwood VFA-41 narrative, and it differs in detail on the object's shape and motion.[^1]
+
+### Footnotes
+
+[^1]: BAASS, "Summary Report on BAASS UAP Analysis Capabilities," November 23, 2010, 141 pp., Tic Tac incident sections (report pages ~25-31). Leaked unredacted copy at documents2.theblackvault.com/documents/baass/Tic_Tac_Full_Report1.pdf. Released counterpart: DOW-UAP-D175 (PURSUE Release 07), where the same narrative is redacted under "1843(a)(2)" markers.

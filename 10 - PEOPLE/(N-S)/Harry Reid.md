@@ -20,7 +20,7 @@ relations:
     fn: 7
   - type: funded
     with: "[[Advanced Aerospace Threat Identification Program]]"
-    role: "secured the $10 million add in P.L. 110-252 (enacted June 30, 2008) and the $12 million FY2010 add in P.L. 111-117; requested restricted SAP status for AAWSAP in his June 24, 2009 letter to the Deputy Secretary of Defense"
+    role: "secured the $10 million add in P.L. 110-252 (enacted June 30, 2008) and the $12 million FY2010 add in P.L. 111-118; requested restricted SAP status for AAWSAP in his June 24, 2009 letter to the Deputy Secretary of Defense"
 updated: 2026-12-04
 ---
 [[Harry Reid]] was a [[United States]] Senator from [[Nevada]] who served as the Senate Majority Leader. He was a pivotal figure in the establishment and funding of the [[Advanced Aerospace Threat Identification Program]] (AATIP) and a staunch supporter of the [[Unidentified Anomalous Phenomena]] (UAP) disclosure movement until his death in 2021.[^1]
@@ -47,7 +47,7 @@ Attachment 1 to the letter gives the proposed nickname "Advanced Aerospace Threa
 
 ### Appropriation language in DIA papers
 
-Talking points in the packet prepared for the Deputy Secretary of Defense's November 17, 2009 meeting with Reid state that "Senators Reid and Inouye co-sponsored a $10M earmark in the July 2008 supplemental" and that "a $12M earmark has been allocated to support the program in FY2010." Neither entry names Stevens.[^4] The statutory vehicle for the $10 million add is Public Law 110-252, the Supplemental Appropriations Act, 2008 (H.R. 2642), enacted June 30, 2008, which DIA documents uniformly call the "July 2008 supplemental"; the $12 million FY2010 add sits in the [[Department of Defense]] Appropriations Act, 2010 (P.L. 111-117, enacted December 16, 2009). Neither earmark line is locatable in the unclassified Statutes at Large text, consistent with classified-annex placement.[^20]
+Talking points in the packet prepared for the Deputy Secretary of Defense's November 17, 2009 meeting with Reid state that "Senators Reid and Inouye co-sponsored a $10M earmark in the July 2008 supplemental" and that "a $12M earmark has been allocated to support the program in FY2010." Neither entry names Stevens.[^4] The statutory vehicle for the $10 million add is Public Law 110-252, the Supplemental Appropriations Act, 2008 (H.R. 2642), enacted June 30, 2008, which DIA documents uniformly call the "July 2008 supplemental"; the $12 million FY2010 add sits in the [[Department of Defense]] Appropriations Act, 2010 (P.L. 111-118, enacted December 19, 2009). Neither earmark line is locatable in the unclassified Statutes at Large text, consistent with classified-annex placement.[^20]
 
 ### Staff Pressure and the November 2009 Packet
 
@@ -106,7 +106,7 @@ Reid told Lewis-Kraus, "I was told for decades that [[Lockheed Martin|Lockheed]]
 [^17]: George Knapp and Matt Adams, "I-Team Exclusive: Nevada senator fought to save secret UFO program," KLAS 8 News Now, posted June 28, 2018, https://www.mysterywire.com/ufo/i-team-exclusive-nevada-senator-fought-to-save-secret-ufo-program/
 [^18]: George Knapp and Matt Adams, "EXCLUSIVE: I-Team obtains some key documents related to Pentagon UFO study," KLAS 8 News Now, aired July 25, 2018, https://www.mysterywire.com/ufo/exclusive-i-team-obtains-some-key-documents-related-to-pentagon-ufo-study/
 [^19]: Greenewald, John, Jr. "Pentagon Reinforces Mr. Luis Elizondo Had 'No Responsibilities' on AATIP; Senator Harry Reid's 2009 Memo Changes Nothing." The Black Vault, June 14, 2019. https://www.theblackvault.com/documentarchive/pentagon-reinforces-mr-luis-elizondo-had-no-responsibilities-on-aatip-senator-harry-reids-2009-memo-changes-nothing
-[^20]: Public Law 110-252, Supplemental Appropriations Act, 2008 (H.R. 2642, enacted June 30, 2008); Department of Defense Appropriations Act, 2010 (P.L. 111-117, enacted December 16, 2009).
+[^20]: Public Law 110-252, Supplemental Appropriations Act, 2008 (H.R. 2642, enacted June 30, 2008); Department of Defense Appropriations Act, 2010 (P.L. 111-118, enacted December 19, 2009).
 [^21]: Office of the Under Secretary of Defense for Intelligence, FEADAHEAD, "IA visit with Senator Harry Reid," November 19, 2009, Senate Visitor Center SVC-217 (Black Vault DR_Reid_Mtg_Nov09.pdf).
 [^22]: Defense Intelligence Agency, info memo U-429-09/DWO, "Review of Advanced Aerospace Contract Deliverables," October 30, 2009 (DOW-UAP-D188); and info memo U-09-2660, "Review of Special Access Program Request," November 13, 2009 (DOW-UAP-D185).
 [^23]: Office of the Under Secretary of Defense for Intelligence, "Final Packet Presented to DepSecDef," November 2009 (Black Vault 09117-Final_Packet_Presented_to_DepSecDef.pdf).

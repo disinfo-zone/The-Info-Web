@@ -18,6 +18,16 @@ tags:
 summary: "Retired Marine Corps lieutenant colonel, former VMFA-232 commanding officer and BAASS Lead Program Manager whose first-person account of the 2004 Nimitz Tic Tac intercept appears in the 2009 Ten Month Report."
 location: "Las Vegas, Nevada"
 relations:
+  - type: employed_by
+    with: "[[Bigelow Aerospace Advanced Space Studies]]"
+    role: "managed the BAASS Project CAPELLA data warehouse per reporting on the leaked corpus"
+    start: 2008
+    fn: 15
+  - type: member_of
+    with: "[[VMFA-232]]"
+    role: "commanding officer, USS Princeton air wing, November 2004; callsign Cheeks"
+    start: 2004-11-14
+    fn: 15
   - type: member_of
     with: "[[Bigelow Aerospace Advanced Space Studies]]"
     start: 2007-12
@@ -62,6 +72,14 @@ Public discussion of the incident remained limited while he worked in the indust
 
 After leaving BAASS in June 2013, Kurth worked as an F-35 flight instructor and subject matter expert at [[Lockheed Martin]] from November 2017 to October 2022, then as a senior operations analyst for fighter aircraft at T3I Solutions and as a fifth-generation simulation pilot for the Joint Simulation Environment at Nellis Air Force Base through March 2024, when he retired; his public profile lists an active Top Secret/SCI clearance and residence in [[Las Vegas]], Nevada.[^10]
 
+New material versus the existing page: the leaked unredacted copy of the BAASS "Summary Report on BAASS UAP Analysis Capabilities" (November 23, 2010, 141 pages; released counterpart DOW-UAP-D175) names Kurth in full as "LT Col Douglas 'Cheeks' Kurth, Commanding Officer VMFA-232" and recounts his November 14, 2004 F/A-18C Functional Check Flight intercept of the Tic Tac anomalous aerial vehicle from the Princeton side of the Nimitz Carrier Strike Group workup. The released PURSUE version redacts every personal name in the witness narrative under "1843(a)(2)" markers.
+
+### The Princeton-side intercept account
+
+Kurth launched from USS Nimitz at approximately 1030L on November 14, 2004, for a Functional Check Flight, then received Princeton's radar vectors to the contact. He observed a visual disturbance on the water below the object resembling frothy waves or boiling water, attempted an unsuccessful "helmet lock" using the Joint Helmet Mounted Cuing System, and heard radio dialogue describing the object as "holding like a Harrier." He recovered aboard Nimitz at approximately 1200L and reported to the Carrier Intelligence Center, where his Intelligence Officer Capt. Cory Knox asked whether he had seen the "supersonic Tic Tac." Kurth assessed that the disturbance was possibly caused by an object "cloaked" or invisible to the human eye, since the Princeton-side flights never made visual contact.[^15]
+
+The Kurth/Princeton narrative is the report's second, independent witness stream alongside the Fravor/Underwood VFA-41 account, and the two differ in their descriptions of the object's shape, altitude, and motion.[^15]
+
 ### Footnotes
 
 [^1]: Bigelow Aerospace Advanced Space Studies, "Ten Month Report," July 30, 2009 (PURSUE release DOW-UAP-D172), section 2C "BAASS Investigation Tic-Tac," pp. 7-9 of the section. https://www.war.gov/UFO/search/dird/
@@ -78,3 +96,5 @@ After leaving BAASS in June 2013, Kurth worked as an F-35 flight instructor and 
 [^12]: Chierici, Paco, "There I Was: The X-Files Edition," Fighter Sweep, March 14, 2015. https://thenimitzencounters.com/fighter-sweep-there-i-was-x-files-edition-article/
 [^13]: "Unidentified Anomalous Phenomena - scientific research: The 'Tic tac' encounter - a forgotten participant," August 2023 (Kurth as CO of VMFA-232 on November 14, 2004; Lambright interview). https://ufos-scientificresearch.blogspot.com/2023/08/the-tic-tac-encounter-forgotten.html
 [^14]: Knapp, George, "USS Nimitz UAP Executive Summary Report" (13-page document released May 18, 2018; Kurth's name redacted). https://thenimitzencounters.com/uss-nimitz-uap-executive-summary-report/
+[^15]: BAASS, "Summary Report on BAASS UAP Analysis Capabilities," November 23, 2010, 141 pp., Tic Tac incident sections (report pages ~25-31). Leaked unredacted copy at documents2.theblackvault.com/documents/baass/Tic_Tac_Full_Report1.pdf. Released counterpart: DOW-UAP-D175 (PURSUE Release 07).
+[^16]: Keith Basterfield, "More documents leak from the BAASS AAWSAP CAPELLA data warehouse," Unidentified Anomalous Phenomena - scientific research (blog), October 10, 2025. https://ufos-scientificresearch.blogspot.com/2025/10/more-documents-leak-from-baass-aawsap.html

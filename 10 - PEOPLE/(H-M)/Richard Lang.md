@@ -48,6 +48,22 @@ Lang participated in weekly conference calls with BAASS management; on those cal
 
 Lang was the lead investigator for the Discovery Channel series "UFOs Over Earth" in 2008 and for the Canadian production "Close Encounters" in 2010, and he authored "UFO Investigation: The Methodology for a New Age" (2021), a practical manual on running civilian UAP investigations.[^5][^9] He died on February 19, 2018, at age 63.[^10]
 
+New material vs. existing page: the original publication URL of the failure analysis (the UFO Chronicles reproduction, March 16, 2011, of the March 6, 2011 piece originally at thedarksideofthelookingglass.com) and additional figures extracted from the full text: the first $56,000 check timing, the $324,000 of $672,000 received, the Fort Collins office closure and two layoffs, ~25 Significant Reportable Events per month, the third-party CMS release agreement (~95% witness consent), and the weekly Friday conference-call roster.
+
+### The SIP failure analysis
+
+Lang's post-mortem, "What Caused the Failure of the BAASS - MUFON SIP Program?" (dated March 6, 2011), was originally posted at www.thedarksideofthelookingglass.com, a domain now dead. The full text survives at The UFO Chronicles, posted March 16, 2011: https://www.theufochronicles.com/2011/03/what-caused-failure-of-baass-mufon-sip.html A mirror also exists at mufonalookattheorganization.yolasite.com.[^11] Details from the full text:
+
+- The first $56,000 check from BAASS arrived in the last week of February or the first week of March 2009, after project startup in February 2009.
+- Over the contract's roughly eleven months (February 2009 to January 2010), MUFON received only about $324,000 of the $672,000 first-year potential; BAASS cut the monthly stipend by $10,000 before termination.
+- The MUFON board ultimately left over half of the allocated SIP project funding unspent, leaving MUFON nearly broke, forcing closure of the Fort Collins office and the layoff of the last two remaining employees.
+- Scale: approximately 65 SIP cases deployed, about 25 Significant Reportable Events per month reported to BAASS, roughly 80 paid contract investigators plus 8 dispatch operators working around-the-clock shifts to vet incoming CMS sighting reports.
+- BAASS held full read access to the MUFON Case Management System; the outstanding issue was a "third party release agreement" under which witnesses consented to BAASS receiving their contact information (about 95 percent answered YES).
+- Weekly Friday conference calls with BAASS management included Carrion, Harzan, Reever, and Modlin; Lang and Chuck Modlin remained supportive of the project as spending tensions rose.
+- Lang closed by stating he had no official association with the MUFON organization as of March 2011.
+
+His follow-up piece, "What We Learned and What We Lost! BAASS-MUFON SIP Program," appeared at The UFO Chronicles on April 26, 2011.[^12]
+
 ### Footnotes
 
 [^1]: Richard Lang biography and bibliography, langonlinemedia.com (archived); "Richard Lang," LinkedIn profile summary reproduced in ufos-scientificresearch.blogspot.com BAASS personnel survey.
@@ -60,3 +76,5 @@ Lang was the lead investigator for the Discovery Channel series "UFOs Over Earth
 [^8]: "What Caused the Failure of the BAASS-MUFON SIP Program?" Richard Lang, fromthedarksideofthelookingglass.blogspot.com, March 2011. http://fromthedarksideofthelookingglass.blogspot.com/2011/03/what-caused-failure-of-sip-program_06.html
 [^9]: "UFOs Over Earth" (Discovery Channel, 2008) and "Close Encounters" (Canadian production, 2010) episode credits, as summarized in Lang's author biography.
 [^10]: ufos-scientificresearch.blogspot.com, "The MUFON Case Management System," October 30, 2020 (note on Lang's death February 19, 2018). https://ufos-scientificresearch.blogspot.com/2020/10/the-mufon-case-management-system.html
+[^11]: Richard Lang, "What Caused the Failure of the BAASS - MUFON SIP Program?" The UFO Chronicles, March 16, 2011. https://www.theufochronicles.com/2011/03/what-caused-failure-of-baass-mufon-sip.html
+[^12]: Richard Lang, "What We Learned and What We Lost! BAASS-MUFON SIP Program," The UFO Chronicles, April 26, 2011. https://www.theufochronicles.com/2011/04/what-we-learned-and-what-we-lost-baass.html

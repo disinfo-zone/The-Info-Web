@@ -101,6 +101,52 @@ Schuessler was the [[MUFON]]-side principal in the Bigelow arrangement before an
 
 Schuessler died on July 11, 2026, at his home in Denver, Colorado, at age 93, surrounded by family. He was survived by his children and grandchildren; his wife Kathy had predeceased him.[^2][^3]
 
+New material vs. existing page: full obituary details and survivor list; Schuessler's own newsletter runs (Potpourri News, UFO Potpourri); the Archives for the Unexplained (AFU) document collection (10 files); public Box.com archival links for the Cash-Landrum case; the resolved original URL and new figures from Richard Lang's SIP failure analysis; VISIT statistics and named members; the Vallee diary thread; MUFON leadership succession and Executive Director David MacDonald's death; the 1992 UN presentation PDF.
+
+### Obituary and estate
+
+Schuessler died July 11, 2026 at his home in Denver, age 93. The Horan & McConaty Funeral Service obituary records: born May 27, 1933 in Jacksonville, Illinois; raised by grandparents Frederick and Ida Schuessler in Decatur, Illinois; Naval Reserve and Korean War engineer-draftsman (CPO, discharged 1955, reserves to 1963); BS engineering at the University of Illinois; MS Futures Studies at the University of Houston-Clear Lake, 1981; married Kathy (met at the McDonnell Aircraft St. Louis security records office) in 1966; worked at McDonnell Aircraft and Boeing through retirement in 1998; served as MUFON International Director. He was predeceased by his wife Kathy and his parents Glen and Eva Schuessler. A celebration of life was held September 6, 2026 at the Dancing Willows Clubhouse, 11893 W. Long Circle, Littleton, Colorado. Survivors include daughters Barbra Schuessler Sobhani and Kelly Scullion; sons John J, Nathan, Dewaynn, Steven Schuessler and the Rev. Mitch Schuessler; ten grandchildren and four great-grandchildren, all named in the obituary.[^26] MUFON's obituary of July 12, 2026 also lists his television credits: Unsolved Mysteries (1987), Enquete sur les OVNIs (2004), and Dan Aykroyd Unplugged on UFOs (2005).[^27]
+
+### Publications and serials
+
+Beyond the 1996 physiological-effects catalog and 1998 Cash-Landrum book already noted, Schuessler edited two long-running newsletters. Potpourri News ran to at least July 1983 (No. 262); it was succeeded by UFO Potpourri, which archive.org holds through at least No. 455 (November 2004). The archive.org collection comprises 114 UFO_Potpourri issues and roughly thirty Potpourri_News issues, and Isaac Koi hosts over 140 issues at isaackoi.com, uploaded in 2016 with Schuessler's permission from scans originally provided by the Archives for the Unexplained (AFU) in Sweden.[^28][^29] UFO Potpourri No. 417 (June 1998) carries his "We Have Moved" notice to 9862 West Unser Ave., Littleton, Colorado 80128, with the contact schuessler@mho.net.[^30]
+
+A single issue of the MUFON Medical Committee Newsletter (approximately 1999) survives in scan at files.afu.se under "MUFON Medical Committee (John Schuessler)" and at uploads.isaackoi.com. Its contents include a Texas radium-226 wire investigation near Kendleton (a Cash-Landrum follow-up with Becky Miller and Fox News Dallas), a March 11-12, 1999 "commercial flight crew burned" CSETI case reported via Art Bell's Coast to Coast, an AIDS-ET connection study by Katharina Wilson, an EMF-heart Science News study, and reprints of Sightings and Houston Chronicle UFO-medical articles.[^31]
+
+### Archives for the Unexplained collection
+
+The Archives for the Unexplained (AFU, Norrkoping, Sweden) hosts a dedicated Schuessler folder at files.afu.se/Downloads/Books/Other/ containing ten documents uploaded October 2018 through March 2019, plus one file dated January 2022:[^32]
+
+- "Cash-Landrum Radiation Case - VISIT report.pdf" (51 pp): compiled VISIT case file with report and clippings 1980-1983, including MUFON Journal articles; artist rendition by Kathy Schuessler.
+- "Detection and identification of unidentified flying objects (UFOs).pdf" and a January 2000 duplicate (13 pp each): a paper on MUFON letterhead from Morrison, Colorado.
+- "Detection and identification ... September 2000.pdf" (43 pp): expanded image-scan version surveying existing detection technology (radar, I-GNAT UAS, infrared imagers).
+- "The Exeter N.H. UFO Case.pdf" (117 pp): a briefing document dated October 2002 on the September 3, 1965 Exeter, New Hampshire case, a major research product.
+- "Radio-Frequency Radiation.pdf" (20 pp): review of radio-frequency radiation biological effects on VISIT letterhead.
+- "UFO Flight Characteristics.pdf" (13 pp): essay with Mach-number chart.
+- "UFOs and the Aerospace Engineer.pdf" (8 pp): essay citing an 1852 Le Bris glider.
+- "Flying Saucers Madness Mandala or Machine.pdf" (23 pp): essay, Houston PO Box era.
+- "UFO-related human physiological effects.pdf" (107 pp): the 1996 catalog, same scan as the Internet Archive and ufoscans.com copies.
+
+### Cash-Landrum public archival links
+
+Blue Blurry Lines and MUFON have published the case file on public Box.com links. These include the 35-page preliminary VISIT report to MUFON dated March 4, 1981 (index documents the MUFON Form 1 dated 4-3-81, the on-site investigation report of February 28, the Betty Cash interview of February 22, the Holt helicopter investigation of March 10, and first contact on February 20 via reporter Cathy Gordon); Dr. Peter Rank's April 29, 1981 radiology review; the DAIG/Sarran report and a legal-counseling memo naming Bill Shead; the Allan Hendry CUFOS preliminary report; Dr. R. Leo Sprinkle's hypnosis files; the Texas Department of Health radiation investigation; and a nine-file, 708-page MUFON case collection.[^33] A full index is in estate-archives/ESTATE_RECORDS.md section 1d.
+
+### SIP failure analysis
+
+Richard Lang's post-mortem, "What Caused the Failure of the BAASS - MUFON SIP Program?" (dated March 6, 2011), originally appeared at thedarksideofthelookingglass.com, now dead, and is reproduced in full at The UFO Chronicles of March 16, 2011.[^34] Details not previously captured: the first $56,000 check arrived in the last week of February or early March 2009; MUFON received only about $324,000 of the $672,000 first-year potential; the board left over half the allocated SIP funding unspent, which forced the closure of the Fort Collins office and the layoff of the last two employees; roughly 65 SIP deployments occurred with about 25 Significant Reportable Events per month; about 80 contract investigators and 8 dispatchers were fielded; BAASS held full MUFON Case Management System read access pending resolution of a third-party release agreement (witnesses consented at about 95 percent); and weekly Friday conference calls included Carrion, Harzan, Reever, and Modlin. Lang stated in March 2011 that he had no official association with MUFON. His follow-up, "What We Learned and What We Lost! BAASS-MUFON SIP Program," appeared April 26, 2011.[^35]
+
+### Project VISIT record
+
+A Bay City Tribune profile reprinted by Daniel Fry's site names the VISIT members: John F. Schuessler (aerospace engineer), Dave Kissinger (chemical engineer), Alan C. Holt (astrophysicist), Granvil A. Pennington (theoretical physicist), Dr. Richard Niemtzow (radiation oncology), Richard B. Caudell (computer systems analyst), Gerald Johnson (electrical engineer), and Don R. Tucker (graphic communication).[^36] A VISIT case file states: "To date VISIT has cataloged 65 abduction cases. Medical effects were noted in 66 of these cases... Electromagnetic effects were noted in 56 cases. A time loss was noted by the witness in 44 of the cases."[^37] Jacques Vallee's published diaries record that on October 15, 1978, "McDonnell Douglas is continuing their quiet but well-funded study with John Schuessler, also monitored by the agency. They seem to be looking for exotic alloys," and that in early 1979 Schuessler told [[Kit Green]] he believed "the secret project isn't at CIA but at NRO."[^38]
+
+### MUFON succession
+
+Schuessler's self-authored "A Brief History of MUFON" at mufon.com confirms the director chain: Andrus to 2000, Schuessler 2000-2006 (with MUFON headquarters relocated to Littleton, Colorado), Carrion, Clift (resigned January 2012), then David MacDonald (2012 onward, re-elected Executive Director July 2020).[^39] MacDonald died June 8, 2026; he is a candidate for a new [[David MacDonald]] page. The iapsop.com MUFON Journal archive ends at issue 488 (December 2008); the 2009-2011 issues covering the BAASS contract are not in that archive and are available only through MUFON's back-issue shop or member library.
+
+### Other publications
+
+Schuessler delivered a 1992 UN presentation titled "UNIDENTIFIED FLYING OBJECTS: The Medical and Scientific Evidence"; the full PDF survives at theblackvault.com/encyclopedia/documents/MUFON/Files/un.pdf.[^40] The venue and UN body are unconfirmed.
+
 ### Footnotes
 
 [^1]: Defense Intelligence Agency, Defense Warning Office, "Anomalous Acute and Subacute Field Effects on Human Biological Tissues," Acquisition Threat Support, DOW-UAP-D128, coded December 1, 2009, released March 11, 2010 under PURSUE Release 06 (references [2] and [4]; body citation of "Green & Schuessler, unpublished findings"; Appendix A frequency table). https://www.war.gov/UFO/
@@ -128,3 +174,18 @@ Schuessler died on July 11, 2026, at his home in Denver, Colorado, at age 93, su
 [^23]: Bigelow Aerospace Advanced Space Studies, "Monthly Report," March 2009 (DOW-UAP-D169), executive summary "The UFO Assault on Brazil, with its Epicenter at Colares," dated March 30, 2009, byline "AAP Person 8 / Senior Scientist / Bigelow Aerospace Advanced Space Studies." https://www.war.gov/UFO/search/dird/
 [^24]: Tim McMillan interview on Inside the Black Vault with John Greenewald, February 2020 ("that 10 Month report lists every BAASS contractor who had the clearance to be approved in the program ... Jacques Vallee, John Schuessler"), as quoted in Glassel and Collins, "Breaking the Silence: AATIP's Secret Partner Speaks," The UFO Chronicles / Blue Blurry Lines, March 30, 2020. https://www.theufochronicles.com/2020/03/breaking-silence-aatips-secret-partner-speaks.html
 [^25]: Roger Glassel and Curt Collins, "Breaking the Silence: AATIP's Secret Partner Speaks," The UFO Chronicles (Blue Blurry Lines), March 30, 2020 (Bigelow's MUFON contact was Schuessler via NIDS; "took his offer to MUFON"; Jan. 2009 Las Vegas meeting caption; Dec. 1967 Popular Science letter supporting the Condon committee; Carrion interview: Feb. 11, 2009 Reever-Carrion email exchange; "Bigelow disclosed the sponsor to Schuessler but not the rest of the MUFON Board"; "assurances given by John Schuessler"). https://www.theufochronicles.com/2020/03/breaking-silence-aatips-secret-partner-speaks.html ; https://www.blueblurrylines.com/2020/03/the-pentagon-ufo-programs-secret-partner.html
+[^26]: Horan & McConaty Funeral Service, "John Schuessler," obituary, 2026. https://horancares.com/obituaries/john-schuessler
+[^27]: "John Schuessler," MUFON obituary, July 12, 2026. https://www.mufon.com
+[^28]: Isaac Koi, "MUFON newsletters," isaackoi.com uploads, 2016. https://uploads.isaackoi.com/2021/09/mufon-medical-committee-newsletter.html
+[^29]: Internet Archive, "UFO_Potpourri" and "Potpourri_News" item collections. https://archive.org
+[^30]: UFO Potpourri No. 417 (June 1998), "We Have Moved," Internet Archive. https://archive.org
+[^31]: MUFON Medical Committee Newsletter, single issue circa 1999, scan at files.afu.se and uploads.isaackoi.com.
+[^32]: Archives for the Unexplained, files.afu.se/Downloads/Books/Other/ directory listing. https://files.afu.se/Downloads/Books/Other/
+[^33]: Blue Blurry Lines / MUFON, public Box.com file indexes for the Cash-Landrum case, 2020s. https://app.box.com/s/zubv3cz8ddfhmjpjg786bs0gvrsdwgtk (and linked files); full index in ESTATE_RECORDS.md.
+[^34]: Richard Lang, "What Caused the Failure of the BAASS - MUFON SIP Program?" The UFO Chronicles, March 16, 2011. https://www.theufochronicles.com/2011/03/what-caused-failure-of-baass-mufon-sip.html
+[^35]: Richard Lang, "What We Learned and What We Lost! BAASS-MUFON SIP Program," The UFO Chronicles, April 26, 2011. https://www.theufochronicles.com/2011/04/what-we-learned-and-what-we-lost-baass.html
+[^36]: Bay City Tribune profile of Project VISIT, reprinted at blueblurrylines.com, August 2013. https://www.blueblurrylines.com/2013/08/project-visit-takes-case.html
+[^37]: Project VISIT, "Cash-Landrum Radiation Case" report (AFU-hosted PDF).
+[^38]: Blue Blurry Lines, "The NSA Cash-Landrum UFO Document," December 2022, quoting Jacques Vallee's published diaries. https://www.blueblurrylines.com/2022/12/the-nsa-cash-landrum-ufo-document.html
+[^39]: John F. Schuessler, "A Brief History of MUFON," mufon.com/history-2/. https://www.mufon.com/history-2/
+[^40]: "UNIDENTIFIED FLYING OBJECTS: The Medical and Scientific Evidence," 1992 UN presentation, theblackvault.com. https://www.theblackvault.com/encyclopedia/documents/MUFON/Files/un.pdf

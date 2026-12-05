@@ -10,6 +10,11 @@ tags:
   - UFO
 summary: "Retired Navy commander and commanding officer of Strike Fighter Squadron 41 who led the November 14, 2004 Nimitz Tic Tac intercept and testified to a House Oversight subcommittee on July 26, 2023."
 relations:
+  - type: member_of
+    with: "[[VFA-41]]"
+    role: "commanding officer, Black Aces, USS Nimitz, November 2004; callsign 'Sex', flight lead FASTEAGLE 01"
+    start: 2004-11-14
+    fn: 7
   - type: director_of
     with: "[[Strike Fighter Squadron 41]]"
     role: "commanding officer, Black Aces, assigned to Carrier Air Wing 11 aboard USS Nimitz in 2004; his own testimony"
@@ -70,6 +75,16 @@ He has provided briefings to members of Congress and their staff, and he testifi
 
 The website of [[Americans for Safe Aerospace]] lists "David Fravor (retired Navy commander)" among its advisors; [[Ryan Graves]], its founder, testified at the same hearing.[^6]
 
+New material versus the existing page: the leaked unredacted copy of the BAASS "Summary Report on BAASS UAP Analysis Capabilities" (November 23, 2010, 141 pages; released counterpart DOW-UAP-D175, PURSUE Release 07) names Fravor throughout its reconstruction of the November 14, 2004 intercept. The released PURSUE version redacts every personal name in the witness narrative under "1843(a)(2)" and "AAP Person" markers; the leaked copy carries the names.
+
+### Naming detail from the leaked BAASS report
+
+The report identifies the lead F/A-18 pilot as "CDR David 'Sex' Fravor, Commanding Officer VFA-41," flying FASTEAGLE 01. His wingman was "LT Joshua 'Noodle' Appezzato" of FASTEAGLE 02, and the flight's radar/FLIR operator was "USN Lt 'Nutz' Underwood," Weapons and Systems Officer of VFA-41. Fravor's account in the report covers the AA V's descent, the failed "helmet lock," the object's realignment "to recognize us," and the post-flight debrief where he refused to surrender his cockpit tapes beyond the copies made for the intelligence section.[^7]
+
+The same leaked document names "LT Col Douglas 'Cheeks' Kurth, Commanding Officer VMFA-232," the F/A-18C pilot from USS Princeton on the Functional Check Flight, and his Intelligence Officer "Capt. Cory Knox."[^7]
+
+A companion 13-page executive summary of the intercept (circulating alongside the report, titled "TIC_TAC_UFO_EXECUTIVE_REPORT") recounts that the intercept was reported up the chain to "Rear Admiral D.C. Curtis," then commander of Carrier Strike Group 11 and later Vice Admiral commanding Naval Surface Forces and the Pacific Fleet's Naval Surface Force, and that "Admiral Peter Daly assumed command of the CSG in January 2005 after the intercept and had no knowledge or involvement."[^8]
+
 ### Footnotes
 
 [^1]: Elizondo, Luis. *Imminent*. William Morrow, 2024.
@@ -78,3 +93,5 @@ The website of [[Americans for Safe Aerospace]] lists "David Fravor (retired Nav
 [^4]: "UFO videos are footage of real 'unidentified' objects, US Navy acknowledges," Fox News, September 2019, quoting Joseph Gradisher to The Black Vault. https://www.foxnews.com/tech/ufo-videos-real-navy-acknowledges.print
 [^5]: The Black Vault, "The Vault Files: The Tic Tac Incident, November 14, 2004." https://www.theblackvault.com/casefiles/the-vault-files-the-tic-tac-incident-november-14-2004/ . The case-file prose is the compiler's.
 [^6]: Americans for Safe Aerospace, website advisor list. https://www.safeaerospace.org
+[^7]: BAASS, "Summary Report on BAASS UAP Analysis Capabilities," November 23, 2010, 141 pp. Leaked unredacted copy hosted at documents2.theblackvault.com/documents/baass/Tic_Tac_Full_Report1.pdf. Released counterpart: DOW-UAP-D175 (PURSUE Release 07).
+[^8]: "TIC_TAC_UFO_EXECUTIVE_REPORT" executive summary of the November 2004 Nimitz Tic Tac intercept, leaked copy at documents2.theblackvault.com/documents/baass/TIC_TAC_UFO_EXECUTIVE_REPORT_1526682843046_42960218_ver1.0.pdf, 13 pp.

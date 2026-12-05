@@ -57,6 +57,38 @@ Maccone's route into the AAWSAP author pool ran through the same advanced-propul
 
 Maccone died at his home in Turin on August 20, 2025. The SETI Institute's obituary credited him with statistical frameworks for the evolution of life on Earth and beyond, and its president Bill Diamond suggested the lunar far-side observatory might one day be powered up as the "Maccone Lunar Observatory."[^12] His statistical Drake equation and Evo-SETI theory remain his principal scientific legacies.[^12]
 
+New material vs. existing page: his final publications (last arXiv March 2022; last works October and November 2025, including a posthumous Elsevier book chapter); the public IAA SETI Permanent Committee archive (meeting minutes 2015-2026, declarations, position papers); his own 2021 outgoing-chair report; the October 2025 tribute slides by Nicolò Antonietti; and a correction: he was not president of Icarus Interstellar (that was Richard Obousy then Andreas Tziolas) but held IAA and I4IS advisory roles.
+
+### Final publications
+
+Maccone's last arXiv preprints are from March 2022: "Evo-SETI: A Mathematical Tool for Cladistics, Evolution, and SETI" (2203.10189), "SETI, evolution and human history merged into a mathematical model" (2203.10116), and "Radio bridges of the future between Solar system and the nearest 50 stars" (2201.04969, January 2022).[^24] His last works before and around his August 20, 2025 death include:
+
+- "Interstellar microwave and optical links: Communications between stars," a book chapter published October 17, 2025 (posthumous), DOI 10.1016/B978-0-323-91637-0.00011-1, with Luca Derosa, Domenico Caliendo, and Nicolò Antonietti of iMEX.A, Grugliasco.[^25]
+- "Moon Farside regulated by a United Nations TREATY," IAC-2024 paper 81864, DOI 10.52202/078358-0011, with Nicolò Antonietti, Paolo Musso, Teófilo Vargas, Victor Daniel Vera Cervantes, and Jack Burns.[^26]
+- "Human interstellar expansion driven by gravitational lensing," Globalistics International Scientific Congress, November 19, 2024.
+- "La galassia vivente," a Springer eBook (2025) with Eugenio Mieli and Andrea Maria Francesco Valli, an Italian-language Evo-SETI and Drake-equation sequel with chapters on mass extinctions and the origin of metazoans.[^27]
+
+The IAA obituary states he published 149 scientific and technical papers, most in Acta Astronautica.[^28]
+
+### IAA SETI Permanent Committee records
+
+The committee maintains a public born-digital archive at iaa-seti-committee.github.io holding the 1989 Declaration of Principles, the 1990 and 2010 declarations, Acta Astronautica 21(2) 1990 SETI papers, a 1996 position paper, and meeting minutes and chair reports from Paris 2015 through Antalya 2026 (including Sydney 2025).[^29] Two Maccone-specific files:
+
+- files/2021-10-maccone-outgoing-report.pdf, his own three-page report as outgoing chair covering 2012-2021. It records the committee chair chain (Rudolf Pešek, John Billingham, Jill Tarter, Seth Shostak, Maccone, then Mike Garrett), names Frank Drake, Josif Shklovskii, Nikolai Kardashev, Carl Sagan, and Jean Heidmann as key figures, notes membership grew from about 20 in 2012 to about 100 in 2021 with Berkeley SETI Group support, states that UFO phenomena were kept outside SETI PC scope through about 2020, describes the Evo-SETI book as "MATHEMATICAL ASTROBIOLOGY," and calls Moon Farside Legal Protection "POLITICS at the United Nations level."[^30]
+- files/2025-10-maccone-tribute.pdf, sixteen slides by Nicolò Antonietti presented at the October 1, 2025 committee meeting, covering his KLT work with Jill Tarter at NASA Ames, Alenia, the FOCAL mission, IAA roles, COPUOS, the Giordano Bruno award, the first IAA Moon Farside Protection symposium in 2024, astrobiology work in Peru, and the IAA Book Award. It closes: "A man like me WILL RETIRE ONLY WHEN HE DIES."[^31]
+
+### Correction on organizational roles
+
+Maccone was not president of Icarus Interstellar. Icarus Interstellar Inc. (501(c)(3), founded March 2011, EIN 45-0966612) was led by Richard Obousy as president through 2013 and then Andreas Tziolas; ProPublica Nonprofit Explorer holds its Form 990 filings with no Maccone compensation listed.[^32] Maccone's actual interstellar-community roles were: secretary of the IAA Interstellar Space Exploration Committee and co-chair of the IAA SETI Permanent Study Group (per an ieti.org biography); founding member of the Advisory Council of the Institute for Interstellar Studies (I4IS) in 2012; and member of the Moon Village Association, which published its own obituary.[^33]
+
+### Memorials
+
+Obituaries appeared from the SETI Institute (August 21, 2025; Bill Diamond suggested the "Maccone Lunar Observatory" name), the IAA, INAF/Media Inaf (August 22, 2025, by Nicolò Antonietti), the Unione Astrofili Italiani, and the Moon Village Association (August 25, 2025).[^28][^34] His personal site maccone.com remains live and carries his CV with a Turin home address; Wayback Machine snapshots exist through September 2026. Do not republish his personal contact details; the CV itself is the archival record of his self-described bibliography.
+
+### Estate and archives
+
+No university papers collection was located. He held degrees from the University of Turin (physics 1972, mathematics 1974), a PhD in mathematics from King's College London (1980), and post-doctoral teaching at Politecnico di Torino (2005-2009); Italian university archives would hold degree records only, and the KCL thesis deposit is an open thread. Italian succession records are not public. The iMEX.A company (Derosa, Caliendo, Antonietti) appears to hold his final collaborative papers.[^25]
+
 ### Footnotes
 
 [^1]: Maccone, Claudio. "The Statistical Drake Equation." Acta Astronautica 67 (2010): 1366 ff., doi:10.1016/j.actaastro.2010.05.003. https://ui.adsabs.harvard.edu/abs/2010AcAau..67.1366M
@@ -82,3 +114,14 @@ Maccone died at his home in Turin on August 20, 2025. The SETI Institute's obitu
 [^21]: Parabunk. "AAWSAP DIRDs" (author table and solicitation analysis). http://parabunk.blogspot.com/2018/07/aawsap-dirds.html
 [^22]: Defense Intelligence Agency. "Statement of Objectives for the Advanced Aerospace Weapon System Applications Program," July 18, 2008 (DOW-UAP-D110, PURSUE Release 06). https://www.war.gov/UFO/
 [^23]: UAP Reading Room. "People and programs" (entity sweep of PURSUE corpus; Maccone named in D126, D127, D132). https://uapreadingroom.com/entities/
+[^24]: arXiv author search "Claudio Maccone," 10 records. https://export.arxiv.org/api/query?search_query=au:%22Claudio+Maccone%22
+[^25]: Maccone, Derosa, Caliendo, Antonietti, "Interstellar microwave and optical links: Communications between stars," Elsevier eBooks, October 17, 2025. DOI 10.1016/B978-0-323-91637-0.00011-1
+[^26]: Maccone et al., "Moon Farside regulated by a United Nations TREATY," IAC-2024 paper 81864. DOI 10.52202/078358-0011
+[^27]: Mieli, Valli, Maccone, "La galassia vivente," Springer eBooks, 2025. https://doi.org/10.1007/978-3-031-65654-5
+[^28]: "Claudio Maccone (1948-2025)," SETI Institute, August 21, 2025. https://www.seti.org/news/claudio-maccone/ ; "Dr. Claudio Maccone," IAA. https://iaaspace.org/dr-claudio-maccone/
+[^29]: IAA SETI Permanent Committee archive. https://iaa-seti-committee.github.io/
+[^30]: Claudio Maccone, "Report for the Committee Online Meeting held on October 27, 2021," files/2021-10-maccone-outgoing-report.pdf. https://iaa-seti-committee.github.io/files/2021-10-maccone-outgoing-report.pdf
+[^31]: Nicolò Antonietti, "Claudio Maccone (1948-2025)" tribute slides, files/2025-10-maccone-tribute.pdf. https://iaa-seti-committee.github.io/files/2025-10-maccone-tribute.pdf
+[^32]: ProPublica Nonprofit Explorer, Icarus Interstellar, EIN 45-0966612. https://projects.propublica.org/nonprofits/organizations/450966612
+[^33]: "Invitation to ETI: Claudio Maccone," ieti.org. https://ieti.org/who/maccone.htm ; "Claudio Maccone - Obituary, 1948-2025," Moon Village Association, August 25, 2025. https://moonvillageassociation.org/claudio-maccone-obituary-1948-2025/
+[^34]: "Addio a Claudio Maccone," Media Inaf, August 22, 2025. https://www.media.inaf.it/2025/08/22/addio-a-claudio-maccone/

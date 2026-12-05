@@ -25,6 +25,11 @@ summary: "Physicist who founded the CIA-funded remote-viewing program at Stanfor
 born: 1936-06-20
 location: "Chicago, Illinois"
 relations:
+  - type: contractor_to
+    with: "[[Bigelow Aerospace Advanced Space Studies]]"
+    role: "author of BAASS Technical Study 2: Propulsion (2008), cited in the BAASS UAP Analysis Capabilities report"
+    start: 2008
+    fn: 25
   - type: member_of
     with: "[[Advanced Theoretical Physics Working Group]]"
     start: 1985-05
@@ -108,6 +113,10 @@ The Defense Intelligence Agency's FY2009 "Acquisition Threat Support" series of 
 
 Puthoff also authored one volume in the series outright. "Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering" (DOW-UAP-D132, DIA-08-1003-015, March 29, 2010) is credited on the unredacted title page to "H.E. Puthoff, Ph.D., EarthTech International, Inc." and masked in the PURSUE release as "AAP Person 57."[^21] The report applies a "general relativity for engineers" metric-tensor approach to vacuum engineering, deriving the effects that engineered spacetime alterations would produce in time intervals, spatial intervals, light speed, refractive index, effective mass, and gravity-like forces, and assessing their consequences for advanced aerospace craft, including superluminal travel, hardened materials, reduced effective mass, and rapid trajectory changes.[^22] Its published counterpart is his JBIS paper of the same title (2010), also available as arXiv:1204.2184.[^23] The DIA's October 2009 review of AAWSAP deliverables independently ties the "Space-Time Modifications for Spaceflight Applications" deliverable to the same pseudonym at EarthTech.[^24]
 
+New material versus the existing page: the leaked unredacted copy of the BAASS "Summary Report on BAASS UAP Analysis Capabilities" (November 23, 2010, 141 pages; released counterpart DOW-UAP-D175) contains a reference-list entry naming Puthoff as author of a BAASS technical study: "Puthoff, H. (2008). Advanced Aerospace Weapons System Applications Program: BAASS Technical Study 2: Propulsion. Las Vegas: BAASS." The released PURSUE version carries no author names in its reference list. This is a citable title for one of the program's contracted technical studies distinct from the 37 DIRDs.[^25]
+
+The same report's reference list also cites "Vallee, J. and Davis, E. (2003). Incommensurability, Orthodoxy and the Physics of High Strangeness: A 6-layer Model for Anomalous Phenomena" and "Vallee, J. (1998). Estimates of Optical Output in Six Cases of Unexplained Aerial Objects with Defined Luminosity Characteristics," documenting the Vallee-Davis Six Layer Model that underlies BAASS's CAPELLA data-warehouse format.[^25]
+
 ### Footnotes
 
 [^1]: Jim Schnabel, *Remote Viewers: The Secret History of America's Psychic Spies* (Dell, 1997), passage on Scientology following the Nature publication and Time cover story; chapter notes "Puthoff and Swann resign: Puthoff; Swann" and "Scientologists everywhere: Swann; Wilhelm 1976." https://archive.org/details/jim-schnabel-remote-viewers-the-secret-history-of-americas-psychic-spies_2
@@ -134,3 +143,4 @@ Puthoff also authored one volume in the series outright. "Advanced Space Propuls
 [^22]: Ibid., sections I-IV and Table 1 (metric effects on physical processes in altered spacetime).
 [^23]: H. E. Puthoff, "Advanced space propulsion based on vacuum (spacetime metric) engineering," Journal of the British Interplanetary Society 63 (3), 82-89 (2010), arXiv:1204.2184; listed on earthtech.org/pubs/puthoff/ with PDF at earthtech.org/publications/puthoff_jbis.pdf.
 [^24]: Defense Intelligence Agency, Defense Warning Office, "Review of AAWSAP Contract Deliverables," DOW-UAP-D188, October 2009, FY2009 Technical Reports table ("Space-Time Modifications for Spaceflight Applications," MP Person 57, EarthTech); corroborated by the DIA letter to congressional committees of January 9, 2018 naming "Dr Hal Puthoff, EarthTech International" for this title.
+[^25]: BAASS, "Summary Report on BAASS UAP Analysis Capabilities," November 23, 2010, 141 pp., references section. Leaked unredacted copy at documents2.theblackvault.com/documents/baass/Tic_Tac_Full_Report1.pdf. Released counterpart: DOW-UAP-D175 (PURSUE Release 07).

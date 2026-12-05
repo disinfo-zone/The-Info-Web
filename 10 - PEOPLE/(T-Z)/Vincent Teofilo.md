@@ -84,6 +84,45 @@ D145 surveys aneutronic fusion propulsion candidates. It treats Lawson-criterion
 
 After leaving Lockheed Martin in 2011 Teofilo served as chief executive of Energy Innovation in Los Gatos, California (September 2011 to May 2022), providing technical consultation on advanced energy research, development and investment assessment across thin-film photovoltaics and thermoelectrics, regenerative fuel cells, lithium batteries, space nuclear power and fusion propulsion, and held an adjunct professorship at [[Santa Clara University]] teaching energy development courses. He died on January 10, 2026, at his home in Los Gatos, California, at age 81, after a long illness identified in his obituary as Alzheimer's disease. He was survived by his partner of 38 years, Kathy Shockey, and was remembered through the Dr. Vincent Teofilo Engineering Scholarship Fund (#2142, Hillsborough Education Foundation, [[Tampa, Florida]]).[^3][^13]
 
+New material vs. existing page: the full OSTI bibliographic record of his Battelle Pacific Northwest Labs / PNNL fusion-fission hybrid reactor (TDHR) reports; a complete Lockheed Martin-era publication list drawn from Semantic Scholar and OSTI; identification of his 2006 STAIF quantum-vacuum review as the published precursor to the AAWSAP DIRD D142; NYU Tandon In Memoriam entry; the Hillsborough Education Foundation scholarship; and estate leads.
+
+### Fusion reports at Pacific Northwest Labs
+
+OSTI lists 19 records under author "Teofilo, V L" [verified]. The TDHR (Tokamak Demonstration Hybrid Reactor) series at Battelle Pacific Northwest Laboratories (later PNNL, Richland, Washington) under DOE contract EY-76-C-06-1830, in collaboration with the University of Wisconsin (Kulcinski, Conn, Leonard, Perry), includes:
+
+- PNL-SA-6758, "A Tokamak Demonstration Hybrid Reactor," January 1978, sole author, 10 pp (OSTI 6357594; INIS 9hvn8-8fa42; full PDF at osti.gov/servlets/purl/6357594)
+- 5173461 "TDHR - a Tokamak demonstration hybrid reactor" (1977); 5206915 "Fissile fuel breeding and hybrid blanket power production" (1977); 5207175 "Blanket neutronics analysis for a TDHR" (1977); 6917096 "Neutronics and thermal hydraulics of a tokamak hybrid blanket" (October 1977)
+- 6677006 "Perspective on the fusion-fission energy concept" (1978, full PDF osti.gov/servlets/purl/6677006); 5841442 "Fissile fuel and power production of a tokamak hybrid reactor," Transactions of the American Nuclear Society 32 (June 1979)
+- 5628036 "THR: a commercial tokamak hybrid reactor" (June 1979, sole author); 5236455 "Fusion-fission energy systems evaluation" (1980); 6998156 "Preconceptual design and assessment of a Tokamak Hybrid Reactor" (September 1980); 6836474 "Fusion fuel cycle: material requirements and potential effluents" (October 1980); 5417316 "Fusion fission hybrid - roles in the energy economy" (1981)
+- INIS wcpft-99233: "Tokamak demonstration hybrid reactor," CONF-771155-P2, second DMFE hybrid reactor meeting, November 2-3, 1977, Washington DC, pp. 513-521 (metadata only)
+- Related program reports include the TDHR Conceptual Design Study (BNWL, expected February 1978) and bundle-divertor and blanket design reports (OSTI 12339874, 6874857, 5810770, 5724966, 6312674). PNNL Library and Archives (Richland) may hold TDHR working papers; not confirmed.[^20]
+
+### Lockheed Martin-era publications
+
+Semantic Scholar lists 35 papers under his name [verified]. Beyond the AIAA 2006-7288 and AIAA 2006-4184 papers already cited, the corpus includes:
+
+- "Advanced space power systems," CONF-8705353, 1987 (OSTI 6629719)
+- "Mission analysis for hybrid thermionic nuclear reactor LEO-to-GEO transfer applications," AIP Conference Proceedings 271:223-228 (1993), DOI 10.1063/1.43225 (Widman, North, Choong, Teofilo)
+- "Hybrid Space Nuclear Reactor Concept" SAE 929344 and "An Integral Nuclear Power and Propulsion System Concept" SAE 929345 (1992, with Begg, Choong, Dunn, Bhattacharyya, Otting)
+- "An evaluation of PROTON, TITAN IV and ATLAS lift capabilities and their HDTV applications at GEO" (1993, Choong and Teofilo)
+- Three 24th IECEC (1989) papers on space surveillance satellite power systems (Bailey, Winter, Lovgren, Murdock with Teofilo)
+- A lithium-ion battery cluster: "Lithium solid polymer batteries for aerospace" (IECEC-97); "Advanced lithium ion battery charger" (BCAA 1997, DOI 10.1109/BCAA.1997.574108); "Lithium ion solid polymer electrolyte batteries" (BCAA 1999); "Advanced lithium ion solid polymer electrolyte battery development" (SAE 1999-01-2463); "Lithium ion aerospace batteries" (BCAA 2002)
+- "Thermophotovoltaic Energy Conversion for Space Applications," AIP Conf. Proc. 813:552-559 (2006), DOI 10.1063/1.2169234; "Thermophotovoltaic Energy Conversion for Space," Journal of Physical Chemistry C 112(21):7841-7845 (2008), DOI 10.1021/JP711315C
+- IEC thruster papers with George Miley (2009): Fusion Science and Technology 56(1):533-539 (DOI 10.13182/FST09-A8958) and AIP Conf. Proc. 1103:164-174 (DOI 10.1063/1.3115492)
+
+### The quantum-vacuum paper and AAWSAP
+
+Teofilo's "Review of Experimental Concepts for Studying the Quantum Vacuum Field," AIP Conference Proceedings 813:1390-1401 (2006), DOI 10.1063/1.2169324, was presented at STAIF-2006 with coauthors Eric Davis, Bernard Haisch, Hal Puthoff, K. Nickisch, A. Rueda, and D. Cole.[^21] This is the published precursor to the AAWSAP DIRD DOW-UAP-D142, which acknowledges "V. Teofila" and cites "Teofilo, private communication, 2005." Comparing the two texts is an open thread.
+
+### Memorials and scholarship
+
+- NYU Tandon School of Engineering "In Memoriam" 2026 list records "Vincent L. Teofilo '66, '74," confirming his NYU alumni status.[^22]
+- The Dr. Vincent Teofilo Engineering Scholarship Fund (#2142) was established through the Hillsborough Education Foundation (Tampa, Florida) by Kathy Shockey, targeting aerospace and nuclear engineering; announced via LinkedIn posts by Shockey and Teofilo in early 2026.[^23]
+- A family site repost (shockeyrootsons.com, February 13, 2026) repeats the obituary details.
+- Santa Clara University adjunct teaching in energy development courses is confirmed only by his LinkedIn profile; no SCU memorial page was located.
+- His obituary names Energy Innovation (Los Gatos) as his consultancy, where he was CEO from September 2011 to May 2022; no corporate record or surviving website was located. California Secretary of State entity status is an open thread.
+- DTIC holds no public Teofilo technical reports; his 1983-2011 Lockheed Martin work likely included limited-distribution ITAR reports not in the public index.
+
 ### Footnotes
 
 [^1]: AAWSAP/DIA DIRD index (37 released reports): "Aneutronic Fusion Propulsion - Dr. V. Teofilo, Lockheed Martin - November 2010 - DIA-08-1011-003"; "Aneutronic Fusion Propulsion II - Dr. W. Culbreth, University of Nevada, Las Vegas - DIA-08-1011-004." Reproduced at https://4orbs.com/research/aatip/ and http://parabunk.blogspot.com/2018/07/aawsap-dirds.html
@@ -105,3 +144,7 @@ After leaving Lockheed Martin in 2011 Teofilo served as chief executive of Energ
 [^17]: OSTI bibliographic record for "Tokamak Demonstration Hybrid Reactor. [Blanket specifications and cost estimation]" (PNL-SA-6758; author Vincent L. Teofilo, Battelle Pacific Northwest Laboratories; neutron transport via ANISN/ORIGEN; lithium-6 tritium breeding and Pu breeding blanket; ~400 MWe recirculating power). https://www.osti.gov/biblio/6357594
 [^18]: Teofilo, V. L. and Isaacson, M. J., "Advanced lithium ion solid polymer electrolyte battery development," IEEE Aerospace and Electronic Systems Magazine (1999), DOI 10.1109/62.809260. https://doi.org/10.1109/62.809260
 [^19]: Isaacson, M. J. and Teofilo, V. L., "Lithium ion aerospace batteries," IEEE Battery Conference on Applications and Advances (2003), DOI 10.1109/BCAA.2002.986382 (authors: Mark J. Isaacson, Lockheed Missiles and Space Company; Vince L. Teofilo, Lockheed Martin Missiles & Space, Sunnyvale CA). https://doi.org/10.1109/bcaa.2002.986382
+[^20]: OSTI author search "Teofilo, V L," 19 records. https://www.osti.gov/search/semantic: "Teofilo"
+[^21]: Davis, Teofilo, Haisch, Puthoff, Nickisch, Rueda, Cole, "Review of Experimental Concepts for Studying the Quantum Vacuum Field," AIP Conf. Proc. 813:1390-1401 (2006). DOI 10.1063/1.2169324
+[^22]: NYU Tandon School of Engineering, "In Memoriam," 2026. https://engineering.nyu.edu/engage/alumni/memoriam
+[^23]: Hillsborough Education Foundation, Dr. Vincent Teofilo Engineering Scholarship Fund #2142; LinkedIn announcements, March 2026.
